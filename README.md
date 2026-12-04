@@ -65,3 +65,49 @@
 - **CLI 保真**：全部命令、语法、参数、取值范围、`show` 输出样例**逐字节保留**；仅翻译说明性文字与配置清单中的 `#` 注释。
 - **图片**：23 张内嵌图按原位置原样保留。其中**仅 2 张（图 7、图 11）含中文标签**，按「极为难处理的就 PASS」原则不重绘、不翻译；其余 21 张本即为英文。详见交付稿附录 A。
 - **源文档缺陷不静默修复**：共 27 条译者注（TN-1 … TN-27）逐条标注源文档的错字、断句、编号重复、数值矛盾（如 SMD-Cx Frame#3 表格 `0xAD` vs 正文 `0x2A`；PSFP 示例要求 `ebs 4096` 而输出显示 `ebs 1024`；1.5.1 两端口均称「入口」等）。
+
+---
+
+# RTL 万兆 8 光系列管理型交换机 —— Web 配置说明全量英译
+
+源文件：`RTL_olycom-软件web配置说明-v1.0.docx`（中英混排，7,402 个顶层段落、217 张表、374 张内嵌图、TOC 域、388 个编号定义）。
+已**就地全量英译**，版式、编号、图片、域、超链接一律保留。
+
+| 文件 | 说明 |
+|---|---|
+| **`RTL_olycom-Software-Web-Configuration-Guide-v1.0-EN.docx`** | **✅ 英译交付稿**（12.4 MB）：正文 0 个汉字；段落／表格／图片／域数量与源文件逐项一致；页眉已改为 `10G 8-SFP Series Managed Switch` |
+| `RTL_olycom-软件web配置说明-v1.0.docx` | 原始送审文件（未改动） |
+
+## 处理方式
+
+- **就地替换而非重建**：直接改写 `word/document.xml`（及 `header1.xml`）的 run 文本，`pPr`／`rPr`／`numPr`／`w:tab`／`w:br`／`w:drawing`／`w:hyperlink`／域代码全部原样保留，因此多级编号、表格结构、截图位置、样式层级不会漂移。
+- **术语一致性**：4,303 条中→英词条统一译法（`语音VLAN`→Voice VLAN、`可接受的帧类型`→Acceptable Frame Types、`DHCP侦听`→DHCP snooping、`动态ARP检查`→Dynamic ARP Inspection、`镜像管理`→Mirroring Management、`双固件管理`→Dual Firmware Management 等）；菜单路径统一为 `Click A > B > C`；字段名统一 Title Case；IP、缺省值、取值范围（如 `192.168.3.254`、`0 to 255`、`1 to 65535`）逐字保留。
+- **源文档拼写缺陷顺手修正**：如 `lAG3`→`LAG3`、`VLANonly`→`VLAN Only`、`AdmitAll`→`Admit All`、`RateLimitBurstSize`→`Rate Limit Burst Size`。
+- **目录**：TOC 域（`TOC \o "1-2" \h \u`）与 81 个 PAGEREF 域完整保留，只译可见标题文字；章节标题去掉源文件粘在标题尾部的页码数字（如 `9. 设备安全管理9361` → `9. Device Security Management` + 域结果 `361`）。
+
+## 校验结果（脚本直接解析 .docx）
+
+| 项目 | 源文件 | 交付稿 |
+|---|---|---|
+| 段落（含表格内嵌套） | 11,289 | 11,289 |
+| 表格 | 217 | 217 |
+| `w:drawing` / `word/media` 图片 | 375 / 374 | 375 / 374 |
+| 超链接 / 域字符 / 域代码 | 171 / 252 / 87 | 171 / 252 / 87 |
+| 正文可见汉字 | 92,590 | **0** |
+| 残留中文字符 | — | 仅 `宋体`／`微软雅黑` 两处字体名（必须保留，改动会影响渲染） |
+| ZIP 完整性 / python-docx 打开 | ✅ | ✅ |
+
+## 附加修复：源文件"丢空格"的既有英文
+
+源文档约半数内容本是英文，但**大量单词之间的空格在早期转换中丢失**（如 `WhentheconfigurationmethodischangedfromDHCPtoNone`、`TotalDHCPv6PacketsReceived`、`802.1pmappingtable`）。
+交付稿用"精度优先"的自动分词修复了 **4,044 处** run：
+
+- 只**插入空格**，逐节点断言字符集合不变（非空格字符序列完全一致），否则该节点保持原样；
+- IP／版本号／域名／RFC 编号等字面量受保护（`0.0.0.0`、`802.1X`、`802.1p`、`netgear.com`、`RFC 2373` 均未被破坏）；
+- 缩写与技术词按词典整体保留（`DHCPv6`、`OSPFv3`、`MLDv2`、`ifIndex`、`LLDP-MED`）；
+- 断句处的残词（run 被截断，如 `icastpackets…`、`…identifiesthero`）**不猜、不改**。
+
+## ⚠️ 使用提示
+
+- **目录页码需刷新**：交付稿保留的是源文件的 PAGEREF 域结果，英译后文字长度变化会改变分页。在 Word 中打开后 `Ctrl+A` → `F9`（或右键目录 → 更新域 → 更新整个目录）即可重算。沙箱内无 LibreOffice/Word，无法代为刷新。
+- 沙箱无中文字体与 Office 渲染引擎，故**未提供 PDF 版**；如需 PDF，请在本地 Word 中打开交付稿后另存为 PDF。
