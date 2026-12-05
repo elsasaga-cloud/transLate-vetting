@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OLYCOM 10G 8-SFP 手册审核问题清单</title>
+<style>
+:root{
+  --bg:#F3F5F7; --panel:#FFFFFF; --ink:#13202B; --muted:#58656F; --rule:#CCD3DA; --soft:#E8ECF0;
+  --p0:#B42318; --p1:#B54708; --p2:#175CD3; --q:#6941C6;
+  --p0bg:#FDECEA; --p1bg:#FDF1E3; --p2bg:#E7F0FD; --qbg:#F0EBFB;
+  --code:#EEF1F4; --link:#175CD3;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Consolas,"Liberation Mono",monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E151B; --panel:#151F27; --ink:#E5EBF0; --muted:#9AA7B2; --rule:#2B3946; --soft:#1C2832;
+    --p0:#FF8A80; --p1:#FFB066; --p2:#7DB2FF; --q:#BBA2FF;
+    --p0bg:#33191A; --p1bg:#33240F; --p2bg:#14243B; --qbg:#241C3A;
+    --code:#1E2A34; --link:#7DB2FF; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E151B; --panel:#151F27; --ink:#E5EBF0; --muted:#9AA7B2; --rule:#2B3946; --soft:#1C2832;
+  --p0:#FF8A80; --p1:#FFB066; --p2:#7DB2FF; --q:#BBA2FF;
+  --p0bg:#33191A; --p1bg:#33240F; --p2bg:#14243B; --qbg:#241C3A;
+  --code:#1E2A34; --link:#7DB2FF; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+code{font-family:var(--mono);font-size:.88em;background:var(--code);padding:.08em .35em;border-radius:2px;word-break:break-word}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0 36px;max-width:1240px;margin:0 auto;padding:0 24px 80px}
+header.top{grid-column:1/-1;padding:44px 0 22px;border-bottom:2px solid var(--ink)}
+header.top h1{margin:0 0 6px;font-size:30px;line-height:1.25;letter-spacing:.01em}
+header.top .sub{color:var(--muted);margin:0}
+header.top .meta{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 26px;font-size:13.5px;color:var(--muted)}
+header.top .meta b{color:var(--ink);font-weight:600}
+nav.idx{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:22px 0 30px;font-size:13px}
+nav.idx h2{font-size:13px;margin:16px 0 6px;color:var(--muted);font-weight:600}
+nav.idx a{display:block;padding:3px 8px;color:var(--ink);text-decoration:none;border-left:3px solid transparent;line-height:1.45}
+nav.idx a:hover{background:var(--soft)}
+nav.idx a .id{font-family:var(--mono);font-size:12px;margin-right:6px}
+nav.idx a.s-P0{border-left-color:var(--p0)} nav.idx a.s-P1{border-left-color:var(--p1)}
+nav.idx a.s-P2{border-left-color:var(--p2)} nav.idx a.s-Q{border-left-color:var(--q)}
+main{min-width:0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer;border-radius:2px}
+.bar button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar input{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:2px;min-width:200px;flex:1;max-width:320px}
+.bar .count{font-size:13px;color:var(--muted);margin-left:auto}
+section.lead{padding:26px 0 8px}
+section.lead h2,main h2.sec{font-size:20px;margin:30px 0 10px;line-height:1.3}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:7px 10px;border-bottom:1px solid var(--rule)}
+th{font-weight:600;background:var(--soft);white-space:nowrap}
+.tblwrap{overflow-x:auto;background:var(--panel);border:1px solid var(--rule)}
+.legend td:first-child{white-space:nowrap;font-weight:600}
+.note{background:var(--panel);border-left:3px solid var(--ink);padding:10px 14px;margin:14px 0;font-size:14px}
+ol.order{padding-left:22px;margin:8px 0}
+ol.order li{margin:6px 0}
+.top3{margin:8px 0;padding-left:22px}
+article.issue{background:var(--panel);border:1px solid var(--rule);border-left-width:5px;margin:18px 0;padding:0}
+article.issue.s-P0{border-left-color:var(--p0)} article.issue.s-P1{border-left-color:var(--p1)}
+article.issue.s-P2{border-left-color:var(--p2)} article.issue.s-Q{border-left-color:var(--q)}
+article.issue>header{padding:14px 18px 10px;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+article.issue h3{margin:0;font-size:17px;line-height:1.45;flex:1;min-width:240px}
+.tag{font-family:var(--mono);font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:2px;white-space:nowrap}
+.s-P0 .tag{color:var(--p0);background:var(--p0bg)} .s-P1 .tag{color:var(--p1);background:var(--p1bg)}
+.s-P2 .tag{color:var(--p2);background:var(--p2bg)} .s-Q .tag{color:var(--q);background:var(--qbg)}
+.meta2{width:100%;margin:0;font-size:13px;color:var(--muted)}
+.meta2 span+span::before{content:"｜";margin:0 8px;color:var(--rule)}
+.body{padding:0 18px 16px}
+.body h4{margin:16px 0 6px;font-size:13.5px;color:var(--muted);font-weight:700}
+.body .tblwrap{margin-top:2px}
+td.pg{white-space:nowrap;font-family:var(--mono);font-size:12.5px;width:1%}
+ul.ev{margin:4px 0;padding-left:20px} ul.ev li{margin:3px 0}
+ol.fix{margin:4px 0;padding-left:22px} ol.fix li{margin:4px 0}
+details.app{background:var(--panel);border:1px solid var(--rule);margin:14px 0}
+details.app>summary{cursor:pointer;padding:12px 16px;font-weight:600;font-size:15px}
+details.app .tblwrap{border:0;border-top:1px solid var(--rule);max-height:620px;overflow:auto}
+details.app td.ex{font-family:var(--mono);font-size:12.5px;word-break:break-word}
+.hidden{display:none!important}
+footer{grid-column:1/-1;margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+@media (max-width:980px){
+  .wrap{grid-template-columns:1fr;padding:0 14px 60px}
+  nav.idx{display:none}
+  header.top h1{font-size:24px}
+}
+@media print{
+  :root{--bg:#fff;--panel:#fff}
+  .bar,nav.idx{display:none}
+  .wrap{display:block;max-width:none;padding:0}
+  details.app{border:0} details.app .tblwrap{max-height:none}
+  details.app>summary{list-style:none}
+  article.issue{break-inside:avoid-page}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><h1>OLYCOM 10G 8-SFP 手册审核问题清单</h1><p class="sub">10G 8-SFP Series Managed Switch · Web Configuration Guide / User Manual v1.0（2026-11）</p><p class="meta"><span>审核对象：<b>RTL_olycom-Software-Web-Configuration-Guide-v1_0-EN.docx</b></span><span>审核日期：<b>2026-12-05</b></span><span>共 <b>32</b> 条（P0 10 / P1 9 / P2 3 / Q 10）</span></p></header>
+<nav class="idx" aria-label="问题索引">
+<a href="#lead" class="s-none"><span class="id">0</span>先看这里</a>
+<h2>P0 必改</h2>
+<a href="#P0-01" class="s-P0"><span class="id">P0-01</span>正文残留 NETGEAR 品牌与网址（5 处）</a>
+<a href="#P0-02" class="s-P0"><span class="id">P0-02</span>截图暴露芯片厂商与型号（Realtek RTL93…</a>
+<a href="#P0-03" class="s-P0"><span class="id">P0-03</span>截图里是测试样机的占位值：中文厂商名、全 0 MA…</a>
+<a href="#P0-04" class="s-P0"><span class="id">P0-04</span>步骤里的菜单路径与真实 UI 层级不符（约 215…</a>
+<a href="#P0-05" class="s-P0"><span class="id">P0-05</span>第 3 章缺失：章号 1、2、4、5 … 直接跳号</a>
+<a href="#P0-06" class="s-P0"><span class="id">P0-06</span>目录条目错误：多余数字列、缺页码、标题与正文不一致…</a>
+<a href="#P0-07" class="s-P0"><span class="id">P0-07</span>7 个章标题不是&quot;标题 1&quot;样式，其中 3 个末尾…</a>
+<a href="#P0-08" class="s-P0"><span class="id">P0-08</span>4 处写死的页码引用全部指错页</a>
+<a href="#P0-09" class="s-P0"><span class="id">P0-09</span>大量段落单词粘连（空格丢失），共 439 段，集中…</a>
+<a href="#P0-10" class="s-P0"><span class="id">P0-10</span>第11章&quot;上传/下载&quot;方向自相矛盾</a>
+<h2>P1 应改</h2>
+<a href="#P1-01" class="s-P1"><span class="id">P1-01</span>表格编号错乱：续表误编号、重号、缺号</a>
+<a href="#P1-02" class="s-P1"><span class="id">P1-02</span>6 个章首&quot;本章包含&quot;列表与本章实际小节标题对不上</a>
+<a href="#P1-03" class="s-P1"><span class="id">P1-03</span>Device View 被写成 Java appl…</a>
+<a href="#P1-04" class="s-P1"><span class="id">P1-04</span>端口速率描述前后矛盾，与 8×SFP+ 实机不符</a>
+<a href="#P1-05" class="s-P1"><span class="id">P1-05</span>&quot;保存配置&quot;一节：步骤缺字、结论语义错误</a>
+<a href="#P1-06" class="s-P1"><span class="id">P1-06</span>书名、产品名写法不统一，出版物列表来源不明</a>
+<a href="#P1-07" class="s-P1"><span class="id">P1-07</span>目录后面残留一行 &quot;AppendixCAcrony…</a>
+<a href="#P1-08" class="s-P1"><span class="id">P1-08</span>表 1 按钮说明与界面不一致：Log out / …</a>
+<a href="#P1-09" class="s-P1"><span class="id">P1-09</span>SDM 模板小节被放在 &quot;Configuring …</a>
+<h2>P2 建议</h2>
+<a href="#P2-01" class="s-P2"><span class="id">P2-01</span>无效字符表里是框线字符；OUI 默认列表里 MAC…</a>
+<a href="#P2-02" class="s-P2"><span class="id">P2-02</span>374 张图只有 2 个图题注，且没有任何替代文字</a>
+<a href="#P2-03" class="s-P2"><span class="id">P2-03</span>修订页、文档属性可以更规范</a>
+<h2>Q 待确认</h2>
+<a href="#Q-01" class="s-Q"><span class="id">Q-01</span>UI 有 BFD、BGP、CLI Paging、C…</a>
+<a href="#Q-02" class="s-Q"><span class="id">Q-02</span>&quot;The default user name is…</a>
+<a href="#Q-03" class="s-Q"><span class="id">Q-03</span>几个沿用来的数值需以固件为准</a>
+<a href="#Q-04" class="s-Q"><span class="id">Q-04</span>附录A默认值需与真机逐项对照</a>
+<a href="#Q-05" class="s-Q"><span class="id">Q-05</span>默认账号 admin/admin，手册没有任何改密…</a>
+<a href="#Q-06" class="s-Q"><span class="id">Q-06</span>出版物列表里的 6 本手册是否真实存在</a>
+<a href="#Q-07" class="s-Q"><span class="id">Q-07</span>端口命名示例 0/1、0/2 与 UI 里的 1–…</a>
+<a href="#Q-08" class="s-Q"><span class="id">Q-08</span>OUI 默认列表里的 Siemens/Cisco/…</a>
+<a href="#Q-09" class="s-Q"><span class="id">Q-09</span>浏览器要求只写了 HTML 4.0 / HTTP …</a>
+<a href="#Q-10" class="s-Q"><span class="id">Q-10</span>还没覆盖的部分</a>
+<h2>附录</h2><a href="#appA">A 粘连段落清单</a><a href="#appB">B 菜单路径清单</a><a href="#appC">C 审核范围</a>
+</nav>
+<main>
+<div class="bar" role="toolbar" aria-label="筛选">
+<button type="button" data-f="all" aria-pressed="true">全部</button>
+<button type="button" data-f="P0" aria-pressed="false">P0 必改</button>
+<button type="button" data-f="P1" aria-pressed="false">P1 应改</button>
+<button type="button" data-f="P2" aria-pressed="false">P2 建议</button>
+<button type="button" data-f="Q" aria-pressed="false">Q 待确认</button>
+<input id="q" type="search" placeholder="搜索：章节、原文、编号…" aria-label="搜索问题">
+<span class="count" id="cnt" aria-live="polite"></span></div>
+<section class="lead" id="lead"><h2>先看这里</h2>
+<div class="tblwrap"><table class="legend"><thead><tr><th>级别</th><th>含义</th><th>条数</th></tr></thead><tbody>
+<tr><td style="color:var(--p0)">P0 必改</td><td>硬伤：客户或工程师一眼能看出，或会误导操作</td><td>10</td></tr>
+<tr><td style="color:var(--p1)">P1 应改</td><td>明确的错误，影响专业度，但不至于误导操作</td><td>9</td></tr>
+<tr><td style="color:var(--p2)">P2 建议</td><td>格式与规范性问题，可放在后面处理</td><td>3</td></tr>
+<tr><td style="color:var(--q)">Q 待确认</td><td>需要研发、真机或你来拍板，我无法自行判断</td><td>10</td></tr>
+</tbody></table></div>
+<div class="note"><b>页码说明</b>　页码都是估算值（带 ≈）：文档里 Word 保存的分页标记不完整，我以文档自带目录的页码为锚点做了校准，一般误差在 ±2 页内；你改动文档后页码会变。章节名、表号、原文片段是精确定位，可以直接用 Word 的查找（Ctrl+F）定位。</div>
+<h2 class="sec">最大的三个问题</h2><ol class="top3">
+<li>截图里有 Realtek 芯片型号、FASTPATH MIB 名和测试样机的占位数据（P0-02、P0-03），整份手册品牌不一致。</li>
+<li>约 215 条菜单路径与真实界面层级不符，按手册点不到页面（P0-04）。</li>
+<li>439 个段落单词粘连，集中在第 5–8 章和附录 B（P0-09）。</li></ol>
+<h2 class="sec">建议处理顺序</h2><ol class="order">
+<li><b>先拿答复（不依赖文档编辑，越早越好）</b>：研发给真机菜单树、确认 P0-02 要不要隐藏芯片信息、固件占位字段（P0-03）、Q 类待确认项。</li>
+<li><b>一次性整理结构</b>：统一章标题样式（P0-07）→ 解决第 3 章缺失（P0-05）→ 重建目录（P0-06）→ 交叉引用改成域（P0-08）→ 表号（P1-01）→ 章首列表（P1-02）。结构不先理顺，后面改一次页码就乱一次。</li>
+<li><b>修文字</b>：品牌残留（P0-01）、第11章上传/下载方向（P0-10）、粘连文字（P0-09，工作量最大，优先找源文件）。</li>
+<li><b>重写菜单路径</b>：P0-04，拿到菜单树后可以批量映射，再人工抽检。</li>
+<li><b>收尾</b>：P1/P2 的内容与格式项，最后更新目录域（F9），我可以再跑一遍校验脚本复查。</li>
+</ol></section>
+<h2 class="sec" id="grp-P0">P0 必改（10 条）</h2>
+<article class="issue s-P0" id="P0-01" data-sev="P0">
+<header><span class="tag">P0-01</span><h3>正文残留 NETGEAR 品牌与网址（5 处）</h3><p class="meta2"><span>类别：品牌/来源残留</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.7</td><td>第1章开头 Note（含一个指向 http://support.netgear.com/ 的外部超链接）</td><td></td></tr>
+<tr><td class="pg">≈P.11</td><td>第1章 › Online Help 小节</td><td></td></tr>
+<tr><td class="pg">≈P.202</td><td>第5章 › VLAN Overview</td><td></td></tr>
+<tr><td class="pg">≈P.291</td><td>第7章 › Multicast Overview</td><td>整句沿用他牌产品描述</td></tr>
+<tr><td class="pg">≈P.537</td><td>附录C › UPoE 条目</td><td>本机为 8×SFP+，没有 PoE，该条也不适用</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">对外发布的 OLYCOM 手册里出现他牌名称、官网和产品线名；Multicast、UPoE 两处是整句沿用他牌描述，不只是漏改名字。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>please visit the support website support.netgear.com.</code></li>
+<li><code>You can connect to the online support site at netgear.com when you are logged into the switch.</code></li>
+<li><code>This section shows how to configure the NETGEAR switch to support VLAN routing.</code></li>
+<li><code>The NETGEAR Pro Safe Managed Multicast component is best suited for video and audio traffic ...</code></li>
+<li><code>NETGEAR UPoE supports power delivery of up to 60 W per port.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>第1章 Note：改成 OLYCOM 的支持渠道，或直接删除；并删除超链接对象（右键取消超链接后，再检查文档关系里是否还有该外链）。</li>
+<li>Online Help：删除&quot;online support site&quot;整句，或改为 OLYCOM 官网。</li>
+<li>第5章：<code>NETGEAR switch</code> → <code>the switch</code>。</li>
+<li>第7章 Multicast Overview：整句重写，不要保留他牌描述。</li>
+<li>附录C：UPoE 整行删除（PoE / PoE+ 两行是否保留，按本机实际决定；LLDP 章里的 PoE TLV 字段属 LLDP 通用字段，可保留）。</li>
+<li>这些残留说明文字有较大比例沿用自他牌手册，发布前建议确认文字来源和授权范围（这点我不做法律判断）。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-02" data-sev="P0">
+<header><span class="tag">P0-02</span><h3>截图暴露芯片厂商与型号（Realtek RTL9303）及 FASTPATH MIB 名</h3><p class="meta2"><span>类别：品牌/芯片信息</span><span>处理人：研发（固件）+ 文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.19</td><td>第2章 › Initial Settings › Hardware Information 截图</td><td>Machine Type = Realtek RTL9303 - 8 SFP+；Machine Model = RTL9303-8</td></tr>
+<tr><td class="pg">≈P.21</td><td>第2章 › Initial Settings › Device Information 截图</td><td>Product Name = Realtek RTL9303 - 8 SFP+</td></tr>
+<tr><td class="pg">≈P.75</td><td>第2章 › Configuring SNMP › MIB Support List 截图</td><td>多行 FASTPATH-* MIB 名，通常对应 Broadcom FASTPATH 软件栈</td></tr>
+<tr><td class="pg">≈P.79</td><td>第2章 › LLDP Overview › 邻居信息截图</td><td>System Description = Realtek RTL9303 -8 SFP+</td></tr>
+<tr><td class="pg">≈P.87</td><td>第2章 › Configuring ISDP 截图</td><td>Device ID = RTL9303-8</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">正文文字里没有芯片厂商信息，但 5 张截图里都有；整份手册是 OLYCOM 品牌，截图里却出现 Realtek 和 FASTPATH，品牌不一致，也等于告诉客户方案来源。文件名以 RTL_ 开头，说明内部清楚这是 RTL 平台。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Machine Type: Realtek RTL9303 - 8 SFP+</code></li>
+<li><code>Machine Model: RTL9303-8</code></li>
+<li><code>Device ID: RTL9303-8</code></li>
+<li><code>FASTPATH-POWER-ETHERNETMIB / FASTPATH Power Ethernet Extensions MIB</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>先确认：你们是否有意展示芯片方案？如果有意，可忽略本条；如果不是，按下面处理。</li>
+<li>固件里的 Product Name、Machine Type/Model、Device ID、System Description 改成 OLYCOM 产品型号（与封面型号对应），改完重新截图。</li>
+<li>MIB 列表里的 FASTPATH 名称是固件内置字符串，需研发确认能否改名；不能改的话，这张图建议换成不含该列表的截图，或在正文改用文字描述支持的 MIB。</li>
+<li>不建议用修图软件涂抹，后续固件变化时会反复出问题。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-03" data-sev="P0">
+<header><span class="tag">P0-03</span><h3>截图里是测试样机的占位值：中文厂商名、全 0 MAC、空版本号、内部构建名</h3><p class="meta2"><span>类别：截图数据/固件字段</span><span>处理人：研发（固件）+ 文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.19</td><td>第2章 › Hardware Information 截图</td><td>Manufacturer = 深圳市电子制造@（中文，带多余的 @）；Hardware Version 为空；Maintenance Level = A；Boot Version 末尾带 .mtdlog</td></tr>
+<tr><td class="pg">≈P.21</td><td>第2章 › Device Information 截图</td><td>MAC = 02:00:00:00:00:00；System Name/Location/Contact、Hardware Version、Serial Number 全空；Firmware Version = NOSRTM_0.0.26.112-B5_20261106；System Time = 01/01/2021；Certification Code = No certificate</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">这些是未量产固件或测试样机的占位数据：英文手册里出现中文厂商名和多余的 @；02:00:00:00:00:00 是本地管理的占位 MAC；NOSRTM、B5 是内部构建名和测试批次；序列号和硬件版本为空，显得手册没完成。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Manufacturer  深圳市电子制造@</code></li>
+<li><code>MAC Address  02:00:00:00:00:00</code></li>
+<li><code>Firmware Version  NOSRTM_0.0.26.112-B5_20261106, 0.0.26.112</code></li>
+<li><code>System Time  01/01/2021 00:25:25 (UTC+0:00)</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>用量产固件、正式序列号、正式 MAC、硬件版本重新截图。</li>
+<li>Manufacturer 改成英文公司名，去掉 @。</li>
+<li>在封面或前言写明&quot;适用固件版本&quot;，并和 Version 1.0 / 发布号 2026-1109-01 建立对应关系。</li>
+<li>System Time 建议用接近真实使用的时间（或先校时再截图）。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-04" data-sev="P0">
+<header><span class="tag">P0-04</span><h3>步骤里的菜单路径与真实 UI 层级不符（约 215 条）</h3><p class="meta2"><span>类别：菜单导航路径</span><span>处理人：文档（需要真机菜单树）</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.13–92</td><td>System Management &gt; …（65 条）</td><td>UI 顶部 Tab 实际叫 System</td></tr>
+<tr><td class="pg">≈P.95–162</td><td>L2 Switching Management &gt; …（57 条）</td><td>UI 顶部 Tab 实际叫 Switching</td></tr>
+<tr><td class="pg">≈P.362–456</td><td>Security Management &gt; …（73 条）</td><td>UI 顶部 Tab 实际叫 Security</td></tr>
+<tr><td class="pg">≈P.458–488</td><td>Monitoring Management &gt; …（20 条）</td><td>UI 顶部 Tab 实际叫 Monitoring</td></tr>
+<tr><td class="pg">≈P.166–335</td><td>Routing&gt;… 101 条 / QoS&gt;… 12 条 / Maintenance &gt; … 16 条</td><td>首段与 UI 一致，但中间层级未逐条核对；Routing/QoS 写法 &quot;&gt;&quot; 两侧无空格</td></tr>
+<tr><td class="pg">≈P.299</td><td>第7章 IGMP 小节</td><td>出现 &quot;theRouting&gt;IP Multicast&gt;…&quot;，多了 the</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">真机界面是：顶部 7 个 Tab（System / Switching / Routing / QoS / Security / Monitoring / Maintenance）→ 二级 Tab → 左侧菜单 → 子项。文档里的路径是另一套层级和叫法，按文档点不到。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>文档（≈P.27）：Click System Management &gt; Basic Management &gt; Loopback Interface.</code></li>
+<li><code>真机：System（顶部）&gt; Management（二级 Tab）&gt; Loopback Interface（左侧菜单）。左侧菜单依次为 System Information、Hardware Information、Device Information、Switch Statistics、System CPU Status、Network Interface、Loopback Interface、Time、SDM Template Preference。</code></li>
+<li><code>文档（≈P.363）：Click Security Management &gt; System Access Management &gt; Local Switch Users &gt; Add New User.</code></li>
+<li><code>真机：Security（顶部）&gt; Mgmt Security（二级 Tab）&gt; Local_User &gt; Create New User。Security 下二级 Tab 为 Mgmt Security / Access / Denial of Service / Port Authentication / Traffic Control / Control / ACL。</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>以真机为准重写全部路径，统一格式：<code>System &gt; Management &gt; Loopback Interface</code>（每级首字母大写，&quot;&gt;&quot; 两侧各一个空格）。</li>
+<li>只靠 Word 查找替换只能改首段（Security Management → Security 等），二三级要逐条改。</li>
+<li>最省事的做法：导出真机完整菜单树（或把每个 Tab 的左侧菜单截图发我），我做&quot;文档路径 → 真机路径&quot;映射表，批量替换后再人工抽检。</li>
+<li>二级 Tab 的叫法也要对齐：例如 UI 叫 Timer Schedule，正文标题却叫 Scheduled Task Table。</li>
+<li>全部路径清单见附录B。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-05" data-sev="P0">
+<header><span class="tag">P0-05</span><h3>第 3 章缺失：章号 1、2、4、5 … 直接跳号</h3><p class="meta2"><span>类别：章节结构</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.3–5</td><td>目录：第2章（P.13）后直接是第4章（P.94）</td><td></td></tr>
+<tr><td class="pg">≈P.93→94</td><td>正文：第2章结尾与第4章开头之间</td><td></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">目录和正文都没有第 3 章。第2章开头的小节列表里还留着 &quot;Configuring Basic PoE&quot;，推测第 3 章原本是 PoE 章，因本机无 PoE 被整章删除，但章号没有顺延（这是推测，请确认）。全文没有 &quot;Chapter N&quot; 形式的正文引用，所以重排章号不会连带改引用。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>目录：2. Configuring System Information 13 → 4. Configuring Switching Information 94</code></li>
+<li><code>第2章开头列表：… Configuring Basic PoE …</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>把第 4–11 章依次改为第 3–10 章（附录 A/B/C 不变）；章号在标题文字里是手工输入的，需要逐个改。</li>
+<li>同时删除第2章开头列表里的 &quot;Configuring Basic PoE&quot;（见 P1-02）。</li>
+<li>如果其实想保留一章（比如 PoE 或别的内容），则需补写；本机是 8×SFP+，按现有规格不需要。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-06" data-sev="P0">
+<header><span class="tag">P0-06</span><h3>目录条目错误：多余数字列、缺页码、标题与正文不一致、标题粘连</h3><p class="meta2"><span>类别：目录</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.3–5</td><td>目录 第5、6、7、8 章条目</td><td>条目里多出一列章号：<code>5. Routing  5  165</code>、<code>6. OSPF and OSPFv3  6  225</code>、<code>7. Multicast Routing  7  289</code>、<code>8. Configure Quality of Service  8  335</code></td></tr>
+<tr><td class="pg">≈P.3–5</td><td>目录 › TACACS Overview</td><td>没有页码</td></tr>
+<tr><td class="pg">≈P.3–5</td><td>目录 › Traffic Control（P.406）</td><td>正文对应标题是 Flow Control</td></tr>
+<tr><td class="pg">≈P.3–5</td><td>目录 › 粘连标题</td><td>Multiple RegistrationProtocol Overview / ConfiguretheRouterIP / Configure Routing Parameters for theSwitch / VLANOverview / ConfigureVirtualRouterRedundancyProtocol / Configure the Multicast AdminBoundary / Differentiated Services(DiffServ)</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">目录是在章标题样式不规范的状态下生成的（见 P0-07），第 1、5、6、7、10、11 章和附录 A 没有被识别为一级标题，只能手工补在目录里，所以出现多余数字、缺页码和错标题。目录页码本身是静态值，改动文档后不会自动变。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>5. Routing&lt;tab&gt;5&lt;tab&gt;165</code></li>
+<li><code>TACACS Overview&lt;tab&gt;（空）</code></li>
+<li><code>目录写 Traffic Control，正文标题为 Flow Control</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>先完成 P0-07（统一章标题样式），再删除旧目录。</li>
+<li>引用 → 目录 → 自定义目录，显示级别选 2，重新生成。</li>
+<li>全文改完后，全选按 F9 更新目录和页码。</li>
+<li>目录条目里的粘连标题，改的是正文标题本身（见 P0-09），目录会自动同步。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-07" data-sev="P0">
+<header><span class="tag">P0-07</span><h3>7 个章标题不是&quot;标题 1&quot;样式，其中 3 个末尾还带多余数字</h3><p class="meta2"><span>类别：章节结构</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.7</td><td>第1章 Getting Started</td><td>样式为 Normal</td></tr>
+<tr><td class="pg">≈P.165</td><td>第5章 Routing</td><td>样式为 Normal；标题末尾多一个 &quot;5&quot;</td></tr>
+<tr><td class="pg">≈P.225</td><td>第6章 OSPF and OSPFv3</td><td>样式为 Normal；标题末尾多一个 &quot;6&quot;</td></tr>
+<tr><td class="pg">≈P.289</td><td>第7章 Multicast Routing</td><td>样式为 Normal；标题末尾多一个 &quot;7&quot;</td></tr>
+<tr><td class="pg">≈P.457</td><td>第10章 System Monitoring</td><td>样式为 Normal</td></tr>
+<tr><td class="pg">≈P.488</td><td>第11章 Maintenance</td><td>样式为 Normal</td></tr>
+<tr><td class="pg">≈P.509</td><td>附录A Default Settings</td><td>样式为 Normal</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">只有第 2、4、8、9 章和附录 B、C 用了&quot;标题 1&quot;。其余章节在导航窗格里看不到，也无法生成自动目录。第 5/6/7 章标题末尾的数字是转换残留，读起来是 &quot;5. Routing5&quot;。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>正文标题实际文字：5. Routing5 / 6. OSPF and OSPFv36 / 7. Multicast Routing7</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>这 7 个标题统一套用&quot;标题 1&quot;，删掉第 5/6/7 章标题末尾多余的数字。</li>
+<li>章号建议改用 Word 多级列表自动编号，避免手工输入（P0-05 重排章号时也更省事）。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-08" data-sev="P0">
+<header><span class="tag">P0-08</span><h3>4 处写死的页码引用全部指错页</h3><p class="meta2"><span>类别：交叉引用</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.6</td><td>前置页「Available Publications and Online Help」末句</td><td>&quot;See Online Help on page 19&quot;；目标 Online Help 实际在 ≈P.11</td></tr>
+<tr><td class="pg">≈P.116</td><td>第4章 › Spanning Tree Protocol</td><td>&quot;see Configuring CST Port Settings on page 236&quot;；目标实际在 ≈P.123（P.236 落在第6章 OSPF 里）</td></tr>
+<tr><td class="pg">≈P.514</td><td>附录B › Virtual LANs (VLANs)</td><td>&quot;see Configure Port PVID Settings on page 204&quot;；目标实际标题是 Configuring Port PVID Settings，在 ≈P.102（标题名也对不上）</td></tr>
+<tr><td class="pg">≈P.525</td><td>附录B › Differentiated Services (DiffServ)</td><td>&quot;See Configure the DiffServ Service Interface on page 536&quot;；目标实际在 ≈P.359（P.536 已在附录C）</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">页码是手工敲进去的纯文本，是上一版文档的页码，章节重排和删章后全部失效。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>See Online Help on page 19.</code></li>
+<li><code>see Configuring CST Port Settings on page 236</code></li>
+<li><code>see Configure Port PVID Settings on page 204</code></li>
+<li><code>See Configure the DiffServ Service Interface on page 536</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>全部改成 Word 交叉引用：插入 → 交叉引用 → 标题 → 选目标 → 引用内容选&quot;页码&quot;。这样以后目录和页码一起更新。</li>
+<li>或者改成不带页码的写法：&quot;see Configuring CST Port Settings&quot;。</li>
+<li>全文查找 &quot;on page &quot; 复核是否只有这 4 处（我这次扫描只发现这 4 处）。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-09" data-sev="P0">
+<header><span class="tag">P0-09</span><h3>大量段落单词粘连（空格丢失），共 439 段，集中在第5–8章和附录B</h3><p class="meta2"><span>类别：文字排版损坏</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.46</td><td>第2章 Configuring System Information</td><td>1 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.127–165</td><td>第4章 Configuring Switching Information</td><td>6 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.166–224</td><td>第5章 Routing</td><td>108 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.227–289</td><td>第6章 OSPF and OSPFv3</td><td>147 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.292–335</td><td>第7章 Multicast Routing</td><td>63 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.336–360</td><td>第8章 Configure Quality of Service</td><td>49 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.464–468</td><td>第10章 System Monitoring</td><td>4 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.512–532</td><td>附录B Configuration Example Reference</td><td>52 段含 22 字母以上的连写词</td></tr>
+<tr><td class="pg">≈P.533–538</td><td>附录C Abbreviations</td><td>9 段含 22 字母以上的连写词</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">这是 PDF 转 Word 时丢失空格的典型症状，正文读不下去。上面的数字是下限：只统计了含 22 个字母以上连写词的段落，更短的粘连（如 todo、theSwitch、VLANOverview）没有计入。第 9、10、11 章和第 2 章基本是干净的，说明这些章节来自另一份更好的源文件。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>portformatandclickthegobutton（出现 8 次）</code></li>
+<li><code>thefollowingtabledescribesthenonconfigurabledatathatisdisplayed（出现 8 次）</code></li>
+<li><code>ConfiguretheRouterIP / ConfigureVirtualRouterRedundancyProtocol（标题本身也粘连）</code></li>
+<li><code>NoIEEEstandardexistsyetforUPoE（附录C）</code></li>
+<li><code>regardlessofphysicallocation（附录B）</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>首选：回到这几章的原始源文件重新导出，而不是在 Word 里补空格。</li>
+<li>没有源文件时：我可以用分词词典批量修复，加上术语白名单（OSPF、IGMP、sFlow 等），修完再逐章人工复核。这种方式无法保证 100% 正确，必须复核，尤其是表格里的参数说明。</li>
+<li>修之前先把 P0-07 的标题样式统一，标题粘连会在目录里同步体现。</li>
+<li>逐段清单（页码、章节、粘连片段）见附录A。</li>
+</ol></div></article>
+<article class="issue s-P0" id="P0-10" data-sev="P0">
+<header><span class="tag">P0-10</span><h3>第11章&quot;上传/下载&quot;方向自相矛盾</h3><p class="meta2"><span>类别：内容自相矛盾</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.489</td><td>第11章章首列表</td><td>写成 &quot;Uploading Files from the Switch&quot; / &quot;Downloading Files to the Switch&quot;</td></tr>
+<tr><td class="pg">≈P.491</td><td>第11章 › Downloading Files from the Switch</td><td>正文是&quot;从交换机复制到 TFTP 服务器&quot;，方向正确</td></tr>
+<tr><td class="pg">≈P.494</td><td>第11章 › Uploading Files to the Switch › Uploading Files</td><td>步骤句写成 &quot;To download files, perform the following steps&quot;</td></tr>
+<tr><td class="pg">≈P.494</td><td>第11章 › Uploading Files to the Switch</td><td>开头句写成 &quot;…using TFTP or HTTP to download system files from a remote system to the Flash…&quot;</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">同一章里，章首列表的方向和正文标题是反的；&quot;Uploading Files to the Switch&quot;这一节的正文又全写成 download。真机菜单是 Maintenance &gt; Download Configuration File（设备 → 外部）和 Maintenance &gt; Update Device File &gt; File Upload（外部 → 设备），与正文标题一致。这一节涉及固件升级和配置备份，方向写反会直接误导操作。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>章首：Uploading Files from the Switch / Downloading Files to the Switch</code></li>
+<li><code>节标题：Downloading Files from the Switch / Uploading Files to the Switch</code></li>
+<li><code>上传节正文：To download files, perform the following steps:</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>统一约定：设备 → 电脑/TFTP 服务器 = download from the switch；电脑/TFTP → 设备 = upload to the switch。</li>
+<li>章首列表改成 &quot;Downloading Files from the Switch&quot; / &quot;Uploading Files to the Switch&quot;。</li>
+<li>上传节两句 download 改成 upload / transfer。</li>
+<li>注意：HTTP 上传（P.494 起）和 TFTP 的步骤说明也一并通读一遍。</li>
+</ol></div></article>
+<h2 class="sec" id="grp-P1">P1 应改（9 条）</h2>
+<article class="issue s-P1" id="P1-01" data-sev="P1">
+<header><span class="tag">P1-01</span><h3>表格编号错乱：续表误编号、重号、缺号</h3><p class="meta2"><span>类别：表格编号</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.173</td><td>第5章 › Configure the Router IP</td><td><code>Table 124 IP Basic Statistics (continued)</code>：前后都是 Table 65，应为 65</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 › Configure Routing Parameters for the Switch</td><td><code>Table 126 IPStatistics (continued)</code>：前后都是 Table 67，应为 67；题注还缺空格</td></tr>
+<tr><td class="pg">≈P.302</td><td>第7章 › Configure Multicast IGMP Settings</td><td><code>Table 166 Multicast IGMP Routing Interface Statistics</code>：前后是 115 和 117，应为 116</td></tr>
+<tr><td class="pg">≈P.314</td><td>第7章 › Configure PIM Settings</td><td>Table 124 Multicast PIM Neighbor（这个 124 是对的，但与上面误号重号）</td></tr>
+<tr><td class="pg">≈P.316</td><td>第7章 › Configure PIM Settings</td><td>Table 126 MulticastBSRCandidateConfiguration（126 是对的，题注粘连；与上面误号重号）</td></tr>
+<tr><td class="pg">≈P.431</td><td>第9章 › DHCP Snooping</td><td>Table 166 DAI Statistics（这个 166 是对的）</td></tr>
+<tr><td class="pg">≈P.256–267</td><td>第6章 OSPF → OSPFv3 之间</td><td>Table 96 之后直接是 Table 98，缺 97；请检查这一段是否有未编号的表</td></tr>
+<tr><td class="pg">≈P.509–510</td><td>附录A › Default Settings</td><td>同一张默认值表连续 3 次都是 <code>Table 183 Default Settings</code>，应只编一次，后面标 (continued)</td></tr>
+<tr><td class="pg">≈P.533–537</td><td>附录C › Abbreviations</td><td>同一张缩略语表被编成 Table 184、185、186、187 四张</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">全文 214 个表题注是手工输入的，不是 Word 题注，续表时直接复制了别处的编号。除上述外，其余编号连续。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>65 → 124 → 65</code></li>
+<li><code>67 → 126 → 67</code></li>
+<li><code>115 → 166 → 117</code></li>
+<li><code>96 → 98</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>续表只写 &quot;Table N. 表名 (continued)&quot;，沿用原编号，不占新号。</li>
+<li>长期做法：用 Word&quot;插入题注&quot;（标签 Table）自动编号，之后新增或删表不会再乱。</li>
+<li>改完做一次全书编号复核（我可以重新跑一遍校验脚本）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-02" data-sev="P1">
+<header><span class="tag">P1-02</span><h3>6 个章首&quot;本章包含&quot;列表与本章实际小节标题对不上</h3><p class="meta2"><span>类别：章节结构</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.7</td><td>第1章章首</td><td>列出 &quot;Valid documentation manuals and online help&quot;、&quot;Registering your product&quot;，正文没有这两个小节；&quot;Understanding the user management interface&quot; 与正文标题 &quot;Understanding the User Interface&quot; 不一致</td></tr>
+<tr><td class="pg">≈P.13</td><td>第2章章首</td><td>列出 &quot;Configuring Basic PoE&quot;（正文没有，本机无 PoE）、&quot;Timer Schedule&quot;（正文标题是 &quot;Scheduled Task Table&quot;）；漏列 IPv4 Management VLAN Overview、Time、Configuring DNS Settings、DHCP L2 Relay</td></tr>
+<tr><td class="pg">≈P.94</td><td>第4章章首</td><td>&quot;Layer 2 Multicast / Configuring MVR / Multiple Registration Protocol (MRP) Overview&quot; 对正文 &quot;Multicast / MVR / Multiple Registration Protocol Overview&quot;</td></tr>
+<tr><td class="pg">≈P.361</td><td>第9章章首</td><td>列表写 Traffic Control，正文标题是 Flow Control（UI 的 Security 二级 Tab 叫 Traffic Control）</td></tr>
+<tr><td class="pg">≈P.488</td><td>第11章章首</td><td>上传/下载方向反了（见 P0-10）</td></tr>
+<tr><td class="pg">≈P.512</td><td>附录B章首</td><td>列表 &quot;Virtual Local Area Networks (VLANs)&quot; 对正文 &quot;Virtual LANs (VLANs)&quot;</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">章首列表是手工打的，和正文标题没有联动，改过章节但没同步。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>第2章：Configuring Basic PoE / Timer Schedule</code></li>
+<li><code>第1章：Registering your product</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>章首列表逐条对照本章 Heading 2 重写。</li>
+<li>Registering your product：要么补写 OLYCOM 的产品注册/保修流程，要么删掉。</li>
+<li>第9章 Flow Control 小节的标题和 UI 菜单名要选一个统一（以真机为准）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-03" data-sev="P1">
+<header><span class="tag">P1-03</span><h3>Device View 被写成 Java applet，与实际界面不符</h3><p class="meta2"><span>类别：内容与产品不符</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.11</td><td>第1章 › Web Management Interface Device View</td><td></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">真机的 Device View 是普通网页里的前面板图（第1章自带截图可见），不是 Java applet；Java applet 在现代浏览器里也早已不支持，客户看到会以为要装 Java。该段是沿用他牌手册的描述。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>The DeviceView is a Java® applet that displays the ports on the switch.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>改成：&quot;Device View is a graphical front-panel display of the switch ports. It provides an alternate way to navigate to configuration and monitoring pages.&quot; 去掉 Java® 商标。</li>
+<li>顺手核对本节后面对 Device View 功能的描述是否都真实存在（点击端口跳转等）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-04" data-sev="P1">
+<header><span class="tag">P1-04</span><h3>端口速率描述前后矛盾，与 8×SFP+ 实机不符</h3><p class="meta2"><span>类别：内容与产品不符</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.11</td><td>第1章 › Interface Naming Conventions 正文</td><td>&quot;Physical ports are Gigabit interfaces&quot;</td></tr>
+<tr><td class="pg">≈P.11</td><td>第1章 › Table 2. Interface Naming Conventions</td><td>&quot;Gigabit and 10-Gigabit Ethernet interfaces&quot;</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">正文说物理口是千兆，表 2 说千兆和万兆，而 Device View 显示的是 1 个 console + 8 个 SFP+ 口。同一页三种说法。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Physical ports are Gigabit interfaces</code></li>
+<li><code>Physical ports are Gigabit and 10-Gigabit Ethernet interfaces</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>按实机统一，例如：&quot;Physical ports are SFP+ interfaces (1G/10G, depending on the installed module)&quot;（是否支持 1G 光模块以规格书为准）。</li>
+<li>Table 2 的端口示例 0/1、0/2、0/3 要和真机端口命名对照（见 Q-07）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-05" data-sev="P1">
+<header><span class="tag">P1-05</span><h3>&quot;保存配置&quot;一节：步骤缺字、结论语义错误</h3><p class="meta2"><span>类别：内容错误</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.489</td><td>第11章 › Saving the Configuration</td><td>步骤 &quot;Click and select the check box.&quot; 缺少复选框名称（疑似 UI 元素名被丢掉）</td></tr>
+<tr><td class="pg">≈P.489</td><td>第11章 › Saving the Configuration</td><td>&quot;The configuration changes you made are saved when the system restarts.&quot;</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">第二句说&quot;系统重启时才保存&quot;，与上文（点 Apply 保存，下次重启加载）矛盾，也容易让用户理解为&quot;要重启才会保存&quot;。原意应是&quot;保存后重启也不会丢&quot;。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Click and select the check box.</code></li>
+<li><code>The configuration changes you made are saved when the system restarts.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>补上复选框的真实名称（以真机为准）。</li>
+<li>改成：&quot;The saved configuration is retained across a system restart. The switch keeps all changes committed since the last save.&quot;</li>
+<li>路径 Maintenance &gt; Save Configuration &gt; Save Operation 也核对真机。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-06" data-sev="P1">
+<header><span class="tag">P1-06</span><h3>书名、产品名写法不统一，出版物列表来源不明</h3><p class="meta2"><span>类别：命名/版本</span><span>处理人：文档 + 你确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.1</td><td>封面与页眉</td><td><code>10G 8-SFP Series Managed Switch</code>（带 Series）</td></tr>
+<tr><td class="pg">≈P.1</td><td>封面副标题</td><td>User Manual；而文件名是 Software-Web-Configuration-Guide</td></tr>
+<tr><td class="pg">≈P.6</td><td>Available Publications 列表</td><td>写成 <code>10G 8-SFP Managed …</code>（无 Series）；列了 6 本手册，其中 Software Configuration Manual、Software Management Manual 与本手册定位重叠，且未必存在</td></tr>
+<tr><td class="pg">≈P.7</td><td>第1章开头</td><td><code>10G 8-SFP managed switch</code></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">同一产品在封面、页眉、正文、引用手册名里至少有三种叫法；本手册到底叫 User Manual 还是 Web Configuration Guide 也不一致。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>封面：10G 8-SFP Series Managed Switch / User Manual</code></li>
+<li><code>列表：10G 8-SFP Managed User Manual (this document)</code></li>
+<li><code>文件名：…Software-Web-Configuration-Guide…</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>定一个正式书名和型号写法（建议带上具体型号，而不是只写 &quot;10G 8-SFP&quot;）。</li>
+<li>封面、页眉、出版物列表、文件名、正文引用全部按它统一。</li>
+<li>出版物列表只保留确实会交付的手册（见 Q-06）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-07" data-sev="P1">
+<header><span class="tag">P1-07</span><h3>目录后面残留一行 &quot;AppendixCAcronyms and Abbreviations&quot;</h3><p class="meta2"><span>类别：残留段落</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.6</td><td>目录末尾、Available Publications 之前</td><td></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">目录转换残留，单词粘连，位置也不对。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>AppendixCAcronyms and Abbreviations</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>直接删除这一行（重建目录时会一并清掉）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-08" data-sev="P1">
+<header><span class="tag">P1-08</span><h3>表 1 按钮说明与界面不一致：Log out / Logout，缺 Save，Apply 的描述不完整</h3><p class="meta2"><span>类别：内容与产品不符</span><span>处理人：文档（真机确认）</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.10</td><td>第1章 › Table 1. Web Interface Command Buttons</td><td>按钮写成 &quot;Log out&quot;，界面右上角是 Logout</td></tr>
+<tr><td class="pg">≈P.10</td><td>第1章 › Table 1</td><td>Apply &quot;takes effect immediately&quot;，但没提需要 Save 才写入启动配置；表里也没有界面右上角常驻的 Save</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">界面右上角有 Save / Logout 两个常驻按钮，表 1 没有 Save；而第11章又要求通过 Save Operation 保存，读者会以为 Apply 之后就已永久保存。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Clicking the Log out button ends the session.</code></li>
+<li><code>Clicking the Apply button sends the updated configuration to the switch; the configuration change takes effect immediately.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>按钮名改成 Logout，增加 Save 一行。</li>
+<li>Apply 补一句：&quot;Changes take effect immediately but are not retained after a restart unless saved.&quot;（需研发确认真实行为后再写）。</li>
+</ol></div></article>
+<article class="issue s-P1" id="P1-09" data-sev="P1">
+<header><span class="tag">P1-09</span><h3>SDM 模板小节被放在 &quot;Configuring DNS Settings&quot; 下面</h3><p class="meta2"><span>类别：章节结构</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.45–46</td><td>第2章 › Configuring DNS Settings › Configuring the Switch Database Management Template Preference（三级标题）</td><td>步骤路径为 System Management &gt; Basic Management &gt; SDM Template Preference；紧跟其后的 Table 17 也在这里</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">SDM 模板偏好和 DNS 没有关系；真机里它在 System &gt; Management 左侧菜单下，与 Loopback Interface、Time 并列。放在 DNS 里读者找不到，目录也看不到（它只是三级标题）。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Configuring the Switch Database Management Template Preference</code></li>
+<li><code>Table17.SDMTemplatePreferenceSummary</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>把这一小节挪到 Initial Settings 的相关位置，或单独建一个二级标题 &quot;Configuring the SDM Template Preference&quot;。</li>
+<li>题注 Table17 本身也粘连（见 P0-09），一起修。</li>
+</ol></div></article>
+<h2 class="sec" id="grp-P2">P2 建议（3 条）</h2>
+<article class="issue s-P2" id="P2-01" data-sev="P2">
+<header><span class="tag">P2-01</span><h3>无效字符表里是框线字符；OUI 默认列表里 MAC 地址带空格</h3><p class="meta2"><span>类别：格式细节</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.11</td><td>第1章 › 无效字符表</td><td>一个单元格是框线字符 &quot;│&quot;（U+2502），不是竖线 &quot;|&quot;</td></tr>
+<tr><td class="pg">≈P.115</td><td>第4章 › Auto-VoIP › 默认 OUI 列表</td><td><code>00:03:6 B-CISCO1</code>、<code>00:0 F:E2-H3C</code> 的 MAC 中间有空格；同列表其他条目也要检查</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">格式性错误。OUI 空格是粘连/断字残留，MAC 写错会误导。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>00:03:6 B-CISCO1</code></li>
+<li><code>00:0 F:E2-H3C</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>无效字符表该格改成 &quot;|&quot;（并确认真机是否真的禁用这个字符）。</li>
+<li>OUI 列表逐条对照真机默认值重打。</li>
+</ol></div></article>
+<article class="issue s-P2" id="P2-02" data-sev="P2">
+<header><span class="tag">P2-02</span><h3>374 张图只有 2 个图题注，且没有任何替代文字</h3><p class="meta2"><span>类别：图表</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.527</td><td>附录B › 802.1X</td><td><code>Figure 1. 802.1XA uthenticationRoles</code>：题注本身有断字和粘连</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B › MSTP</td><td>Figure 2. MSTP sample configuration</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">截图类图片不加题注是常见做法，但拓扑示意图应有题注；所有图片都缺替代文字，对读屏和合规要求不友好（欧美 B2B 客户有时会要求）。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Figure 1. 802.1XA uthenticationRoles</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>拓扑图补题注，改用 Word 题注。</li>
+<li>关键图片补替代文字（右键图片 → 查看替代文字）。优先级低，放在其他问题之后。</li>
+</ol></div></article>
+<article class="issue s-P2" id="P2-03" data-sev="P2">
+<header><span class="tag">P2-03</span><h3>修订页、文档属性可以更规范</h3><p class="meta2"><span>类别：文档元数据</span><span>处理人：文档</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.2</td><td>修订历史表</td><td>Publication Release Number = 2026-1109-01，Release Date = November 2026，Remarks = First release</td></tr>
+<tr><td class="pg">文件属性</td><td>文档属性</td><td>创建时间 2021-08-14（沿用旧模板），作者/最后修改者为空</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">不算硬伤。发布号编码规则没有说明；文档属性里还留着旧模板的创建时间。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>创建：2021-08-14；修改：2026-11-27</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>发布号建议说明规则（年-月日-序号），并和&quot;适用固件版本&quot;一起放在封面或修订页。</li>
+<li>文档属性里填标题、主题、作者（OLYCOM）。</li>
+</ol></div></article>
+<h2 class="sec" id="grp-Q">Q 待确认（10 条）</h2>
+<article class="issue s-Q" id="Q-01" data-sev="Q">
+<header><span class="tag">Q-01</span><h3>UI 有 BFD、BGP、CLI Paging、Certification Code 等入口，手册没有对应章节</h3><p class="meta2"><span>类别：功能覆盖</span><span>处理人：研发确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.21</td><td>第2章 › Device Information 截图</td><td>&quot;Device Status and Quick Configurations&quot; 列出 BFD、BGP、GVRP、UDP Relay、SSL、SSH、Telnet、CLI Paging 等；手册里 BFD 0 次，BGP 只出现在缩略语和 ACL 端口名里，没有配置章节</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">不确定是手册漏写，还是 UI 上有入口但功能没做。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>手册全文检索：BFD = 0 处；BGP = 仅缩略语与 ACL 端口名</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>请研发确认这些功能在 Web 里有没有配置页：有 → 手册要补章节；没有 → 该状态页应隐藏相应行。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-02" data-sev="Q">
+<header><span class="tag">Q-02</span><h3>&quot;The default user name is invalid.&quot; 含义不清</h3><p class="meta2"><span>类别：语义不清</span><span>处理人：研发确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.363</td><td>第9章 › Managing Security Settings › Local Switch Users › 新建用户步骤 2</td><td></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">与第1章写的默认账号 admin 并存，读者不知道&quot;默认用户名无效&quot;指什么（不能再创建同名用户？还是默认名不可用？）。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>…Valid characters include all alphanumeric characters as well as the hyphen (-) and underscore (_) characters. The default user name is invalid.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>确认固件行为后改写成明确的一句，如 &quot;You cannot create a user named admin.&quot;（以真机为准）。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-03" data-sev="Q">
+<header><span class="tag">Q-03</span><h3>几个沿用来的数值需以固件为准</h3><p class="meta2"><span>类别：数值待核</span><span>处理人：研发确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.10</td><td>第1章</td><td>用户自定义字段 1–159 个字符</td></tr>
+<tr><td class="pg">≈P.11</td><td>第1章 › Table 2</td><td>CPU 管理接口示例 5/1</td></tr>
+<tr><td class="pg">≈P.115</td><td>第4章 › Auto-VoIP</td><td>最多 128 个 OUI；描述最长 32 字符</td></tr>
+<tr><td class="pg">全文</td><td>各小节参数范围</td><td>&quot;255 characters&quot;、&quot;up to 64 characters&quot; 等范围值</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">159、5/1 这类不常见数值多半是沿用他牌手册，未必适用本机。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>User-defined fields can contain 1 to 159 characters …</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>由研发给一份&quot;字段长度/容量上限&quot;清单，对照修改；至少核对上面三处。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-04" data-sev="Q">
+<header><span class="tag">Q-04</span><h3>附录A默认值需与真机逐项对照</h3><p class="meta2"><span>类别：默认值</span><span>处理人：研发确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.509–511</td><td>附录A › Default Settings</td><td>3 张表（题注都是 Table 183）</td></tr>
+<tr><td class="pg">≈P.21</td><td>第2章 › Device Information 截图</td><td>截图里 Telnet、Web、SNMP、DNS Resolver、RIP、BGP 显示 Enabled</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">未逐项核对，只发现截图里的默认状态很可能和附录不完全一致。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>截图：Telnet Enabled / RIP Enabled / BGP Enabled</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>以出厂默认配置的真机为准，逐项对照附录A。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-05" data-sev="Q">
+<header><span class="tag">Q-05</span><h3>默认账号 admin/admin，手册没有任何改密码提示</h3><p class="meta2"><span>类别：安全提示（建议）</span><span>处理人：你确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.10</td><td>第1章 › Accessing and Logging In to the Switch Through a Web Browser</td><td>The default administrator user name is admin and the default administrator password is admin.</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">不算错误。面向欧美 B2B 客户，审计时常会要求&quot;首次登录强制/提示修改默认密码&quot;。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>The default administrator user name is admin and the default administrator password is admin.</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>如果固件有强制改密，写进手册；没有的话，加一条 Note 建议首次登录后立即修改默认密码。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-06" data-sev="Q">
+<header><span class="tag">Q-06</span><h3>出版物列表里的 6 本手册是否真实存在</h3><p class="meta2"><span>类别：文档集</span><span>处理人：你确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.6</td><td>Available Publications and Online Help</td><td>Hardware Installation / Module Installation / Software Configuration / User Manual / Command Line Reference / Software Management</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">列表是沿用来的，手册集合是否真的会交付未知。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>A series of documents supporting your managed switch has been published, including the following:</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>只保留会交付的手册；&quot;has been published&quot; 改成客户能找到的真实获取方式。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-07" data-sev="Q">
+<header><span class="tag">Q-07</span><h3>端口命名示例 0/1、0/2 与 UI 里的 1–8 是否一致</h3><p class="meta2"><span>类别：端口命名</span><span>处理人：研发确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.11</td><td>第1章 › Table 2</td><td>示例 0/1、0/2、0/3</td></tr>
+<tr><td class="pg">≈P.11</td><td>第1章 Device View 截图</td><td>前面板图上端口标号为 1–8</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">不确定端口配置页和状态页里端口到底显示成 0/1 还是 1。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>Device View 端口标号：1 2 3 4 5 6 7 8</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>以端口配置页的实际显示为准改 Table 2；全文端口示例同步。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-08" data-sev="Q">
+<header><span class="tag">Q-08</span><h3>OUI 默认列表里的 Siemens/Cisco/H3C/Nitsuko 是否保留</h3><p class="meta2"><span>类别：品牌展示</span><span>处理人：你确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.115</td><td>第4章 › Auto-VoIP</td><td>默认 OUI 列表（截图里也是这几条）</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">这是设备默认配置本身，不算错，但属于对外手册里出现他牌名称。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>00:01:E3-SIEMENS / 00:03:6B-CISCO1 / 00:12:43-CISCO2 / 00:0F:E2-H3C / 00:60:B9-NITSUKO</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>如果固件默认值可改，可以去掉；不改的话保留并确保 MAC 书写正确（见 P2-01）。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-09" data-sev="Q">
+<header><span class="tag">Q-09</span><h3>浏览器要求只写了 HTML 4.0 / HTTP 1.1</h3><p class="meta2"><span>类别：运行环境</span><span>处理人：你确认</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">≈P.8</td><td>第1章 › Software Requirements for Using the Web Interface</td><td></td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">写法过时，客户无法据此判断是否兼容。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>HTML version 4.0 or later / HTTP version 1.1 or later</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>改成已测试的浏览器和版本（如 Chrome / Edge / Firefox 最新版），并注明分辨率建议。</li>
+</ol></div></article>
+<article class="issue s-Q" id="Q-10" data-sev="Q">
+<header><span class="tag">Q-10</span><h3>还没覆盖的部分</h3><p class="meta2"><span>类别：审核覆盖</span><span>处理人：后续</span></p></header>
+<div class="body"><h4>位置</h4><div class="tblwrap"><table><thead><tr><th>页码</th><th>位置</th><th>说明</th></tr></thead><tbody>
+<tr><td class="pg">全文</td><td>参数说明与固件逐项核对</td><td>未做</td></tr>
+<tr><td class="pg">全文</td><td>正文步骤与截图逐张对应</td><td>只目视了 4 张截图，其余 370 张只做了 OCR 关键词扫描（OCR 识别不了中文）</td></tr>
+<tr><td class="pg">≈P.165–334</td><td>第5–7章技术内容（Routing/OSPF/Multicast）</td><td>这三章粘连严重，技术准确性需要在修复文字后再审</td></tr>
+</tbody></table></div>
+<h4>错在哪</h4><p style="margin:4px 0">这些需要真机或修复文字后才能核。</p>
+<h4>原文 / 证据</h4><ul class="ev">
+<li><code>—</code></li>
+</ul><h4>怎么改</h4><ol class="fix">
+<li>发我菜单树/真机访问方式或修复后的版本，我可以接着审。</li>
+</ol></div></article>
+<details class="app" id="appA"><summary>附录 A　单词粘连段落清单（439 段）</summary><div class="tblwrap"><table><thead><tr><th>页码</th><th>章节</th><th>粘连片段（节选）</th></tr></thead><tbody>
+<tr><td class="pg">≈P.46</td><td>第2章 Configuring System Information › Configuring DNS Settings</td><td class="ex">Table17.SDMTemplatePreferenceSummary</td></tr>
+<tr><td class="pg">≈P.127</td><td>第4章 Configuring Switching Information › Spanning Tree Protocol</td><td class="ex">AutoCalculatedExternal Port Path Cost</td></tr>
+<tr><td class="pg">≈P.163</td><td>第4章 Configuring Switching Information › Multiple Registration Protocol Overview</td><td class="ex">…ices in anetwork. MRPprovidesanapplicationtoregisterattributessuchasbandwidthforagivenAVstream and MAC address i…</td></tr>
+<tr><td class="pg">≈P.163</td><td>第4章 Configuring Switching Information › Multiple Registration Protocol Overview</td><td class="ex">MultipleStreamReservationProtocol (MSRP)</td></tr>
+<tr><td class="pg">≈P.163</td><td>第4章 Configuring Switching Information › Multiple Registration Protocol Overview</td><td class="ex">…or many talkers). Eachflowrequiresspecificbandwidth, frame rate, and …</td></tr>
+<tr><td class="pg">≈P.165</td><td>第4章 Configuring Switching Information › Multiple Registration Protocol Overview</td><td class="ex">MVRPregistersVLANsinthenetwork, enabling automat…</td></tr>
+<tr><td class="pg">≈P.165</td><td>第4章 Configuring Switching Information › Multiple Registration Protocol Overview</td><td class="ex">Networkattributesarelikelytochangefrequently, requiring reconf…</td></tr>
+<tr><td class="pg">≈P.166</td><td>第5章 Routing</td><td class="ex">ConfigureVirtualRouterRedundancyProtocol</td></tr>
+<tr><td class="pg">≈P.167</td><td>第5章 Routing › Manage Routes</td><td class="ex">…P Addressdisplays theoutgoingrouterIPaddresstousewhenforwardingtraffictothenextrouter (if any) in the p…</td></tr>
+<tr><td class="pg">≈P.167</td><td>第5章 Routing › Manage Routes</td><td class="ex">Youcanspecifythepreferencevalue (sometimes called…</td></tr>
+<tr><td class="pg">≈P.167</td><td>第5章 Routing › Manage Routes</td><td class="ex">… specified route. Thepossibilitiesareoneofthe following:</td></tr>
+<tr><td class="pg">≈P.168</td><td>第5章 Routing › Manage Routes</td><td class="ex">Administrativecostofthepathtothedestination. If no value is e…</td></tr>
+<tr><td class="pg">≈P.168</td><td>第5章 Routing › Manage Routes</td><td class="ex">…utes,120 for RIP. Thesevaluesarearbitraryvaluesintherangeof1to255 andare inde…</td></tr>
+<tr><td class="pg">≈P.170</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">If thisisenabledgloballyandonaninterfacelevel, then only the ro…</td></tr>
+<tr><td class="pg">≈P.171</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…e is 100 packets. Whentheburstintervalis0, then configurin…</td></tr>
+<tr><td class="pg">≈P.171</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">UseClick toconfigureGlobalDefaultGatewaytoedittheGlobalDefaultGatewayfield.</td></tr>
+<tr><td class="pg">≈P.171</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…se Global Default Gatewaytosettheglobaldefaultgatewaytothemanuallyconfiguredvalue. Adefault gateway…</td></tr>
+<tr><td class="pg">≈P.172</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…ample,0.0.0.0)and addressesofunsupportedclasses (ClassE). For ent…</td></tr>
+<tr><td class="pg">≈P.173</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…inal destination. InentitiesthatdonotactasIPgateways, this counter inc…</td></tr>
+<tr><td class="pg">≈P.173</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…ion. This counter doesnotincludeanydatagramscountedinipForwDatagrams.</td></tr>
+<tr><td class="pg">≈P.173</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…hat a host cannot routebecauseallofitsdefaultgatewaysaredown.</td></tr>
+<tr><td class="pg">≈P.174</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">ThenumberofICMPrimestamp reply messages re…</td></tr>
+<tr><td class="pg">≈P.175</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">…CMP layer such as theinabilityofIPtoroutetheresultantdatagram. In some implemen…</td></tr>
+<tr><td class="pg">≈P.175</td><td>第5章 Routing › ConfiguretheRouterIP</td><td class="ex">The numberofICMPaddressmaskrequestmessagessent.</td></tr>
+<tr><td class="pg">≈P.176</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">Use Routing ModetoselectEnableorDisable.</td></tr>
+<tr><td class="pg">≈P.176</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">… packets that are allowedperburstinterval.</td></tr>
+<tr><td class="pg">≈P.176</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…mit Burst Size to controltheICMPerrorpacketsbyspecifying the number of ICM…</td></tr>
+<tr><td class="pg">≈P.176</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">UseClick toConfigureGlobalDefaultGatewaytoedittheGlobalDefaultGatewayfield.</td></tr>
+<tr><td class="pg">≈P.176</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…se Global Default Gatewaytosettheglobaldefaultgatewaytothemanuallyconfiguredvalue.</td></tr>
+<tr><td class="pg">≈P.177</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…an be configured. Ifyouinvokethiscommandmultiple times, each comma…</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…e total number of inputdatagramsreceived from interfaces, …</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…inal destination. InentitiesthatdonotactasIPgateways, this counter inc…</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…ived successfully butdiscardedbecauseofanunknownorunsupportedprotocol.</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">… of buffer space. Thiscounterdoesnotincludeanydatagramsdiscardedwhileawaitingre-assembly.</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…ion. This counter doesnotincludeanydatagramscountedinipForwDatagrams.</td></tr>
+<tr><td class="pg">≈P.178</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…e held while they areawaitingreassemblyatthisentity.</td></tr>
+<tr><td class="pg">≈P.181</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…. This value does notincludeerrorsdiscoveredoutsidetheICMPLayersuchastheinabilityofIPtoroutetheresultantdatagram. In some implemen…</td></tr>
+<tr><td class="pg">≈P.182</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…ng&gt;IP&gt;Advanced&gt;IP InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.182</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton. The entry corres…</td></tr>
+<tr><td class="pg">≈P.182</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…ess Configuration MethodtoenterthemethodbywhichanIPaddressisconfigured on the interface.</td></tr>
+<tr><td class="pg">≈P.183</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">UseEncapsulationTypetoselectthelinklayerencapsulationtype for packets trans…</td></tr>
+<tr><td class="pg">≈P.184</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…IP Address field, addasecondaryIPaddresstotheselectedinterface.</td></tr>
+<tr><td class="pg">≈P.184</td><td>第5章 Routing › Configure Routing Parameters for the Switch</td><td class="ex">…n of theinterface’sIPaddressthatisusedtoidentifytheattached network. This val…</td></tr>
+<tr><td class="pg">≈P.185</td><td>第5章 Routing › IPv6</td><td class="ex">… Hop Limit field, enteravaluefortheunicasthopcountused in IPv6 packets o…</td></tr>
+<tr><td class="pg">≈P.185</td><td>第5章 Routing › IPv6</td><td class="ex">IntheICMPv6RateLimitErrorIntervalfield, specifythenumber…</td></tr>
+<tr><td class="pg">≈P.185</td><td>第5章 Routing › IPv6</td><td class="ex">… this field to 0. Thevalidrateintervalmustbeintherange0to2147483647mseco…</td></tr>
+<tr><td class="pg">≈P.187</td><td>第5章 Routing › IPv6</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.The entry corresp…</td></tr>
+<tr><td class="pg">≈P.187</td><td>第5章 Routing › IPv6</td><td class="ex">Click EnableorDisableintheIPv6Modelist.</td></tr>
+<tr><td class="pg">≈P.187</td><td>第5章 Routing › IPv6</td><td class="ex">…e list, select to EnableorDisabletheroutingmodeofaninterface. The default is D…</td></tr>
+<tr><td class="pg">≈P.187</td><td>第5章 Routing › IPv6</td><td class="ex">… Admin Mode list, selecttoEnableorDisableIPv6mode.</td></tr>
+<tr><td class="pg">≈P.188</td><td>第5章 Routing › IPv6</td><td class="ex">IntheAdvNSIntervalfield, specify there tr…</td></tr>
+<tr><td class="pg">≈P.188</td><td>第5章 Routing › IPv6</td><td class="ex">…le to specify the routeradvertisementotherstatefulconfigurationflag.</td></tr>
+<tr><td class="pg">≈P.188</td><td>第5章 Routing › IPv6</td><td class="ex">…or Disable router advertisementsuppression on an interface.</td></tr>
+<tr><td class="pg">≈P.188</td><td>第5章 Routing › IPv6</td><td class="ex">In the DestinationUnreachables list, select to E…</td></tr>
+<tr><td class="pg">≈P.188</td><td>第5章 Routing › IPv6</td><td class="ex">… of an interface. ThedefaultvalueisDisable.</td></tr>
+<tr><td class="pg">≈P.189</td><td>第5章 Routing › IPv6</td><td class="ex">IntheEUI64list, selecttoEnableorDisablethespecified64-bit unicast pre…</td></tr>
+<tr><td class="pg">≈P.189</td><td>第5章 Routing › IPv6</td><td class="ex">InthePreferredLifeTimefield, specify the rout…</td></tr>
+<tr><td class="pg">≈P.189</td><td>第5章 Routing › IPv6</td><td class="ex">Thisspecifieswhethertheselectedprefixcanbeusedforon-link determinatio…</td></tr>
+<tr><td class="pg">≈P.190</td><td>第5章 Routing › IPv6</td><td class="ex">…the IPV6 address. ThestateisTENTifroutingisdisabledorDADfails. The state is Act…</td></tr>
+<tr><td class="pg">≈P.192</td><td>第5章 Routing › IPv6</td><td class="ex">ReceivedDatagramsDiscardedDueToMTU</td></tr>
+<tr><td class="pg">≈P.192</td><td>第5章 Routing › IPv6</td><td class="ex">…size exceeded the linkMTUofoutgoinginterface.</td></tr>
+<tr><td class="pg">≈P.192</td><td>第5章 Routing › IPv6</td><td class="ex">…for example, ::0) andunsupportedaddresses (such as addresse…</td></tr>
+<tr><td class="pg">≈P.192</td><td>第5章 Routing › IPv6</td><td class="ex">ReceivedDatagramsDiscardedDutToTruncatedData</td></tr>
+<tr><td class="pg">≈P.192</td><td>第5章 Routing › IPv6</td><td class="ex">… of buffer space. Thiscounterdoesnotincludeanydatagramsdiscardedwhileawaitingre-assembly.</td></tr>
+<tr><td class="pg">≈P.193</td><td>第5章 Routing › IPv6</td><td class="ex">…sthat this entity successfullytransmitted from this output …</td></tr>
+<tr><td class="pg">≈P.193</td><td>第5章 Routing › IPv6</td><td class="ex">DatagramsFailedToFragment</td></tr>
+<tr><td class="pg">≈P.194</td><td>第5章 Routing › IPv6</td><td class="ex">Thenumberofmulticastpacketsreceivedbytheinterface.</td></tr>
+<tr><td class="pg">≈P.194</td><td>第5章 Routing › IPv6</td><td class="ex">ThenumberofICMPDestinationUnreachablemessagesreceivedbytheinterface.</td></tr>
+<tr><td class="pg">≈P.194</td><td>第5章 Routing › IPv6</td><td class="ex">ThenumberofICMPPacketTooBigmessagesreceivedbytheinterface.</td></tr>
+<tr><td class="pg">≈P.195</td><td>第5章 Routing › IPv6</td><td class="ex">ICMPv6MessagesNotTransmittedDueToError</td></tr>
+<tr><td class="pg">≈P.195</td><td>第5章 Routing › IPv6</td><td class="ex">…theinabilityofIPv6toroutetheresultantdatagram. In some implemen…</td></tr>
+<tr><td class="pg">≈P.196</td><td>第5章 Routing › IPv6</td><td class="ex">…ation Unreachable/CommunicationAdministratively Prohibited messag…</td></tr>
+<tr><td class="pg">≈P.198</td><td>第5章 Routing › IPv6</td><td class="ex">ICMPv6 Group MembershipResponseMessages Transmitted</td></tr>
+<tr><td class="pg">≈P.198</td><td>第5章 Routing › IPv6</td><td class="ex">UsetheSearchByfieldtosearch for IPv6 routes b…</td></tr>
+<tr><td class="pg">≈P.198</td><td>第5章 Routing › IPv6</td><td class="ex">Theinterfacewhosesettingsaredisplayedinthe current table row…</td></tr>
+<tr><td class="pg">≈P.199</td><td>第5章 Routing › IPv6</td><td class="ex">Reach. PositiveconfirmationwasreceivedwithinthelastReachableTimemillisecondsthattheforwardpathtotheneighborwasfunctioningproperly. While in REACH s…</td></tr>
+<tr><td class="pg">≈P.199</td><td>第5章 Routing › IPv6</td><td class="ex">…e in STALE state, thedevicetakesnoactionuntilapacketissent.</td></tr>
+<tr><td class="pg">≈P.199</td><td>第5章 Routing › IPv6</td><td class="ex">…OBE_TIME seconds. IfnoreachabilityconfirmationisreceivedwithinDELAY_FIRST_PROBE_TIME …</td></tr>
+<tr><td class="pg">≈P.200</td><td>第5章 Routing › IPv6</td><td class="ex">Click fromtheInterfacelisttospecify in unit/slot/port…</td></tr>
+<tr><td class="pg">≈P.200</td><td>第5章 Routing › IPv6</td><td class="ex">Specify the route Preferenceoftheconfiguredroute.</td></tr>
+<tr><td class="pg">≈P.201</td><td>第5章 Routing › IPv6</td><td class="ex">…y other protocol. Thebestroutetoadestinationischosenbyselectingtheroute with the lowest p…</td></tr>
+<tr><td class="pg">≈P.202</td><td>第5章 Routing › VLAN Overview</td><td class="ex">…led for the VLAN, andtheMACDAofaninboundunicastpacketisthatoftheinternal bridge-router int…</td></tr>
+<tr><td class="pg">≈P.203</td><td>第5章 Routing › VLAN Overview</td><td class="ex">UseIPAddresstoentertheIPaddresstobeconfigured for the VLAN rout…</td></tr>
+<tr><td class="pg">≈P.203</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">…net Protocol (IP) andisusedtotranslateanIPaddress to a media (MAC) …</td></tr>
+<tr><td class="pg">≈P.204</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">…etwork. ARP cache entriesarelearnedbyexaminingthesourceinformationintheARPpacketpayloadfields, regardlessof whe…</td></tr>
+<tr><td class="pg">≈P.206</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">UseIPAddresstoentertheIPaddress to add.</td></tr>
+<tr><td class="pg">≈P.206</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">ItmustbetheIPaddressofadevice on a subnet attac…</td></tr>
+<tr><td class="pg">≈P.208</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">ThestaticARPentryisaddedtotheswitch.</td></tr>
+<tr><td class="pg">≈P.208</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">TodeletetheselectedstaticARPentryfromtheswitch,Click Delete.</td></tr>
+<tr><td class="pg">≈P.208</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">… enter an integer thatspecifiesthemaximumnumberofentriesfortheARPcache.</td></tr>
+<tr><td class="pg">≈P.209</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">Totalnumberofentriesinthe ARP table.</td></tr>
+<tr><td class="pg">≈P.209</td><td>第5章 Routing › Address Resolution Protocol Overview</td><td class="ex">Totalnumberofconfigured static entries in…</td></tr>
+<tr><td class="pg">≈P.211</td><td>第5章 Routing › Configure RIP</td><td class="ex">IntheDefaultInformationOriginatefield,select to Enable …</td></tr>
+<tr><td class="pg">≈P.212</td><td>第5章 Routing › Configure RIP</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.</td></tr>
+<tr><td class="pg">≈P.212</td><td>第5章 Routing › Configure RIP</td><td class="ex">…end RIP version 2–formattedpacketsthroughbroadcast.</td></tr>
+<tr><td class="pg">≈P.212</td><td>第5章 Routing › Configure RIP</td><td class="ex">Click EnableorDisablefromtheRIPModelist.</td></tr>
+<tr><td class="pg">≈P.212</td><td>第5章 Routing › Configure RIP</td><td class="ex">…e, you must first enablenetworkdirectedbroadcastmodeonthecorrespondinginterface. The default valu…</td></tr>
+<tr><td class="pg">≈P.213</td><td>第5章 Routing › Configure RIP</td><td class="ex">…ribute Mode list, selecttoEnableorDisableRIPredistributemode.The default is Di…</td></tr>
+<tr><td class="pg">≈P.213</td><td>第5章 Routing › Configure RIP</td><td class="ex">UsetheDistributeListfieldtosettheaccesslistthatfilterstheroutestoberedistributedbythe destination proto…</td></tr>
+<tr><td class="pg">≈P.214</td><td>第5章 Routing › Configure RIP</td><td class="ex">Tip: A1inthemaskindicatesadonotcareinthecorrespondingaddressbit.</td></tr>
+<tr><td class="pg">≈P.215</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">… Discovery&gt;Router DiscoveryConfiguration.</td></tr>
+<tr><td class="pg">≈P.215</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">Use Interfacetoselecttherouterinterface.</td></tr>
+<tr><td class="pg">≈P.215</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">Use Advertise AddresstoselectEnableorDisable.</td></tr>
+<tr><td class="pg">≈P.215</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">…time (in seconds) allowedbetweenrouteradvertisementssentfromtheinterface.</td></tr>
+<tr><td class="pg">≈P.217</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">…value (inseconds) tobeusedasthelifetimefieldinrouter advertisements se…</td></tr>
+<tr><td class="pg">≈P.217</td><td>第5章 Routing › Configure Router Discovery</td><td class="ex">…ence level of the routerasadefaultrouterrelativeto other routers on …</td></tr>
+<tr><td class="pg">≈P.217</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">ConfigureVirtualRouterRedundancyProtocol</td></tr>
+<tr><td class="pg">≈P.217</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">TheVRIDfieldisconfigurableonlyifyouarecreatinganewvirtualrouter. Enter the VRID. …</td></tr>
+<tr><td class="pg">≈P.219</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">TheVRIDfieldisconfigurableonlyifyouarecreatinganewvirtualrouter. The valid values…</td></tr>
+<tr><td class="pg">≈P.219</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">…outer&#x27;s priority, providedthemasterisnottheownerofthevirtualrouter IP address. The d…</td></tr>
+<tr><td class="pg">≈P.220</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">0-None. No authenticationisperformed. The default is N…</td></tr>
+<tr><td class="pg">≈P.220</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">…the Status field, selecttheActiveorInactive option to start o…</td></tr>
+<tr><td class="pg">≈P.220</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">…VRRP and a backup virtualroutertransitionstobecomeanewmaster.</td></tr>
+<tr><td class="pg">≈P.222</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">Thenonconfigurablefield, Tracked Interfac…</td></tr>
+<tr><td class="pg">≈P.224</td><td>第5章 Routing › ConfigureVirtualRouterRedundancyProtocol</td><td class="ex">TheVRIDfortheselectedvirtualrouter.</td></tr>
+<tr><td class="pg">≈P.227</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…integer in dotted-decimalformatthatuniquelyidentifiestherouter within the autono…</td></tr>
+<tr><td class="pg">≈P.227</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">… Originate field, selecttheEnableorDisable option.</td></tr>
+<tr><td class="pg">≈P.227</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ou select Enable, OSPForiginatesanexternalLSAadvertisingadefaultroute(0.0.0.0/0.0.0.0).…</td></tr>
+<tr><td class="pg">≈P.227</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">… option is False, OSPForiginatesadefaultrouteonlyifadefaultrouteisalreadyintherouter’sroutingtable.</td></tr>
+<tr><td class="pg">≈P.229</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ou select Enable, OSPFisactivatedfortheswitch. The default valu…</td></tr>
+<tr><td class="pg">≈P.229</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">ConfiguretheSPFDelayTime.</td></tr>
+<tr><td class="pg">≈P.229</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…lay; that is, the SPFcalculationisstarted upon a topology c…</td></tr>
+<tr><td class="pg">≈P.229</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">ConfiguretheSPFHoldTime.</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…o delay; that is, twoSPFcalculationscanbedone, one immediately …</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">UsetheExternalLSDBLimitfieldtosetthenumberoftheexternalLSDBlimitforOSPF.</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…et identically in allroutersattachedtotheOSPFbackboneand/or any regular OS…</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">UsetheMaximumPathsfieldtosetthenumberofpathsthatOSPFcanreport for a given desti…</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…st is configured, thelinkcostiscomputedbydividing the reference ban…</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">… from the list to configuretheglobalpassivemodesettingforallOSPFinterfaces.</td></tr>
+<tr><td class="pg">≈P.230</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Configuringthisfieldoverwritesanypresentinterfacelevelpassivemodesetting. OSPF does not fo…</td></tr>
+<tr><td class="pg">≈P.231</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…iven OSPF area, a routeroriginatesseveralLSAs. Each router orig…</td></tr>
+<tr><td class="pg">≈P.232</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.232</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.233</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…tering the metric valuetobeappliedforthedefaultrouteadvertised to the stub area.</td></tr>
+<tr><td class="pg">≈P.233</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Theareaisconfiguredasastub area.</td></tr>
+<tr><td class="pg">≈P.234</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.235</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…tric Value field, setthedefaultmetricvaluefordefaultinformationoriginate. The value range …</td></tr>
+<tr><td class="pg">≈P.236</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Candidate. Causetheroutertoparticipateinthetranslatorelectionprocesswhenitattainsborderrouterstatus.</td></tr>
+<tr><td class="pg">≈P.236</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">IntheTranslatorStabilityInterval field, configure …</td></tr>
+<tr><td class="pg">≈P.236</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">TheareaisconfiguredasanNSSAarea.</td></tr>
+<tr><td class="pg">≈P.236</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.237</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…k state database, andtocomparethelinkstatedatabaseoftworouters.</td></tr>
+<tr><td class="pg">≈P.239</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton. The entry corres…</td></tr>
+<tr><td class="pg">≈P.239</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…nable admin mode. Thefollowinginformationisdisplayedonlyif admin mode is ena…</td></tr>
+<tr><td class="pg">≈P.239</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…. The defaultis1, whichisthehighestrouterpriority. A value of 0 ind…</td></tr>
+<tr><td class="pg">≈P.239</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">ConfiguretheRetransmitIntervalbyenteringtheOSPFretransmitintervalforthespecifiedinterface.</td></tr>
+<tr><td class="pg">≈P.240</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…dvertisements for adjacenciesbelongingtothisrouterinterface. This value is al…</td></tr>
+<tr><td class="pg">≈P.240</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…nfigure the Hello IntervalbyenteringtheOSPFhellointervalforthespecifiedinterfaceinseconds.</td></tr>
+<tr><td class="pg">≈P.240</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…value is Disable (MTUmismatchdetectionisenabled).</td></tr>
+<tr><td class="pg">≈P.240</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">ConfigurePassiveModebyselecting Enable or Disable…</td></tr>
+<tr><td class="pg">≈P.240</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ult, meaning that thepassivemodedefaultisDisable.</td></tr>
+<tr><td class="pg">≈P.241</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">YouarepromptedtoenteranIDonlyifyouselectEncryptastheauthenticationtype. The I Dis a numb…</td></tr>
+<tr><td class="pg">≈P.241</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.242</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ers are disabled, andtherearenoadjacenciesassociatedwiththeinterface.</td></tr>
+<tr><td class="pg">≈P.242</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ware or software. Theinterfaceisunavailableforregulardatatraffic. You can get info…</td></tr>
+<tr><td class="pg">≈P.242</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…d to the network. TheroutermustalsooriginateanetworkLSAforthenetworknode. The network LSA …</td></tr>
+<tr><td class="pg">≈P.242</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…attached network. Itispromotedtodesignatedrouterifthepresentdesignatedrouterfails. The route resta …</td></tr>
+<tr><td class="pg">≈P.242</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…e is connected to abroadcastonwhichotherroutersarethedesignatedrouterandbackupdesignatedrouter. The router attem…</td></tr>
+<tr><td class="pg">≈P.243</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…vertising router. ThedesignatedrouterisidentifiedherebyitsrouterID. The value 0.0.0.…</td></tr>
+<tr><td class="pg">≈P.244</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.244</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…s initially zero, andiscalculatedineachSPFpass.</td></tr>
+<tr><td class="pg">≈P.244</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ce and is not the AllDrRoutersorAllSpfRoutersmulticast addresses.</td></tr>
+<tr><td class="pg">≈P.247</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…. OnNBMAnetworks, hellopacketscanstillbesenttoDownneighbors, although ata red…</td></tr>
+<tr><td class="pg">≈P.247</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…eighbor. However, bidirectionalcommunicationwasnotyetestablishedwiththeneighbor (for example, the…</td></tr>
+<tr><td class="pg">≈P.247</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Exchange Start. Thisisthefirststepincreatinganadjacencybetweenthetwoneighboring routers. The goal…</td></tr>
+<tr><td class="pg">≈P.247</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Exchange. Therouterisdescribingitsentirelinkstatedatabasebysendingdatabasedescriptionpacketstotheneighbor. The link state r…</td></tr>
+<tr><td class="pg">≈P.249</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Neighbor uptime; howlongsincetheadjacencylastreachedtheFullstate.</td></tr>
+<tr><td class="pg">≈P.250</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…iguration screen. TochangetherouterIDyoumustfirstdisableOSPF. After you set th…</td></tr>
+<tr><td class="pg">≈P.252</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">TheOptionsfieldinthelinkstateadvertisementheaderindicateswhichoptional capabilities are …</td></tr>
+<tr><td class="pg">≈P.252</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…rded according to thestandardspecifications.</td></tr>
+<tr><td class="pg">≈P.253</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…value is 0.0.0.0, althoughthisisnotavalid router ID.</td></tr>
+<tr><td class="pg">≈P.255</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">ThelinkstateIDidentifiesthepieceofthe routing domain th…</td></tr>
+<tr><td class="pg">≈P.255</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…is being flooded, orwhileitisbeingheldinarouter&#x27;s memory. This fi…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Virtuallinkscanbeconfiguredbetweenanypairofareaborderroutershavinginterfacestoacommon (non-backbone) ar…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">IntheIftransitDelayIntervalfield, enter the OSPF t…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…t Interval field, entertheOSPFretransmitinterval for the specified…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…dvertisements for adjacenciesbelongingtothisrouterinterface. Thisvalueisalsou…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Encrypt. IfyouselectEncryptyouarepromptedtoenterbothanauthenticationkeyand an authentication…</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…leges; otherwise, itisdisplayedasasterisks.</td></tr>
+<tr><td class="pg">≈P.256</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Toremovethespecifiedvirtual link from the swi…</td></tr>
+<tr><td class="pg">≈P.257</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…r initial values. Allinterfacetimersaredisabled, andtherearenoadj…</td></tr>
+<tr><td class="pg">≈P.257</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…to elect a backup designatedrouteroradesignated router until it t…</td></tr>
+<tr><td class="pg">≈P.257</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…the virtual link. Onenteringthisstatetherouterattemptstoformanadjacencywiththeneighboringrouter. hello packets ar…</td></tr>
+<tr><td class="pg">≈P.257</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…attached network. Adjacenciesareestablished to all other rout…</td></tr>
+<tr><td class="pg">≈P.258</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…esignated Router. TheinterfaceisconnectedtoabroadcastorNBMAnetworkonwhichotherrouterswereselectedtobethedesignatedrouterandbackupdesignatedroutereither. Therouterattempt…</td></tr>
+<tr><td class="pg">≈P.259</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…r initial values. Allinterfacetimersaredisabled, andtherearenoadj…</td></tr>
+<tr><td class="pg">≈P.259</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…ts. The router is notallowedtoelectabackup designated router…</td></tr>
+<tr><td class="pg">≈P.259</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…the virtual link. Onenteringthisstatetherouterattemptstoformanadjacencywiththeneighboringrouter. hello packets ar…</td></tr>
+<tr><td class="pg">≈P.260</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…d to the network. Theroutermustalsooriginateanetwork-LSA for the netwo…</td></tr>
+<tr><td class="pg">≈P.260</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…esignated Router. TheinterfaceisconnectedtoabroadcastorNBMAnetworkonwhichotherrouterswereselectedtobethedesignatedrouterandbackupdesignatedroutereither. Therouterattempt…</td></tr>
+<tr><td class="pg">≈P.261</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">… the Source menu, selectfromthelistofavailable source routes tha…</td></tr>
+<tr><td class="pg">≈P.261</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">SettheTagfieldinroutesredistributed.</td></tr>
+<tr><td class="pg">≈P.261</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Thisfielddisplaysthetagifthesourcewaspreconfigured; otherwise, the t…</td></tr>
+<tr><td class="pg">≈P.262</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…he Sub nets list, selectwhetherthesubnettedrouteswillberedistributed(Enable) ornot (Di…</td></tr>
+<tr><td class="pg">≈P.262</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">…sthe routes to be redistributedbythedestination protocol.</td></tr>
+<tr><td class="pg">≈P.262</td><td>第6章 OSPF and OSPFv3 › OSPF</td><td class="ex">Tip: A1inthemaskindicatesadonotcareinthecorrespondingaddressbit.</td></tr>
+<tr><td class="pg">≈P.263</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">… enabled.You must configurearouterIDbeforeOSPFv3canbecomeoperatio…</td></tr>
+<tr><td class="pg">≈P.264</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…the Metric field, specifythemetricofthedefaultroute.</td></tr>
+<tr><td class="pg">≈P.265</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…more information, seeConfiguretheRouterIPonpage325.</td></tr>
+<tr><td class="pg">≈P.266</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ow interval of 0, therouterdoesnotleavetheoverflow state until it is…</td></tr>
+<tr><td class="pg">≈P.266</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…xternal-LSAs that canbestoredinthedatabase.</td></tr>
+<tr><td class="pg">≈P.266</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…hat can be saved. Thevalidrangeofvaluesis–1 to 2147483647. …</td></tr>
+<tr><td class="pg">≈P.266</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">UsetheMaximumPathsfieldtoconfigurethemaximumnumberofpathsthatOSPFv3canreport to a gi…</td></tr>
+<tr><td class="pg">≈P.267</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…bled implies that therouterisanareaborderrouter. Disabled implies…</td></tr>
+<tr><td class="pg">≈P.267</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">… does not include newerinstantiationsofself-originated LSAs.</td></tr>
+<tr><td class="pg">≈P.267</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.267</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">… enter the metric valuetobeappliedforthedefaultrouteadvertisedinto the stub area.</td></tr>
+<tr><td class="pg">≈P.268</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…sisinitiallyzero, andiscalculatedineachSPF Pass.</td></tr>
+<tr><td class="pg">≈P.269</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ble, summary LSAs areimportedintostubareas.</td></tr>
+<tr><td class="pg">≈P.270</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…he type of metric specifiedintheMetricValuefield. Options areas fo…</td></tr>
+<tr><td class="pg">≈P.270</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Click theTranslatorRoleofthe NSSA.Options area…</td></tr>
+<tr><td class="pg">≈P.270</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">IntheTranslatorStabilityInterval field,configure t…</td></tr>
+<tr><td class="pg">≈P.270</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ibute Mode field, selecttoEnableorDisable.</td></tr>
+<tr><td class="pg">≈P.271</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.271</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Disabled. ThecandidateNSSAborderrouterisNOTtranslatingType7LSAsintoType5.</td></tr>
+<tr><td class="pg">≈P.273</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.</td></tr>
+<tr><td class="pg">≈P.273</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Click thecheckboxnexttotheInterfaceforwhichdataistobedisplayedorconfigured.</td></tr>
+<tr><td class="pg">≈P.273</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…t does not exist, theareaiscreatedwithdefaultvalues.</td></tr>
+<tr><td class="pg">≈P.273</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…nable admin mode. Thefollowinginformationisdisplayedonlyif admin mode is ena…</td></tr>
+<tr><td class="pg">≈P.274</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…The default is 1, whichisthehighestrouterpriority. A value of 0 ind…</td></tr>
+<tr><td class="pg">≈P.274</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ConfiguretheRetransmitIntervalbyenteringtheOSPFv3retransmitinterva…</td></tr>
+<tr><td class="pg">≈P.274</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…dvertisements for adjacenciesbelongingtothisrouterinterface. This value is al…</td></tr>
+<tr><td class="pg">≈P.274</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ConfiguretheHelloIntervalbyenteringtheOSPFv3hellointervalfort…</td></tr>
+<tr><td class="pg">≈P.275</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ConfigurePassiveModebyselecting Enable or Disable…</td></tr>
+<tr><td class="pg">≈P.275</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ult, meaning that thepassivemodedefaultisDisable.</td></tr>
+<tr><td class="pg">≈P.275</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…twork Type on the interfacebyselectingeitherBroadcastor</td></tr>
+<tr><td class="pg">≈P.275</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…omorethantwoOSPFv3routerscanbepresentonapoint-to-point link. Th…</td></tr>
+<tr><td class="pg">≈P.275</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…The default is 1. MetricCostisconfigurableonlyifOSPFv3 is initialized o…</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ers are disabled, andtherearenoadjacenciesassociatedwiththeinterface.</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…are advertised in routerLSAsassinglehostroutes, whose destinatio…</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ed hello packets. Therouterisnotallowedtoelectabackupdesignatedrouteroradesignatedrouteruntilittransitionsoutofwaitingstate. This prevents un…</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…d to the network. Theroutermustalsooriginateanetwork-LSA for the netwo…</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…attached network. Itispromotedtodesignatedrouterifthepresentdesignatedrouterfails. The route resta …</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…esignated Router. Theinterfaceisconnectedtoabroadcastor NBMA network on w…</td></tr>
+<tr><td class="pg">≈P.276</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Tip: ThestateisdisplayedonlyiftheOSPFv3 Admin mode is en…</td></tr>
+<tr><td class="pg">≈P.278</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…s initially zero, andiscalculatedineachSPF pass.</td></tr>
+<tr><td class="pg">≈P.278</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…s initially zero, andiscalculatedineachSPFpass.</td></tr>
+<tr><td class="pg">≈P.279</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ThenumberofOSPFv3packetstransmittedonthe interface.</td></tr>
+<tr><td class="pg">≈P.279</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…header identifies thepacketasbelongingtothebackbone, but OSPFv3 does …</td></tr>
+<tr><td class="pg">≈P.280</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ThenumberofLSacknowledgements received on this …</td></tr>
+<tr><td class="pg">≈P.281</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">TheinterfaceIDthattheneighboradvertisesinitshello packets on this l…</td></tr>
+<tr><td class="pg">≈P.281</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">The stateoftherelationshipwiththisneighbor.</td></tr>
+<tr><td class="pg">≈P.282</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">AS-External LSA. ThisLSAtypedescribesapathtoaprefixexternaltotheautonomoussystemandisoriginatedbyanautonomous system border rou…</td></tr>
+<tr><td class="pg">≈P.284</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">ThelinkstateIDidentifiesthepieceofthe routing domain th…</td></tr>
+<tr><td class="pg">≈P.284</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…is being flooded, orwhileitisbeingheldinarouter&#x27;s memory. This fi…</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ast datagrams are forwardedaccordingtothestandardspecifications.</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ld, entertheOSPFv3hellointervalforthespecifiedinterfaceinseconds.</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">Thisparametermustbethesameforallroutersattachedtoanetwork. The valid values…</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ld, entertheOSPFv3transitdelayforthespecifiedinterface.</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">IntheRetransmitIntervalfield, entertheOSPFv3re…</td></tr>
+<tr><td class="pg">≈P.285</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…dvertisements for adjacenciesbelongingtothisrouterinterface. This value is al…</td></tr>
+<tr><td class="pg">≈P.286</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…r initial values. Allinterfacetimersaredisabled, andtherearenoadj…</td></tr>
+<tr><td class="pg">≈P.286</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…the virtual link. Onenteringthisstatetherouterattemptstoformanadjacency with the neighbor…</td></tr>
+<tr><td class="pg">≈P.286</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…ted router fails. Therouterestablishesadjacencies to all other rout…</td></tr>
+<tr><td class="pg">≈P.286</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…esignated Router. TheinterfaceisconnectedtoabroadcastorNBMAnetwork on which other ro…</td></tr>
+<tr><td class="pg">≈P.287</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…r initial values. Allinterfacetimersaredisabled, andtherearenoadj…</td></tr>
+<tr><td class="pg">≈P.287</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…of waiting state. Thispreventsunnecessarychangesofbackupdesignatedrouter.</td></tr>
+<tr><td class="pg">≈P.287</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…the virtual link. Onenteringthisstatetherouterattemptstoformanadjacencywiththeneighboringrouter. hello packets ar…</td></tr>
+<tr><td class="pg">≈P.288</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">…esignated Router. TheinterfaceisconnectedtoabroadcastorNBMAnetworkonwhichotherrouterswereselectedtobethedesignatedrouterandbackupdesignatedroutereither. Therouterattempt…</td></tr>
+<tr><td class="pg">≈P.289</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">… the Source menu, selectfromthelistofavailable source routes tha…</td></tr>
+<tr><td class="pg">≈P.289</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">IntheRedistributeOptionlist, select to Enable…</td></tr>
+<tr><td class="pg">≈P.289</td><td>第6章 OSPF and OSPFv3 › OSPFv3</td><td class="ex">SettheTagfieldinroutesredistributed.</td></tr>
+<tr><td class="pg">≈P.292</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.</td></tr>
+<tr><td class="pg">≈P.292</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">… a multicast data packetisnotforwardedfromtheselectedinterface.</td></tr>
+<tr><td class="pg">≈P.292</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">…ce are forwarded. Youmustconfigureatleast one router interf…</td></tr>
+<tr><td class="pg">≈P.294</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">… the first entry, followedbytheremainingentries. An exact match i…</td></tr>
+<tr><td class="pg">≈P.296</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">…orentry ages out, andisnotapplicableiftheneighborrouter&#x27;s state is down.</td></tr>
+<tr><td class="pg">≈P.297</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">…witch information.Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.298</td><td>第7章 Multicast Routing › Multicast Overview</td><td class="ex">…y means the route isanaggregateforwhichnonext-hop interface exi…</td></tr>
+<tr><td class="pg">≈P.299</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">ThissetstheadministrativestatusofIGMPintheroutertoactiveorinactive. The default is D…</td></tr>
+<tr><td class="pg">≈P.299</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">…cast&gt;IGMP&gt;Routing InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.300</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.</td></tr>
+<tr><td class="pg">≈P.300</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">… field, enter the versionofIGMPtoconfigurefortheselectedinterface.</td></tr>
+<tr><td class="pg">≈P.301</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">…r the last member queryintervalintenthsofasecond.</td></tr>
+<tr><td class="pg">≈P.301</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">…ies to be sent on receivingaleavegroupreport.</td></tr>
+<tr><td class="pg">≈P.303</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">… the first entry, followedbytheremainingentries. An exact match i…</td></tr>
+<tr><td class="pg">≈P.305</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">…, that entry with thematchinghroupIPisdisplayedasthefirstentry, followed by the …</td></tr>
+<tr><td class="pg">≈P.308</td><td>第7章 Multicast Routing › Configure Multicast IGMP Settings</td><td class="ex">… addressthat is a memberofthismulticastgroup. This is the amou…</td></tr>
+<tr><td class="pg">≈P.310</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…y connected LANs. TheSSMservicemodelcanbe implemented with …</td></tr>
+<tr><td class="pg">≈P.310</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">IntheSSMGroupAddressfield, enter the source…</td></tr>
+<tr><td class="pg">≈P.312</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…ect the Enable or Disableoptiontosettheadministrativestatus of PIM in the rou…</td></tr>
+<tr><td class="pg">≈P.312</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…o Interval field, enterthetimeinsecondsbetweenthetransmissionofPIM hello messages on…</td></tr>
+<tr><td class="pg">≈P.312</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…in/Prune Interval,enterthetimeinsecondsatwhichPIMJoin/Prune messages ar…</td></tr>
+<tr><td class="pg">≈P.312</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…Enable or Disable optiontosetthebootstraprouter (BSR) border stat…</td></tr>
+<tr><td class="pg">≈P.312</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">EntertheDRPriorityfortheselectedinterface.</td></tr>
+<tr><td class="pg">≈P.314</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">Theinterfaceonwhichtheneighborisdisplayed.</td></tr>
+<tr><td class="pg">≈P.314</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">The interfaceonwhichtheneighborisdisplayed.</td></tr>
+<tr><td class="pg">≈P.314</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">EntertheGroupAddresstransmittedincandidate-RP-advertisements…</td></tr>
+<tr><td class="pg">≈P.315</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">…&gt;IP Multicast&gt;PIM&gt;BSRCandidateConfiguration.</td></tr>
+<tr><td class="pg">≈P.315</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">EntertheC-BSRHashMaskLengthtobeadvertisedinbootstrapmessages.</td></tr>
+<tr><td class="pg">≈P.316</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">ClicktheDeletebuttontoremove the configured Ha…</td></tr>
+<tr><td class="pg">≈P.316</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">Table 126. MulticastBSRCandidateConfiguration</td></tr>
+<tr><td class="pg">≈P.316</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">TheIPaddressoftheelectedBSR.</td></tr>
+<tr><td class="pg">≈P.316</td><td>第7章 Multicast Routing › Configure PIM Settings</td><td class="ex">Next CandidateRPAdvertisement (hh:mm:ss)</td></tr>
+<tr><td class="pg">≈P.318</td><td>第7章 Multicast Routing › Configure the Multicast Admin Boundary</td><td class="ex">ThecombinationofthemaskandthegroupIPgivestherangeofadministrativelyscopedaddressesfor the selected inte…</td></tr>
+<tr><td class="pg">≈P.318</td><td>第7章 Multicast Routing › Configure the Multicast Admin Boundary</td><td class="ex">Theadministrativelyscopedboundary is added.</td></tr>
+<tr><td class="pg">≈P.319</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">… is disabled. The DisableoptionsetstheadministrativestatusofPMinthe router to active …</td></tr>
+<tr><td class="pg">≈P.319</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…e delivery trees. Itisusedbetweenrouterssothattheycantrackwhichmulticastpacketsto</td></tr>
+<tr><td class="pg">≈P.320</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">IntheSSMGroupAddressfield, enter the source…</td></tr>
+<tr><td class="pg">≈P.320</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…ulticast&gt;IPv6 PIM&gt;InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.320</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…face in unit/slot/portformatandclicktheGobutton.</td></tr>
+<tr><td class="pg">≈P.322</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">ThissetstheadministrativestatusofPIM-SMintherouter. Th…</td></tr>
+<tr><td class="pg">≈P.322</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…o Interval field, enterthetimeinsecondsbetweenthetransmissionofPIM hello messages on…</td></tr>
+<tr><td class="pg">≈P.322</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…Enable or Disable optiontosetthebootstraprouter (BSR) border stat…</td></tr>
+<tr><td class="pg">≈P.322</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">EntertheDRPriorityfortheselected interface.</td></tr>
+<tr><td class="pg">≈P.322</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Table 128. IPv6PIMInterfaceConfiguration</td></tr>
+<tr><td class="pg">≈P.324</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…Pv6 Prefix Length transmittedincandidate-RP-advertisements</td></tr>
+<tr><td class="pg">≈P.324</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…ulticast&gt;IPv6 PIM&gt;BSRCandidateConfiguration.</td></tr>
+<tr><td class="pg">≈P.324</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">EntertheC-BSRHashMaskLengthtobeadvertisedinbootstrapmessages.</td></tr>
+<tr><td class="pg">≈P.324</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…e Priority field, enterthepriorityoftheC-BSR.</td></tr>
+<tr><td class="pg">≈P.325</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Table 130. IPv6PIMBSRCandidateConfiguration</td></tr>
+<tr><td class="pg">≈P.325</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">TheIPaddressoftheelectedBSR.</td></tr>
+<tr><td class="pg">≈P.328</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…he administrative statusofMLDontheselectedroutinginterface. The default is D…</td></tr>
+<tr><td class="pg">≈P.328</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…n field,enter the versiontoconfigurefortheselectedinterface.Valid values are …</td></tr>
+<tr><td class="pg">≈P.328</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">… field, enter the lastmemberqueryintervalinmilliseconds.</td></tr>
+<tr><td class="pg">≈P.329</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…ies to be sent on receivingaleavegroupreport.</td></tr>
+<tr><td class="pg">≈P.329</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.329</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…can be increased. MLDisrobusttorobustnessvariable–1 packet losses. …</td></tr>
+<tr><td class="pg">≈P.329</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…witch information.Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.330</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">… addressthat is a memberofthismulticastgroup. This is the amou…</td></tr>
+<tr><td class="pg">≈P.330</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">…witch information.Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.331</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Table 135. IPv6MulticastMLDProxyInterfaceConfiguration</td></tr>
+<tr><td class="pg">≈P.334</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">The versionofMLDproxypacketsreceived.</td></tr>
+<tr><td class="pg">≈P.334</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Sourceaddressesthataremembersofthis multicast address…</td></tr>
+<tr><td class="pg">≈P.335</td><td>第7章 Multicast Routing › Configure IPv6 Multicast Settings</td><td class="ex">Click theinterfacenumberfromtheRPFInterfacelist.</td></tr>
+<tr><td class="pg">≈P.336</td><td>第8章 Configure Quality of Service › QoS Overview</td><td class="ex">… QoS capable. The presenceofatleastonenodethatisnotQoScapablecreatesadeficiencyinthenetworkpathandtheperformanceoftheentirepacketflow is compromised.</td></tr>
+<tr><td class="pg">≈P.337</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">…o specify all CoS configurableinterfaces.</td></tr>
+<tr><td class="pg">≈P.337</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">Use Global Trust Modetospecifywhethertotrustaparticularpacketmarkingatingress.Global Trust Mode…</td></tr>
+<tr><td class="pg">≈P.338</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">Thedefaultvalueistrustdot1p.</td></tr>
+<tr><td class="pg">≈P.338</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">…pecify whether to trustaparticularpacketmarkingatingress.Interface Trust m…</td></tr>
+<tr><td class="pg">≈P.339</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">…tion settings per-interfaceorforallCoSconfigurableinterfaces.</td></tr>
+<tr><td class="pg">≈P.339</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">…he traffic class. Thetrafficclassisthehardwarequeuefor a port. Higher tr…</td></tr>
+<tr><td class="pg">≈P.340</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">… each DSCP value, specifywhichinternaltrafficclasstomapthecorrespondingIPDSCP value.</td></tr>
+<tr><td class="pg">≈P.341</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">UseMinimumBandwidthtospecifytheminimumguaranteedbandwidthallottedtothisqueue.</td></tr>
+<tr><td class="pg">≈P.341</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">Queue ManagementTypedisplaysthequeuedepthmanagementtechniqueusedforqueues on this interface…</td></tr>
+<tr><td class="pg">≈P.341</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">…gement Type menu, selecteitherTailDroporWRED.The default value…</td></tr>
+<tr><td class="pg">≈P.342</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">UseWREDMinimumThresholdtospecifytheweightedREDminimumqueuethresholdbelow which no packets …</td></tr>
+<tr><td class="pg">≈P.342</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">UseWREDMaximumThresholdtospecifytheweightedREDmaximumqueuethresholdabove which all packets…</td></tr>
+<tr><td class="pg">≈P.342</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">UseWREDDropProbabilityScaletodeterminethepacketdropprobabilityfor the currentdrop p…</td></tr>
+<tr><td class="pg">≈P.343</td><td>第8章 Configure Quality of Service › Class of Service</td><td class="ex">WREDDropProbabilityScale</td></tr>
+<tr><td class="pg">≈P.343</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…, any degradation ofservicehasundesirableeffectsonapplicationswithstricttimingrequirements,such as voice or …</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…icy&#x27;s attributes. Policyattributescanbedefined on a per–class in…</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">HTTP. SetsthematchcriteriatoHTTPdestinationport.</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…o Simple. Traffic whichconformstotheClassMatchcriteriaisprocessedaccordingtotheOutboundPriorityselection. Outbound Priorit…</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">High. Setsthepolicingactiontomarkdscpef.</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Med. Setsthepolicingactiontomarkdscpaf31.</td></tr>
+<tr><td class="pg">≈P.344</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">High. Setsthepolicymarktoipdscpef.</td></tr>
+<tr><td class="pg">≈P.345</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…s instance basis, anditistheseattributesthatareappliedwhenamatchoccurs.</td></tr>
+<tr><td class="pg">≈P.346</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Thefollowingtabledescribesthenonconfigurabledatathatisdisplayed.</td></tr>
+<tr><td class="pg">≈P.346</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…eria for a class. Thenoneormoreclassesareaddedtoapolicy. Policies are the…</td></tr>
+<tr><td class="pg">≈P.349</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…teria in a class. ThelogicisaBooleanlogical-ANDfor this crite…</td></tr>
+<tr><td class="pg">≈P.350</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…s all the various matchcriteriadefinedfortheclassissatisfiedforapacketmatch. All signifies th…</td></tr>
+<tr><td class="pg">≈P.350</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Define the criteriatoassociatewithaDiffServclass:</td></tr>
+<tr><td class="pg">≈P.350</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Match Every.Thisaddstothespecifiedclassdefinitionamatchconditionwherebyallpackets are considered to…</td></tr>
+<tr><td class="pg">≈P.352</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">ToS Bits. ThisistheTypeofServiceoctetvalueintherange00tofftocompareaga…</td></tr>
+<tr><td class="pg">≈P.353</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…teria defined for theclassissatisfiedforapacketmatch. All signifies th…</td></tr>
+<tr><td class="pg">≈P.354</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Youcanspecifytheclasstypeonlywhenyouarecreatinganewclass. After the class …</td></tr>
+<tr><td class="pg">≈P.354</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Define the criteriatoassociatewithaDiffServclass:</td></tr>
+<tr><td class="pg">≈P.354</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Match Every-Thisaddstothespecifiedclassdefinitionamatchconditionwherebyallpacketsareconsidered to belong to the …</td></tr>
+<tr><td class="pg">≈P.354</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">… includes &#x27;other&#x27; asanoptionfortheremaining values.</td></tr>
+<tr><td class="pg">≈P.355</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…anIPv6packet. The prefixisalwaysspecifiedwiththeprefixlength. The prefix can b…</td></tr>
+<tr><td class="pg">≈P.356</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Youcanassociateacollectionofclasseswithoneormore policy statements…</td></tr>
+<tr><td class="pg">≈P.356</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">… Delete button to deletethecurrentlyselectedpolicyfromtheswitch.</td></tr>
+<tr><td class="pg">≈P.357</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">… priority bits of allpacketsastheinnerVLANtagpriority. This essentially…</td></tr>
+<tr><td class="pg">≈P.357</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Simple Policy-Usethisattributetoestablishthetrafficpolicingstyleforthespecifiedclass. This command use…</td></tr>
+<tr><td class="pg">≈P.358</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…onforming packets accordingtothepolicingmetrics, from which one c…</td></tr>
+<tr><td class="pg">≈P.358</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…These packets are markedbyDiffServwiththespecifiedDSCPvalue before being pres…</td></tr>
+<tr><td class="pg">≈P.359</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">Send-ThesepacketsarepresentedunmodifiedbyDiffServtothesystemforwardingelement.</td></tr>
+<tr><td class="pg">≈P.359</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…ark IP Precedence-ThesepacketsaremarkedbyDiffServwiththespecifiedIPPrecedence value before bein…</td></tr>
+<tr><td class="pg">≈P.359</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…&gt;Advanced&gt;Service InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.360</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">… instance for the specifiedinterfaceanddirection.</td></tr>
+<tr><td class="pg">≈P.360</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">IftheentrywithamatchingMemberClassexists, that entry is di…</td></tr>
+<tr><td class="pg">≈P.360</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">ListofthetrafficdirectionofinterfaceasIn. Shows only the d…</td></tr>
+<tr><td class="pg">≈P.360</td><td>第8章 Configure Quality of Service › Differentiated Services Overview</td><td class="ex">…y attached to the specifiedinterfaceanddirection. The value is eit…</td></tr>
+<tr><td class="pg">≈P.464</td><td>第10章 System Monitoring › Viewing Port Statistics</td><td class="ex">Total Packets TransmittedSuccessfully</td></tr>
+<tr><td class="pg">≈P.466</td><td>第10章 System Monitoring › Viewing Port Statistics</td><td class="ex">GVRPFailedRegistrations</td></tr>
+<tr><td class="pg">≈P.466</td><td>第10章 System Monitoring › Viewing Port Statistics</td><td class="ex">GMRPFailedRegistrations</td></tr>
+<tr><td class="pg">≈P.468</td><td>第10章 System Monitoring › Viewing Port Statistics</td><td class="ex">EAPOLLogoffFramesReceived</td></tr>
+<tr><td class="pg">≈P.512</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…eed for a router. RoutersconnectLANstogether, routing the traf…</td></tr>
+<tr><td class="pg">≈P.513</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…to a single VLAN, theycanshareresourcesandbandwidthasiftheywereconnectedtothesamesegment. The resources of…</td></tr>
+<tr><td class="pg">≈P.513</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…nto common VLANs, regardlessofphysicallocation. Each group’straf…</td></tr>
+<tr><td class="pg">≈P.513</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…ealt with quickly andconvenientlyfromamanagementinterfaceratherthanfromthewiringcloset.</td></tr>
+<tr><td class="pg">≈P.514</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…rship properties. AUforagivenportmeansthatpacketsleavingtheswitchfromthatportareuntagged. Inversely, aTfor…</td></tr>
+<tr><td class="pg">≈P.514</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…ple given in this sectioncomprisesnumerousstepstoillustrateawiderangeofconfigurationstohelpprovideanunderstandingoftaggedVLANs.</td></tr>
+<tr><td class="pg">≈P.514</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…te two new VLANs, changetheportmembershipfordefaultVLAN1, and assign port…</td></tr>
+<tr><td class="pg">≈P.514</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…ings on page 204),specifythePVIDforportsg1andg4sothatpacket…</td></tr>
+<tr><td class="pg">≈P.515</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…on thatyou setup, thefollowingsituationsproduceresultsasdescribed:</td></tr>
+<tr><td class="pg">≈P.515</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…10 enter sport 3, thepackethasaccesstoport1andport 2. If the…</td></tr>
+<tr><td class="pg">≈P.515</td><td>附录B Configuration Example Reference › Virtual LANs (VLANs)</td><td class="ex">…ort 5 and port 6. Theoutgoingpacketisstrippedofitstagtobecome an untagged packe…</td></tr>
+<tr><td class="pg">≈P.515</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">… for the network. ACLsarenormallyusedinfirewallroutersthatarepositionedbetweentheinternalnetworkandanexternal network, suchasth…</td></tr>
+<tr><td class="pg">≈P.516</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">…3000/GS3100/GS3600allowACLstobeboundtophysicalportsandLAGs. The switch softw…</td></tr>
+<tr><td class="pg">≈P.516</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">…w to create a MAC-basedACLthatpermitsEthernettrafficfromtheSalesdepartmentonspecifiedportsanddeniesallothertrafficonthoseports.</td></tr>
+<tr><td class="pg">≈P.518</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">…ding information (SeeVieworDeleteMACACLBindingsintheMACBindingTableonpage655).</td></tr>
+<tr><td class="pg">≈P.519</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">… IP Binding Table screentoviewtheinterfaces and IP ACL bindin…</td></tr>
+<tr><td class="pg">≈P.519</td><td>附录B Configuration Example Reference › Access Control Lists (ACLs)</td><td class="ex">TheIPACLinthisexamplematchesall packets with the …</td></tr>
+<tr><td class="pg">≈P.520</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…ntiated Services: networkresourcesareapportionedbased on traffic classi…</td></tr>
+<tr><td class="pg">≈P.521</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">Youcancombinetheseclassifierswith logical AND or OR…</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…F-class if i ers (byspecifyingaclasstypeofallorany,respectively). Th…</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…orwarding classes/PHBsidentifiedbyagivenDSCPvalue, ontheegressinter…</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…nditioning Policy:apolicyappliedtoaDiffServtrafficclass</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">Youmustmanuallyconfigurethevariousstatementsandrulesusedinthetrafficconditioningand service provision…</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…incoming traffic. ThereareseveraldistinctQoSactionsassociatedwithtrafficconditioning:</td></tr>
+<tr><td class="pg">≈P.522</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…on using DiffServ,especiallywhenDiffServandACLcannotco-exist on the same…</td></tr>
+<tr><td class="pg">≈P.523</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">….1p).Setsthethree-bitpriorityfieldinthefirst/only 802.1p heade…</td></tr>
+<tr><td class="pg">≈P.523</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…conforming color. Thecolorofexceedingtrafficcanbeoptionallyspecifiedaswell.</td></tr>
+<tr><td class="pg">≈P.523</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…e queues are used forhandlingpacketsbelongingtothe class.</td></tr>
+<tr><td class="pg">≈P.524</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">… a DiffServ Class/Policyandattachittoaswitchinterface, follow these ste…</td></tr>
+<tr><td class="pg">≈P.524</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">FromthePolicyConfigurationscreen, createanewpolicy…</td></tr>
+<tr><td class="pg">≈P.525</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…iguration screen, selectthecheckboxnexttointerfacesg7andg8toattach the…</td></tr>
+<tr><td class="pg">≈P.525</td><td>附录B Configuration Example Reference › Differentiated Services (DiffServ)</td><td class="ex">…ueue. By default, datatrafficuseshardwarequeue0, which is design…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…such environments youmightwanttorestrictaccesstotheservicesofferedbytheLANtothoseusersanddevicesthatarepermittedto use those service…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…orts of an 802.1X authenticatorswitchprovidethemeansinwhichitcanofferservicesto other systems rea…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…ered by a system. ControlovertheaccesstoaswitchandtheLANtowhichitisconnectedcanbedesirablewhenyourestrictaccesstopubliclyaccessiblebridgeports or to restrict ac…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…cant: A Port that attemptstoaccessservicesoffered by the Authentica…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…ver: Performs the authenticationfunction necessary to chec…</td></tr>
+<tr><td class="pg">≈P.526</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">… also responsible forsubmittingtheinformationreceivedfromtheSupplicanttotheAuthenticationServerinorder forthecredentials…</td></tr>
+<tr><td class="pg">≈P.527</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…0/8). These ports areavailabletovisitorsandmustbeauthenticatedbeforegrantingaccesstothenetwork. The authenticati…</td></tr>
+<tr><td class="pg">≈P.528</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">FromtheRADIUSServerConfigurationscreen,configure a RADIU…</td></tr>
+<tr><td class="pg">≈P.528</td><td>附录B Configuration Example Reference › 802.1X</td><td class="ex">…hod (SeeConfigure aLoginAuthenticationListonpage555).</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">ConfigurationIdentifierFormatSelector</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">…uration Digest:16-bytesignatureoftypeHMAC-MD5 createdfrom t…</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">EnsuringthattheallocationofVIDstoFIDsisunambiguous.</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">EnsuringthateachFIDsupportedbytheBridgeisallocatedtoexactlyoneSpanningTreeInstance.</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">ThecombinationofVIDtoFIDandthenFIDtoMSTIallocationdefinesamappingofVIDstospanningtreeinstances, represented by t…</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">AninstancemightoccurthathasnoVIDsallocatedtoit, but every VLAN m…</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">…wo bridges in the sameMSTRegiontraversesonlyMSTbridgesandLANsinthatregion, and never Bridge…</td></tr>
+<tr><td class="pg">≈P.530</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">ThisexampleshowshowtocreateanMSTPinstancefromtheGS3000/GS3100/GS3600…</td></tr>
+<tr><td class="pg">≈P.531</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">UsetheVLANMembershipscreentoinclude ports 1/0/1–1/0/8…</td></tr>
+<tr><td class="pg">≈P.531</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">…the Configuration NameistheswitchMACaddress.</td></tr>
+<tr><td class="pg">≈P.532</td><td>附录B Configuration Example Reference › MSTP</td><td class="ex">…0, MST instance 1 tocommunicatewiththehostsonSwitch 3 directly.</td></tr>
+<tr><td class="pg">≈P.533</td><td>附录C Abbreviations</td><td class="ex">…ket’sdestination. Arouterusesadefaultroutetoforwardpacketsthatdonotmatch amore specific ro…</td></tr>
+<tr><td class="pg">≈P.534</td><td>附录C Abbreviations</td><td class="ex">ExtensibleAuthenticationProtocoloverLAN</td></tr>
+<tr><td class="pg">≈P.534</td><td>附录C Abbreviations</td><td class="ex">EqualCostMultiplePaths</td></tr>
+<tr><td class="pg">≈P.534</td><td>附录C Abbreviations</td><td class="ex">HypertextTransferProtocol</td></tr>
+<tr><td class="pg">≈P.534</td><td>附录C Abbreviations</td><td class="ex">HypertextTransferProtocolSecure</td></tr>
+<tr><td class="pg">≈P.534</td><td>附录C Abbreviations</td><td class="ex">…tching interface. AnIPinterfacemustbeassignedoneormore IP addresses. Als…</td></tr>
+<tr><td class="pg">≈P.537</td><td>附录C Abbreviations</td><td class="ex">Uni-DirectionalLinkDetection</td></tr>
+<tr><td class="pg">≈P.537</td><td>附录C Abbreviations</td><td class="ex">…er over Ethernet. NoIEEEstandardexistsyetforUPoE. NETGEARUPoEsuppo…</td></tr>
+<tr><td class="pg">≈P.538</td><td>附录C Abbreviations</td><td class="ex">TheVRRProuterthatisassumingtheresponsibilityofforwardingpacketssenttotheIPaddress (es) associated w…</td></tr>
+</tbody></table></div></details>
+<details class="app" id="appB"><summary>附录 B　菜单路径清单（345 条）</summary><div class="tblwrap"><table><thead><tr><th>页码</th><th>核对结果</th><th>文档原文</th></tr></thead><tbody>
+<tr><td class="pg">≈P.13</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; SNMPv3 &gt; User Name Management.</td></tr>
+<tr><td class="pg">≈P.13</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; System Information Management.</td></tr>
+<tr><td class="pg">≈P.15</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; System Initial Management.</td></tr>
+<tr><td class="pg">≈P.16</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; System Information Management; the Initial Setup screen is displayed.</td></tr>
+<tr><td class="pg">≈P.16</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; System Information Management.</td></tr>
+<tr><td class="pg">≈P.18</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; System Information Management.</td></tr>
+<tr><td class="pg">≈P.19</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Hardware Module Information.</td></tr>
+<tr><td class="pg">≈P.21</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Device Information and Status.</td></tr>
+<tr><td class="pg">≈P.21</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; CPU System Resources.</td></tr>
+<tr><td class="pg">≈P.22</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; CPU System Resources &gt; CPU Utilization Threshold.</td></tr>
+<tr><td class="pg">≈P.24</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Switch Count Statistics.</td></tr>
+<tr><td class="pg">≈P.27</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Loopback Interface.</td></tr>
+<tr><td class="pg">≈P.27</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Network Management Interface &gt; IPv4 Network Management Interface.</td></tr>
+<tr><td class="pg">≈P.28</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Network Management Interface &gt; IPv6 Network Management Interface.</td></tr>
+<tr><td class="pg">≈P.29</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Network Management Interface &gt; IPv6 Network Neighbors.</td></tr>
+<tr><td class="pg">≈P.30</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; System Time Configuration.</td></tr>
+<tr><td class="pg">≈P.31</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; SNTP Global Management.</td></tr>
+<tr><td class="pg">≈P.34</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; SNTP Global Management.</td></tr>
+<tr><td class="pg">≈P.36</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; SNTP Server Configuration.</td></tr>
+<tr><td class="pg">≈P.40</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; Daylight Saving Time Configuration.</td></tr>
+<tr><td class="pg">≈P.42</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; Time &gt; Daylight Saving Time Configuration.</td></tr>
+<tr><td class="pg">≈P.42</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; DNS Management &gt; DNS Client Configuration.</td></tr>
+<tr><td class="pg">≈P.45</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; DNS Management &gt; Host Name Configuration.</td></tr>
+<tr><td class="pg">≈P.45</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Basic Management &gt; SDM Template Preference.</td></tr>
+<tr><td class="pg">≈P.47</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Built-in Services &gt; DHCP Server &gt; DHCP Server Configuration.</td></tr>
+<tr><td class="pg">≈P.47</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Built-in Services &gt; DHCP Server &gt; DHCP Address Pool Configuration.</td></tr>
+<tr><td class="pg">≈P.50</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCP Server &gt; DHCP Options Configuration.</td></tr>
+<tr><td class="pg">≈P.50</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Built-in Services &gt; DHCP Server &gt; DHCP Server Counter Statistics.</td></tr>
+<tr><td class="pg">≈P.52</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Built-in Services &gt; DHCP Server &gt; DHCP Address Assignment Information.</td></tr>
+<tr><td class="pg">≈P.54</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Built-in Services &gt; DHCP Server &gt; DHCP Address Conflict Information.</td></tr>
+<tr><td class="pg">≈P.54</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; IP Relay Agent &gt; DHCP L3 Relay Agent.</td></tr>
+<tr><td class="pg">≈P.55</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCP L2 Relay Agent &gt; DHCP Relay Global Configuration.</td></tr>
+<tr><td class="pg">≈P.56</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCP L2 Relay Agent &gt; DHCP Relay Port Configuration.</td></tr>
+<tr><td class="pg">≈P.57</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCP L2 Relay Agent &gt; DHCP Relay Port Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.58</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; IP Relay Agent &gt; UDP Broadcast Relay Global Configuration.</td></tr>
+<tr><td class="pg">≈P.61</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; IP Relay Agent &gt; UDP Broadcast Relay Port Configuration.</td></tr>
+<tr><td class="pg">≈P.63</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Server Configuration.</td></tr>
+<tr><td class="pg">≈P.63</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Pool Configuration.</td></tr>
+<tr><td class="pg">≈P.64</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Prefix Delegation Configuration.</td></tr>
+<tr><td class="pg">≈P.65</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.67</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Bindings Information.</td></tr>
+<tr><td class="pg">≈P.67</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Server &gt; DHCPv6 Server Statistics.</td></tr>
+<tr><td class="pg">≈P.69</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Internal Services &gt; DHCPv6 Relay.</td></tr>
+<tr><td class="pg">≈P.70</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; SNMP V1/V2 &gt; Community Configuration.</td></tr>
+<tr><td class="pg">≈P.71</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; Trap Message Configuration &gt; SNMP V1/V2 Trap Messages.</td></tr>
+<tr><td class="pg">≈P.72</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; Trap Message Configuration &gt; Trap Message Categories.</td></tr>
+<tr><td class="pg">≈P.73</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; SNMP V3 &gt; User Name Configuration.</td></tr>
+<tr><td class="pg">≈P.74</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; SNMP Management &gt; MIB Support List.</td></tr>
+<tr><td class="pg">≈P.76</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.76</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.76</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP &gt; LLDP Statistics.</td></tr>
+<tr><td class="pg">≈P.79</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP &gt; Local Device Information.</td></tr>
+<tr><td class="pg">≈P.80</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP Remote Device Information.</td></tr>
+<tr><td class="pg">≈P.81</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP Management &gt; LLDP Remote Device Statistics Table.</td></tr>
+<tr><td class="pg">≈P.82</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP-MED &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.82</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP-MED &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.82</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP-MED &gt; LLDP-MED Local Device Information.</td></tr>
+<tr><td class="pg">≈P.85</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP-MED &gt; LLDP-MED Remote Device Information.</td></tr>
+<tr><td class="pg">≈P.87</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; LLDP Management &gt; LLDP-MED &gt; LLDP-MED Remote Device Statistics Table.</td></tr>
+<tr><td class="pg">≈P.87</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; ISDP Management &gt; Basic Management &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.87</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; ISDP Management &gt; Advanced Management Information &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.87</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; ISDP Management &gt; Advanced Management Information &gt; ISDP Neighbor List.</td></tr>
+<tr><td class="pg">≈P.87</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; ISDP Management &gt; Advanced Management Information &gt; ISDP Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.92</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Timer Schedule Management &gt; Advanced Management Information &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.92</td><td>UI 首段：System</td><td class="ex">Click System Management &gt; Timer Schedule Management &gt; Advanced Management Information &gt; Timer Schedule List.</td></tr>
+<tr><td class="pg">≈P.95</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Basic Management Information &gt; VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.97</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.98</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; VLAN Management.</td></tr>
+<tr><td class="pg">≈P.98</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; VLAN Trunking Mode Configuration.</td></tr>
+<tr><td class="pg">≈P.100</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; VLAN Port Member Configuration.</td></tr>
+<tr><td class="pg">≈P.101</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; VLAN Operating Status.</td></tr>
+<tr><td class="pg">≈P.102</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.105</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Protocol VLAN &gt; MAC Address-Based VLAN.</td></tr>
+<tr><td class="pg">≈P.105</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Protocol VLAN &gt; Ethernet Packet Type-Based VLAN.</td></tr>
+<tr><td class="pg">≈P.106</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Protocol VLAN &gt; Port Member Configuration for Ethernet Packet Type-Based VLAN.</td></tr>
+<tr><td class="pg">≈P.107</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Protocol VLAN &gt; IP Address Range-Based VLAN.</td></tr>
+<tr><td class="pg">≈P.107</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; 802.1Q Double Tagging &gt; DVLAN Double Tagging Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.108</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Voice VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.110</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; GARP Protocol Configuration.</td></tr>
+<tr><td class="pg">≈P.110</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; VLAN Management &gt; Advanced Management &gt; GARP Protocol Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.112</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Auto-VoIP &gt; Basic Configuration &gt; Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.113</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Auto-VoIP &gt; OUI-based &gt; Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.114</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Auto-VoIP &gt; OUI-based &gt; Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.114</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Auto-VoIP &gt; OUI-based &gt; OUI Table Configuration.</td></tr>
+<tr><td class="pg">≈P.116</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Auto-VoIP &gt; OUI-based &gt; Auto-VoIP Operating Status.</td></tr>
+<tr><td class="pg">≈P.117</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Basic Information Management &gt; Spanning Tree Management.</td></tr>
+<tr><td class="pg">≈P.119</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; Spanning Tree Management.</td></tr>
+<tr><td class="pg">≈P.121</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; CST Tree Management.</td></tr>
+<tr><td class="pg">≈P.124</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; CST Tree Port Attribute Management.</td></tr>
+<tr><td class="pg">≈P.127</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; CST Tree Port Status.</td></tr>
+<tr><td class="pg">≈P.130</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; MST Tree Management.</td></tr>
+<tr><td class="pg">≈P.131</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; MST Tree Port Status.</td></tr>
+<tr><td class="pg">≈P.133</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; STP Management &gt; Advanced Management &gt; Spanning Tree Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.133</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MFDB &gt; Multicast Address Table.</td></tr>
+<tr><td class="pg">≈P.134</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MFDB &gt; Multicast Address Table Statistics.</td></tr>
+<tr><td class="pg">≈P.135</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.136</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.138</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Multicast VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.139</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Multicast Router Port Configuration.</td></tr>
+<tr><td class="pg">≈P.140</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Multicast Router VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.141</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Querier Configuration.</td></tr>
+<tr><td class="pg">≈P.142</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; IGMP Snooping &gt; Querier VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.143</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; IPv6 Multicast Global Configuration.</td></tr>
+<tr><td class="pg">≈P.143</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.146</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; IPv6 Multicast VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.146</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; Multicast Router Port Configuration.</td></tr>
+<tr><td class="pg">≈P.147</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; Multicast Router VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.148</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; Querier Configuration.</td></tr>
+<tr><td class="pg">≈P.149</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; IP Multicast &gt; MLD Snooping &gt; Querier VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.149</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Basic Management &gt; MVR Protocol Configuration.</td></tr>
+<tr><td class="pg">≈P.150</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Advanced Management &gt; MVR Protocol Configuration.</td></tr>
+<tr><td class="pg">≈P.150</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Advanced Management &gt; MVR Group Configuration.</td></tr>
+<tr><td class="pg">≈P.151</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Advanced Management &gt; MVR Port Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.151</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Advanced Management &gt; MVR Group Member Configuration.</td></tr>
+<tr><td class="pg">≈P.152</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MVR &gt; Advanced Management &gt; MVR Protocol Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.154</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MAC Management &gt; Basic Management Information &gt; MAC Address List.</td></tr>
+<tr><td class="pg">≈P.155</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MAC Management &gt; Advanced Management &gt; Dynamic MAC Address Configuration.</td></tr>
+<tr><td class="pg">≈P.156</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; MAC Management &gt; Advanced Management &gt; Static MAC Address Management.</td></tr>
+<tr><td class="pg">≈P.157</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Port Management &gt; Port Physical Connection Configuration.</td></tr>
+<tr><td class="pg">≈P.159</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; Port Management &gt; Port Name Description.</td></tr>
+<tr><td class="pg">≈P.160</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; LAG &gt; Aggregation Group Management.</td></tr>
+<tr><td class="pg">≈P.162</td><td>UI 首段：Switching</td><td class="ex">Click L2 Switching Management &gt; LAG &gt; Aggregation Members.</td></tr>
+<tr><td class="pg">≈P.166</td><td>首段一致</td><td class="ex">Click Routing&gt;Routing Table&gt;Advanced&gt;Route Configuration.</td></tr>
+<tr><td class="pg">≈P.169</td><td>首段一致</td><td class="ex">Click Routing&gt;Routing Table&gt; Advanced &gt;Route Preferences.</td></tr>
+<tr><td class="pg">≈P.170</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Basic&gt;IP Configuration.</td></tr>
+<tr><td class="pg">≈P.171</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Basic&gt;Statistics.</td></tr>
+<tr><td class="pg">≈P.175</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Advanced&gt;IP Configuration.</td></tr>
+<tr><td class="pg">≈P.177</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Advanced&gt;Statistics.</td></tr>
+<tr><td class="pg">≈P.182</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Advanced&gt;IP InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.184</td><td>首段一致</td><td class="ex">Click Routing&gt;IP&gt;Advanced&gt;Secondary IP.</td></tr>
+<tr><td class="pg">≈P.185</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Basic&gt;GlobalConfiguration.</td></tr>
+<tr><td class="pg">≈P.186</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Basic&gt;Route Table.</td></tr>
+<tr><td class="pg">≈P.186</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt; Advanced &gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.189</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Prefix Configuration.</td></tr>
+<tr><td class="pg">≈P.190</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Statistics.</td></tr>
+<tr><td class="pg">≈P.198</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Neighbor Table.</td></tr>
+<tr><td class="pg">≈P.199</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Static Route Configuration.</td></tr>
+<tr><td class="pg">≈P.200</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Route Table.</td></tr>
+<tr><td class="pg">≈P.201</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6&gt;Advanced&gt;Route Preference.</td></tr>
+<tr><td class="pg">≈P.202</td><td>首段一致</td><td class="ex">Click Routing&gt;L3 INTF&gt;VLANRouting.</td></tr>
+<tr><td class="pg">≈P.204</td><td>首段一致</td><td class="ex">Click Routing&gt;ARP&gt;Basic&gt;ARP Cache.</td></tr>
+<tr><td class="pg">≈P.206</td><td>首段一致</td><td class="ex">Click Routing&gt;ARP&gt;Advanced&gt;ARPCache.</td></tr>
+<tr><td class="pg">≈P.208</td><td>首段一致</td><td class="ex">Click Routing&gt;ARP&gt;Advanced&gt;ARP Table Configuration.</td></tr>
+<tr><td class="pg">≈P.210</td><td>首段一致</td><td class="ex">Click Routing&gt;RIP&gt;Basic&gt;RIP Configuration.</td></tr>
+<tr><td class="pg">≈P.210</td><td>首段一致</td><td class="ex">Click Routing&gt;RIP&gt;Advanced&gt;RIP Configuration.</td></tr>
+<tr><td class="pg">≈P.211</td><td>首段一致</td><td class="ex">Click Routing&gt;RIP&gt;Advanced&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.213</td><td>首段一致</td><td class="ex">Click Routing&gt;RIP&gt;Advanced&gt;Route Redistribution.</td></tr>
+<tr><td class="pg">≈P.215</td><td>首段一致</td><td class="ex">Click Routing&gt;Router Discovery&gt;Router DiscoveryConfiguration.</td></tr>
+<tr><td class="pg">≈P.217</td><td>首段一致</td><td class="ex">Click Routing&gt;VRRP&gt;Basic&gt;VRRP Configuration.</td></tr>
+<tr><td class="pg">≈P.218</td><td>首段一致</td><td class="ex">Click Routing&gt;VRRP&gt;Advanced&gt;VRRP Configuration.</td></tr>
+<tr><td class="pg">≈P.221</td><td>首段一致</td><td class="ex">Click Routing&gt;VRRP&gt;Advanced&gt;VRRP Secondary IP Address Configuration.</td></tr>
+<tr><td class="pg">≈P.222</td><td>首段一致</td><td class="ex">Click Routing&gt;VRRP&gt;Advanced&gt;TrackingConfiguration.</td></tr>
+<tr><td class="pg">≈P.223</td><td>首段一致</td><td class="ex">Click Routing&gt;VRRP&gt;Advanced&gt;Statistics.</td></tr>
+<tr><td class="pg">≈P.226</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Basic&gt;OSPF Configuration.</td></tr>
+<tr><td class="pg">≈P.227</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;OSPF Configuration.</td></tr>
+<tr><td class="pg">≈P.228</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;OSPF Configuration.</td></tr>
+<tr><td class="pg">≈P.232</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Common Area Configuration.</td></tr>
+<tr><td class="pg">≈P.233</td><td>首段一致</td><td class="ex">1.Click Routing&gt;OSPF&gt;Advanced&gt;Stub Area Configuration.</td></tr>
+<tr><td class="pg">≈P.234</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;NSSA Area Configuration.</td></tr>
+<tr><td class="pg">≈P.237</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Area Range Configuration.</td></tr>
+<tr><td class="pg">≈P.238</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.244</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.245</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Neighbor Table.</td></tr>
+<tr><td class="pg">≈P.249</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;LinkState Database.</td></tr>
+<tr><td class="pg">≈P.255</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Virtual Link Configuration.</td></tr>
+<tr><td class="pg">≈P.261</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPF&gt;Advanced&gt;Route Redistribution.</td></tr>
+<tr><td class="pg">≈P.263</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Basic&gt;OSPFv3 Configuration.</td></tr>
+<tr><td class="pg">≈P.263</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;OSPFv3 Configuration.</td></tr>
+<tr><td class="pg">≈P.264</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;OSPFv3 Configuration.</td></tr>
+<tr><td class="pg">≈P.267</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Common Area Configuration.</td></tr>
+<tr><td class="pg">≈P.267</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Stub Area Configuration.</td></tr>
+<tr><td class="pg">≈P.269</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;NSSA Area Configuration.</td></tr>
+<tr><td class="pg">≈P.271</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Area Range Configuration.</td></tr>
+<tr><td class="pg">≈P.272</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.277</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.280</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Neighbor Table.</td></tr>
+<tr><td class="pg">≈P.281</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Link StateDatabase.</td></tr>
+<tr><td class="pg">≈P.285</td><td>首段一致</td><td class="ex">Click Routing&gt; OSPFv3 &gt;Advanced&gt; Virtual Link Configuration.</td></tr>
+<tr><td class="pg">≈P.289</td><td>首段一致</td><td class="ex">Click Routing&gt;OSPFv3&gt;Advanced&gt;Route Redistribution.</td></tr>
+<tr><td class="pg">≈P.291</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;Mroute Table.</td></tr>
+<tr><td class="pg">≈P.292</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;Global Configuration.</td></tr>
+<tr><td class="pg">≈P.292</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.293</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;GlobalConfiguration.</td></tr>
+<tr><td class="pg">≈P.293</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.294</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;DVMRP Neighbor.</td></tr>
+<tr><td class="pg">≈P.296</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;DVMRP NextHop.</td></tr>
+<tr><td class="pg">≈P.297</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;DVMRP Prune.</td></tr>
+<tr><td class="pg">≈P.298</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;DVMRP&gt;DVMRP Route.</td></tr>
+<tr><td class="pg">≈P.299</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;Global Configuration.</td></tr>
+<tr><td class="pg">≈P.299</td><td>笔误</td><td class="ex">Click theRouting&gt;IP Multicast&gt;IGMP&gt;Routing InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.301</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;Routing Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.303</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;IGMP Groups.</td></tr>
+<tr><td class="pg">≈P.303</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;IGMP Membership.</td></tr>
+<tr><td class="pg">≈P.305</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;Proxy Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.307</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;Proxy Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.308</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;IGMP&gt;ProxyGroups.</td></tr>
+<tr><td class="pg">≈P.309</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;Global Configuration.</td></tr>
+<tr><td class="pg">≈P.310</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;SSMConfiguration.</td></tr>
+<tr><td class="pg">≈P.310</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.312</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;PIM Neighbor.</td></tr>
+<tr><td class="pg">≈P.314</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;Candidate RP Configuration.</td></tr>
+<tr><td class="pg">≈P.314</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;PIM Neighbor.</td></tr>
+<tr><td class="pg">≈P.314</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;Candidate RP Configuration.</td></tr>
+<tr><td class="pg">≈P.315</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;BSRCandidateConfiguration.</td></tr>
+<tr><td class="pg">≈P.316</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;PIM&gt;StaticRPConfiguration.</td></tr>
+<tr><td class="pg">≈P.317</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;StaticRoutes Configuration.</td></tr>
+<tr><td class="pg">≈P.318</td><td>首段一致</td><td class="ex">Click Routing&gt;IP Multicast&gt;Admin Boundary Configuration.</td></tr>
+<tr><td class="pg">≈P.318</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;Mroute Table.</td></tr>
+<tr><td class="pg">≈P.319</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;Global Configuration.</td></tr>
+<tr><td class="pg">≈P.320</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;SSMConfiguration.</td></tr>
+<tr><td class="pg">≈P.320</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.322</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;PIM Neighbor.</td></tr>
+<tr><td class="pg">≈P.323</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;Candidate RP Configuration.</td></tr>
+<tr><td class="pg">≈P.324</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;BSRCandidateConfiguration.</td></tr>
+<tr><td class="pg">≈P.325</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;IPv6 PIM&gt;StaticRP Configuration.</td></tr>
+<tr><td class="pg">≈P.326</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Global Configuration.</td></tr>
+<tr><td class="pg">≈P.326</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Routing Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.329</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Routing Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.329</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;MLD Groups.</td></tr>
+<tr><td class="pg">≈P.330</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;MLD Traffic.</td></tr>
+<tr><td class="pg">≈P.331</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Proxy Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.332</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Proxy Interface Statistics.</td></tr>
+<tr><td class="pg">≈P.334</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;MLD&gt;Proxy Membership.</td></tr>
+<tr><td class="pg">≈P.335</td><td>首段一致</td><td class="ex">Click Routing&gt;IPv6 Multicast&gt;Static Routes Configuration.</td></tr>
+<tr><td class="pg">≈P.337</td><td>首段一致</td><td class="ex">Click QoS&gt;CoS&gt;Basic&gt;CoSConfiguration.</td></tr>
+<tr><td class="pg">≈P.338</td><td>首段一致</td><td class="ex">Click QoS&gt;CoS&gt;Advanced&gt;802.1ptoQueueMapping.</td></tr>
+<tr><td class="pg">≈P.339</td><td>首段一致</td><td class="ex">Click QoS&gt;CoS&gt;Advanced&gt;IP DSCP to Queue Mapping.</td></tr>
+<tr><td class="pg">≈P.340</td><td>首段一致</td><td class="ex">Click QoS&gt;CoS&gt;Advanced&gt;InterfaceQueue Configuration.</td></tr>
+<tr><td class="pg">≈P.341</td><td>首段一致</td><td class="ex">Click QoS&gt;CoS&gt;Advanced&gt;CoS QueueDrop Precedence Configuration</td></tr>
+<tr><td class="pg">≈P.345</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Basic&gt;DiffServ Configuration.</td></tr>
+<tr><td class="pg">≈P.347</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;Diffserv Configuration.</td></tr>
+<tr><td class="pg">≈P.349</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;Class Detail Configuration.</td></tr>
+<tr><td class="pg">≈P.353</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;IPv6 Class Detail Configuration.</td></tr>
+<tr><td class="pg">≈P.356</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;Policy Configuration</td></tr>
+<tr><td class="pg">≈P.359</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;Service InterfaceConfiguration.</td></tr>
+<tr><td class="pg">≈P.360</td><td>首段一致</td><td class="ex">Click QoS&gt;DiffServ&gt;Advanced&gt;Service Statistics.</td></tr>
+<tr><td class="pg">≈P.362</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Local Switch Users &gt; User Management.</td></tr>
+<tr><td class="pg">≈P.363</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Local Switch Users &gt; Add New User.</td></tr>
+<tr><td class="pg">≈P.363</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Local Switch Users &gt; User Password Security Management.</td></tr>
+<tr><td class="pg">≈P.364</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Enable Authentication Password Configuration.</td></tr>
+<tr><td class="pg">≈P.365</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Line Login Password Management.</td></tr>
+<tr><td class="pg">≈P.366</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; RADIUS &gt; Radius Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.367</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; RADIUS &gt; Server Management.</td></tr>
+<tr><td class="pg">≈P.369</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; RADIUS &gt; Accounting Server Management.</td></tr>
+<tr><td class="pg">≈P.372</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; TACACS &gt; TACACS Attribute Configuration.</td></tr>
+<tr><td class="pg">≈P.372</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; TACACS &gt; TACACS Server Management.</td></tr>
+<tr><td class="pg">≈P.373</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Authentication List &gt; Terminal Login Authentication Management.</td></tr>
+<tr><td class="pg">≈P.375</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Authentication List &gt; Enable Level Authentication Management.</td></tr>
+<tr><td class="pg">≈P.376</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Authentication List &gt; Dot1x Authentication Management.</td></tr>
+<tr><td class="pg">≈P.376</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Authentication List &gt; HTTP Authentication Management.</td></tr>
+<tr><td class="pg">≈P.377</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Authentication List &gt; HTTPS Authentication Management.</td></tr>
+<tr><td class="pg">≈P.378</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; System Access Management &gt; Login Session Status.</td></tr>
+<tr><td class="pg">≈P.379</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; HTTP &gt; HTTP Login Configuration.</td></tr>
+<tr><td class="pg">≈P.381</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; HTTPS &gt; HTTPS Login Configuration.</td></tr>
+<tr><td class="pg">≈P.382</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; HTTPS &gt; Certificate Management.</td></tr>
+<tr><td class="pg">≈P.384</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; HTTPS &gt; Upload Certificate Operation.</td></tr>
+<tr><td class="pg">≈P.385</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; SSH &gt; SSH Login Configuration.</td></tr>
+<tr><td class="pg">≈P.387</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; SSH &gt; Service Key Management.</td></tr>
+<tr><td class="pg">≈P.388</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; SSH &gt; Service Key Operation.</td></tr>
+<tr><td class="pg">≈P.389</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; Telnet.</td></tr>
+<tr><td class="pg">≈P.389</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; Telnet.</td></tr>
+<tr><td class="pg">≈P.390</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; Serial Terminal Configuration.</td></tr>
+<tr><td class="pg">≈P.393</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; Access Mgmt &gt; Access Management Configuration.</td></tr>
+<tr><td class="pg">≈P.393</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Session Attribute Management &gt; Access Mgmt &gt; Access Management Statistics.</td></tr>
+<tr><td class="pg">≈P.394</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; DoS Attack Configuration &gt; DoS Attack Configuration.</td></tr>
+<tr><td class="pg">≈P.397</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Access Security Management &gt; Basic Management &gt; 802.1X Configuration.</td></tr>
+<tr><td class="pg">≈P.398</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Access Security Management &gt; Advanced Management &gt; 802.1X Configuration.</td></tr>
+<tr><td class="pg">≈P.399</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Access Security Management &gt; Advanced Management &gt; Port Authentication - Authentication Mode Configuration.</td></tr>
+<tr><td class="pg">≈P.402</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Access Security Management &gt; Advanced Management &gt; Port Status.</td></tr>
+<tr><td class="pg">≈P.405</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Access Security Management &gt; Advanced Management &gt; Client Status.</td></tr>
+<tr><td class="pg">≈P.406</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; MAC Address Filtering.</td></tr>
+<tr><td class="pg">≈P.407</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; MAC Address Filtering &gt; MAC Address Filtering Status.</td></tr>
+<tr><td class="pg">≈P.408</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Port Security &gt; Port Security Configuration.</td></tr>
+<tr><td class="pg">≈P.409</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Port Security &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.411</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Dynamic Addresses &gt; Dynamic Addresses.</td></tr>
+<tr><td class="pg">≈P.411</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Port Security &gt; Static MAC Address Management.</td></tr>
+<tr><td class="pg">≈P.412</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Port Isolation.</td></tr>
+<tr><td class="pg">≈P.412</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Private VLAN &gt; Private VLAN Type Configuration.</td></tr>
+<tr><td class="pg">≈P.412</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Private VLAN &gt; VLAN Association Configuration.</td></tr>
+<tr><td class="pg">≈P.413</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Private VLAN &gt; Port Mode Configuration.</td></tr>
+<tr><td class="pg">≈P.413</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Private VLAN &gt; Host Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.415</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Private VLAN &gt; Port Promiscuous Mode Configuration.</td></tr>
+<tr><td class="pg">≈P.416</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Traffic Storm Control &gt; Traffic Storm Global Configuration.</td></tr>
+<tr><td class="pg">≈P.417</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port Traffic Control &gt; Traffic Storm Control &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.420</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; DHCP Snooping &gt; Global Configuration.</td></tr>
+<tr><td class="pg">≈P.421</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; DHCP Snooping &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.422</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; DHCP Snooping &gt; Address Binding Management.</td></tr>
+<tr><td class="pg">≈P.423</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; DHCP Snooping &gt; Address Table Save Configuration.</td></tr>
+<tr><td class="pg">≈P.424</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; DHCP Snooping &gt; Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.425</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; IPSG Management &gt; Port Configuration.</td></tr>
+<tr><td class="pg">≈P.427</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; IPSG Management &gt; Address Binding Management.</td></tr>
+<tr><td class="pg">≈P.428</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; DAI Configuration.</td></tr>
+<tr><td class="pg">≈P.428</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; DAI Protected VLAN Configuration.</td></tr>
+<tr><td class="pg">≈P.429</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; DAI Port Configuration.</td></tr>
+<tr><td class="pg">≈P.430</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; Create ACL.</td></tr>
+<tr><td class="pg">≈P.431</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; ACL Rule Management.</td></tr>
+<tr><td class="pg">≈P.431</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; Port IP Security Management &gt; Dynamic ARP Inspection &gt; DAI Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.433</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Basic Management Information &gt; MAC ACL Table.</td></tr>
+<tr><td class="pg">≈P.433</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Basic &gt; MAC Rules Table.</td></tr>
+<tr><td class="pg">≈P.434</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Basic &gt; ACL Match Rule Editing.</td></tr>
+<tr><td class="pg">≈P.439</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Basic Management &gt; ACL Binding Port Configuration.</td></tr>
+<tr><td class="pg">≈P.440</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Basic &gt; ACL Binding List.</td></tr>
+<tr><td class="pg">≈P.441</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IPv4 ACL Table.</td></tr>
+<tr><td class="pg">≈P.442</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IPv4 Rule List.</td></tr>
+<tr><td class="pg">≈P.443</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IPv4 Extended Rule List.</td></tr>
+<tr><td class="pg">≈P.448</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IPv6 ACL Table.</td></tr>
+<tr><td class="pg">≈P.449</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IPv6 Rule List.</td></tr>
+<tr><td class="pg">≈P.454</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; IP Binding Configuration.</td></tr>
+<tr><td class="pg">≈P.456</td><td>UI 首段：Security</td><td class="ex">Click Security Management &gt; ACL &gt; Advanced Management &gt; ACL Binding List.</td></tr>
+<tr><td class="pg">≈P.458</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Ports &gt; Port Statistics.</td></tr>
+<tr><td class="pg">≈P.459</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Ports &gt; Port Detailed Statistics.</td></tr>
+<tr><td class="pg">≈P.467</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Ports &gt; Port EAP Packet Statistics.</td></tr>
+<tr><td class="pg">≈P.469</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Ports &gt; Port Cable Test.</td></tr>
+<tr><td class="pg">≈P.469</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Ports &gt; SFP Optical Module Information.</td></tr>
+<tr><td class="pg">≈P.470</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Temporary Log Information.</td></tr>
+<tr><td class="pg">≈P.472</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Operation Log Recording Configuration.</td></tr>
+<tr><td class="pg">≈P.473</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; CLI Command Log Recording Configuration.</td></tr>
+<tr><td class="pg">≈P.474</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Sys Log Server Configuration.</td></tr>
+<tr><td class="pg">≈P.475</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Trap Log Messages.</td></tr>
+<tr><td class="pg">≈P.476</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Event Log Messages.</td></tr>
+<tr><td class="pg">≈P.477</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Log Management &gt; Saved Log Information.</td></tr>
+<tr><td class="pg">≈P.478</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Mirroring Management &gt; Mirroring Configuration.</td></tr>
+<tr><td class="pg">≈P.480</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Mirroring Management &gt; RSPAN VLAN.</td></tr>
+<tr><td class="pg">≈P.480</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Mirroring Management &gt; RSPAN Source Switch Configuration.</td></tr>
+<tr><td class="pg">≈P.482</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; Mirroring Management &gt; RSPAN Destination Switch Configuration.</td></tr>
+<tr><td class="pg">≈P.483</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; sFlow Management &gt; Basic Management Information &gt; sFlow Agent.</td></tr>
+<tr><td class="pg">≈P.484</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; sFlow Management &gt; Advanced Management Information &gt; sFlow Agent.</td></tr>
+<tr><td class="pg">≈P.486</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; sFlow &gt; Advanced Management &gt; sFlow Receiver Configuration.</td></tr>
+<tr><td class="pg">≈P.488</td><td>UI 首段：Monitoring</td><td class="ex">Click Monitoring Management &gt; sFlow &gt; Advanced Management Information &gt; sFlow Interface Configuration.</td></tr>
+<tr><td class="pg">≈P.489</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Save Configuration &gt; Save Operation.</td></tr>
+<tr><td class="pg">≈P.490</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Restart Device &gt; Restart Operation.</td></tr>
+<tr><td class="pg">≈P.490</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Restart Device &gt; Restore Factory Device.</td></tr>
+<tr><td class="pg">≈P.490</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Restart Device &gt; Password Clear.</td></tr>
+<tr><td class="pg">≈P.491</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Download Configuration File &gt; Save File Download.</td></tr>
+<tr><td class="pg">≈P.493</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Download Configuration File &gt; HTTP File Download.</td></tr>
+<tr><td class="pg">≈P.493</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Download Configuration File &gt; USB File Download.</td></tr>
+<tr><td class="pg">≈P.494</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Update Device File &gt; File Upload.</td></tr>
+<tr><td class="pg">≈P.497</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Update Device File &gt; HTTP Upload.</td></tr>
+<tr><td class="pg">≈P.499</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Update Device File &gt; USB File Download.</td></tr>
+<tr><td class="pg">≈P.500</td><td>首段一致</td><td class="ex">Click Maintenance &gt; IMG File Management &gt; File Copy.</td></tr>
+<tr><td class="pg">≈P.501</td><td>首段一致</td><td class="ex">Click Maintenance &gt; IMG File Management &gt; Dual Firmware Management.</td></tr>
+<tr><td class="pg">≈P.502</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Diagnostic Tools &gt; Ping IPv4.</td></tr>
+<tr><td class="pg">≈P.503</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Diagnostic Tools &gt; Ping IPv6.</td></tr>
+<tr><td class="pg">≈P.505</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Diagnostic Tools &gt; Traceroute IPv4.</td></tr>
+<tr><td class="pg">≈P.507</td><td>首段一致</td><td class="ex">Click Maintenance &gt; Diagnostic Tools &gt; Traceroute IPv6.</td></tr>
+</tbody></table></div></details>
+<details class="app" id="appC" open><summary>附录 C　审核范围</summary><div style="padding:6px 18px 16px">
+<h4 style="margin:10px 0 4px">已做</h4><ul><li>全文文本扫描（约 538 页、374 张图、217 张表）</li><li>章节结构、目录、章首列表、章标题样式比对</li><li>表格题注编号逐个核对（214 个）</li><li>页码交叉引用检查</li><li>345 条菜单路径与真机界面截图比对</li><li>374 张截图的英文 OCR 关键词扫描（品牌、芯片、型号）</li><li>目视核对 4 张截图：登录后 Device View、Hardware Information、Device Information、Security 用户管理</li></ul>
+<h4 style="margin:10px 0 4px">未做 / 做不了</h4><ul><li>各参数说明、取值范围与固件的逐项核对</li><li>正文步骤与截图逐张对应</li><li>第 5–7 章技术内容准确性（文字粘连严重，建议修复后再审）</li><li>截图里的中文字符：OCR 只装了英文识别，中文残留只能靠目视，所以其余 370 张图里可能还有类似 P0-03 的情况</li></ul></div></details>
+</main>
+<footer>OLYCOM 10G 8-SFP 手册审核问题清单 · 2026-12-05 · 与同名 .md 文件内容一致</footer>
+</div>
+<script>
+(function(){
+  var arts=[].slice.call(document.querySelectorAll('article.issue'));
+  var btns=[].slice.call(document.querySelectorAll('.bar button[data-f]'));
+  var q=document.getElementById('q'), cnt=document.getElementById('cnt');
+  var cur='all';
+  function apply(){
+    var term=(q.value||'').trim().toLowerCase(), n=0;
+    arts.forEach(function(a){
+      var okS=(cur==='all')||a.dataset.sev===cur;
+      var okT=!term||a.textContent.toLowerCase().indexOf(term)>-1;
+      var show=okS&&okT; a.classList.toggle('hidden',!show); if(show)n++;
+    });
+    cnt.textContent='显示 '+n+' / '+arts.length+' 条';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    cur=b.dataset.f; btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')}); apply();
+  })});
+  q.addEventListener('input',apply);
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details.app').forEach(function(d){d.open=true})});
+  apply();
+})();
+</script>
+</body>
+</html>
