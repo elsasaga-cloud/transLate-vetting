@@ -1,0 +1,4462 @@
+[
+{
+"p": 1,
+"t": "RTL9301 交换机 CLI Command Reference ICOS CLI Command Reference 3.3.2"
+},
+{
+"p": 1,
+"t": "与旧版《ICOS CLI Command Reference 3.3.1》的差异见文末附录。"
+},
+{
+"p": 1,
+"t": "命令约定"
+},
+{
+"p": 1,
+"t": "•"
+},
+{
+"p": 1,
+"t": "提示符即视图标识：(NoID) > 用户模式、(NoID) # 特权模式、(NoID) (Config)# 全局配置、(NoID) (Interface 0/1)# 接口、(NoID) (Config)(Vlan 1)# VLAN、(NoID) (Config-"
+},
+{
+"p": 1,
+"t": "line)# 线路、(NoID) (Config-router)# 路由协议。"
+},
+{
+"p": 1,
+"t": "•"
+},
+{
+"p": 1,
+"t": "no 形式：多数配置命令支持 no 前缀撤销，帮助回显一般不单独列出，下文不逐一重复。"
+},
+{
+"p": 1,
+"t": "•"
+},
+{
+"p": 1,
+"t": "<参数> 为必填占位符，[参数] 为可选，{a | b} 为多选一。"
+},
+{
+"p": 1,
+"t": "命令模式转换"
+},
+{
+"p": 1,
+"t": "(>) 用户模式 User EXEC"
+},
+{
+"p": 1,
+"t": "   │ enable"
+},
+{
+"p": 1,
+"t": "   ▼"
+},
+{
+"p": 1,
+"t": "(#) 特权模式 Privileged EXEC"
+},
+{
+"p": 1,
+"t": "   │ configure"
+},
+{
+"p": 1,
+"t": "   ▼"
+},
+{
+"p": 1,
+"t": "(Config) 全局配置模式 Global Config"
+},
+{
+"p": 1,
+"t": "   ├─ interface 0/1 ───────────> (Interface 0/1) 物理接口"
+},
+{
+"p": 1,
+"t": "   ├─ interface vlan 10 ───────> (Interface vlan 10) SVI"
+},
+{
+"p": 1,
+"t": "   ├─ interface lag 1 ─────────> (Interface lag 1) 链路聚合"
+},
+{
+"p": 1,
+"t": "   ├─ interface loopback 0 ────> loopback 接口"
+},
+{
+"p": 1,
+"t": "   ├─ vlan 1 ──────────────────> (Config)(Vlan 1) VLAN 视图"
+},
+{
+"p": 1,
+"t": "   ├─ line console|telnet|ssh ─> (Config-line) 线路视图"
+},
+{
+"p": 1,
+"t": "   └─ router ospf|rip|bgp ─────> (Config-router) 路由协议视图"
+},
+{
+"p": 1,
+"t": "逐级退出用 exit；直接结束会话用 logout 或 quit。"
+},
+{
+"p": 1,
+"t": "Section 1 用户模式命令（User EXEC）"
+},
+{
+"p": 1,
+"t": "enable"
+},
+{
+"p": 1,
+"t": "进入特权模式，提示符由 > 变为 #。本机未配置 enable 密码，直接进入。"
+},
+{
+"p": 1,
+"t": "Format       enable"
+},
+{
+"p": 1,
+"t": "Mode         User EXEC"
+},
+{
+"p": 1,
+"t": "Example:     (NoID) > enable"
+},
+{
+"p": 1,
+"t": "             (NoID) #"
+},
+{
+"p": 1,
+"t": ""
+},
+{
+"p": 2,
+"t": "show"
+},
+{
+"p": 2,
+"t": "查看交换机信息。用户模式下仅提供只读子集，完整查询在特权模式执行。"
+},
+{
+"p": 2,
+"t": "Format       show <keyword>"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC / Privileged EXEC"
+},
+{
+"p": 2,
+"t": "Example:     (NoID) # show version"
+},
+{
+"p": 2,
+"t": "ping"
+},
+{
+"p": 2,
+"t": "发送 ICMP 回显报文测试连通性。"
+},
+{
+"p": 2,
+"t": "Format       ping <ipaddr>"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC / Privileged EXEC"
+},
+{
+"p": 2,
+"t": "Example:     (NoID) > ping 192.168.3.1"
+},
+{
+"p": 2,
+"t": "telnet"
+},
+{
+"p": 2,
+"t": "从本机反向登录远端主机。"
+},
+{
+"p": 2,
+"t": "Format       telnet <ipaddr>"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC / Privileged EXEC"
+},
+{
+"p": 2,
+"t": "Example:     (NoID) > telnet 192.168.3.1"
+},
+{
+"p": 2,
+"t": "password"
+},
+{
+"p": 2,
+"t": "交互式修改当前账号密码，依次提示输入新密码与确认密码；两次不一致则不生效。"
+},
+{
+"p": 2,
+"t": "Format       password"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC"
+},
+{
+"p": 2,
+"t": "Example:     (NoID) > password"
+},
+{
+"p": 2,
+"t": "             Enter new password:"
+},
+{
+"p": 2,
+"t": "             Confirm new password:"
+},
+{
+"p": 2,
+"t": "help"
+},
+{
+"p": 2,
+"t": "显示 CLI 特殊按键（快捷键）说明。"
+},
+{
+"p": 2,
+"t": "Format       help"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC"
+},
+{
+"p": 2,
+"t": "logout / quit"
+},
+{
+"p": 2,
+"t": "退出当前会话，未保存的改动丢失。"
+},
+{
+"p": 2,
+"t": "Format       logout"
+},
+{
+"p": 2,
+"t": "Format       quit"
+},
+{
+"p": 2,
+"t": "Mode         User EXEC"
+},
+{
+"p": 2,
+"t": ""
+},
+{
+"p": 3,
+"t": "Section 2 特权模式命令（Privileged EXEC）"
+},
+{
+"p": 3,
+"t": "configure"
+},
+{
+"p": 3,
+"t": "进入全局配置模式。"
+},
+{
+"p": 3,
+"t": "Format       configure"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": "Example:     (NoID) # configure"
+},
+{
+"p": 3,
+"t": "             (NoID) (Config)#"
+},
+{
+"p": 3,
+"t": "terminal length"
+},
+{
+"p": 3,
+"t": "设置当前终端分页行数，0 关闭分页。"
+},
+{
+"p": 3,
+"t": "Format       terminal length <lines>"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": "Example:     (NoID) # terminal length 0"
+},
+{
+"p": 3,
+"t": "show"
+},
+{
+"p": 3,
+"t": "显示交换机选项、状态与配置，详见 Section 8。"
+},
+{
+"p": 3,
+"t": "Format       show <keyword>"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": "hostname"
+},
+{
+"p": 3,
+"t": "修改系统主机名（即时影响提示符与 SNMP sysName）。"
+},
+{
+"p": 3,
+"t": "Format       hostname <name>"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": "Example:     (NoID) # hostname -SW1"
+},
+{
+"p": 3,
+"t": "save / write"
+},
+{
+"p": 3,
+"t": "将运行配置写入 NVRAM，永久保存。"
+},
+{
+"p": 3,
+"t": "Format       save configuration"
+},
+{
+"p": 3,
+"t": "Format       write memory"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": "Example:     (NoID) # write memory"
+},
+{
+"p": 3,
+"t": "copy"
+},
+{
+"p": 3,
+"t": "上传/下载镜像、配置、脚本、日志等文件，支持 tftp / ftp / scp / sftp / xmodem / ymodem / zmodem。"
+},
+{
+"p": 3,
+"t": "Format       copy <源><目的>"
+},
+{
+"p": 3,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 3,
+"t": ""
+},
+{
+"p": 4,
+"t": "Example:     (NoID) # copy nvram:startup-config tftp://192.168.3.100/sw1.cfg"
+},
+{
+"p": 4,
+"t": "reload"
+},
+{
+"p": 4,
+"t": "重启交换机，业务全断。"
+},
+{
+"p": 4,
+"t": "Format       reload"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "Example:     (NoID) # reload"
+},
+{
+"p": 4,
+"t": "clear / erase"
+},
+{
+"p": 4,
+"t": "clear 恢复出厂配置；erase 擦除配置文件。两者均不可逆，执行前先备份。"
+},
+{
+"p": 4,
+"t": "Format       clear"
+},
+{
+"p": 4,
+"t": "Format       erase <file>"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "Example:     (NoID) # erase startup-config"
+},
+{
+"p": 4,
+"t": "delete"
+},
+{
+"p": 4,
+"t": "删除镜像或语言包文件。"
+},
+{
+"p": 4,
+"t": "Format       delete <file>"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "Example:     (NoID) # delete image2"
+},
+{
+"p": 4,
+"t": "dir"
+},
+{
+"p": 4,
+"t": "显示 flash/NVRAM 目录信息。"
+},
+{
+"p": 4,
+"t": "Format       dir"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "boot / filedescr / update"
+},
+{
+"p": 4,
+"t": "boot 指定下次启动镜像；filedescr 给镜像加描述；update 从当前镜像更新 bootloader（高危，勿在生产现场随意执行）。"
+},
+{
+"p": 4,
+"t": "Format       boot <image>"
+},
+{
+"p": 4,
+"t": "Format       filedescr <file><text>"
+},
+{
+"p": 4,
+"t": "Format       update"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "debug"
+},
+{
+"p": 4,
+"t": "配置调试开关，输出量大、占用 CPU，用完立即关闭。"
+},
+{
+"p": 4,
+"t": "Format       debug <flag>"
+},
+{
+"p": 4,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 4,
+"t": "Example:     (NoID) # no debug all"
+},
+{
+"p": 4,
+"t": ""
+},
+{
+"p": 5,
+"t": "cablestatus"
+},
+{
+"p": 5,
+"t": "铜缆 TDR 线序/断点诊断，仅电口有效。"
+},
+{
+"p": 5,
+"t": "Format       cablestatus <slot/port>"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "capture"
+},
+{
+"p": 5,
+"t": "启用 CPU 报文抓包。"
+},
+{
+"p": 5,
+"t": "Format       capture <参数>"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "disconnect"
+},
+{
+"p": 5,
+"t": "关闭其他远程控制台会话。"
+},
+{
+"p": 5,
+"t": "Format       disconnect"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "enable password"
+},
+{
+"p": 5,
+"t": "设置进入特权模式的密码。"
+},
+{
+"p": 5,
+"t": "Format       enable password <password>"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "script"
+},
+{
+"p": 5,
+"t": "配置脚本的校验/应用/删除/列表/查看。"
+},
+{
+"p": 5,
+"t": "Format       script {validate | apply | delete | list | show} <script>"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "Example:     (NoID) # script validate baseline.cfg"
+},
+{
+"p": 5,
+"t": "selftest"
+},
+{
+"p": 5,
+"t": "运行系统自检。"
+},
+{
+"p": 5,
+"t": "Format       selftest"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": "set"
+},
+{
+"p": 5,
+"t": "设置路由器参数。"
+},
+{
+"p": 5,
+"t": "Format       set <参数>"
+},
+{
+"p": 5,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 5,
+"t": ""
+},
+{
+"p": 6,
+"t": "udld reset"
+},
+{
+"p": 6,
+"t": "恢复被 UDLD 关闭的接口。"
+},
+{
+"p": 6,
+"t": "Format       udld reset"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": "traceroute"
+},
+{
+"p": 6,
+"t": "路由追踪。"
+},
+{
+"p": 6,
+"t": "Format       traceroute <ipaddr>"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": "ping / telnet"
+},
+{
+"p": 6,
+"t": "同用户模式，见 Section 1。"
+},
+{
+"p": 6,
+"t": "release / renew"
+},
+{
+"p": 6,
+"t": "DHCP 场景下释放 / 续租管理地址。"
+},
+{
+"p": 6,
+"t": "Format       release"
+},
+{
+"p": 6,
+"t": "Format       renew"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": "network parms"
+},
+{
+"p": 6,
+"t": "设置管理 IP、掩码与默认网关；none 清除地址。改地址后当前 telnet 会话会断开。"
+},
+{
+"p": 6,
+"t": "Format       network parms {<ipaddr><netmask> [gateway] | none}"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": "Example:     (NoID) # network parms 192.168.3.246 255.255.255.0 192.168.3.1"
+},
+{
+"p": 6,
+"t": "network protocol"
+},
+{
+"p": 6,
+"t": "选择管理地址获取协议；dhcp 可选带 client-id。"
+},
+{
+"p": 6,
+"t": "Default      dhcp"
+},
+{
+"p": 6,
+"t": "Format       network protocol {none | bootp | dhcp [client-id]}"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": "Example:     (NoID) # network protocol none"
+},
+{
+"p": 6,
+"t": "network mac-address"
+},
+{
+"p": 6,
+"t": "设置本地管理 MAC（U/L 位须为 1，第二字符须为 2/6/A/E）。"
+},
+{
+"p": 6,
+"t": "Format       network mac-address <macaddr>"
+},
+{
+"p": 6,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 6,
+"t": ""
+},
+{
+"p": 7,
+"t": "network mac-type"
+},
+{
+"p": 7,
+"t": "选择使用出厂（burnedin）或本地管理（local）MAC。"
+},
+{
+"p": 7,
+"t": "Default      burnedin"
+},
+{
+"p": 7,
+"t": "Format       network mac-type {local | burnedin}"
+},
+{
+"p": 7,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 7,
+"t": "network mgmt_vlan"
+},
+{
+"p": 7,
+"t": "设置管理 VLAN。"
+},
+{
+"p": 7,
+"t": "Format       network mgmt_vlan <vlan-id>"
+},
+{
+"p": 7,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 7,
+"t": "network ipv6"
+},
+{
+"p": 7,
+"t": "配置系统网络 IPv6 参数。"
+},
+{
+"p": 7,
+"t": "Format       network ipv6 <参数>"
+},
+{
+"p": 7,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 7,
+"t": "snmp-server / sshcon / telnetcon"
+},
+{
+"p": 7,
+"t": "特权层可见的连接参数入口，详细配置见 Section 3。"
+},
+{
+"p": 7,
+"t": "Format       snmp-server <参数>"
+},
+{
+"p": 7,
+"t": "Format       sshcon {maxsessions | timeout} <值>"
+},
+{
+"p": 7,
+"t": "Format       telnetcon {maxsessions | timeout} <值>"
+},
+{
+"p": 7,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 7,
+"t": "vlan"
+},
+{
+"p": 7,
+"t": "帮助文字提示 vlan database 为旧版残留，实际建 VLAN 在全局配置下用 vlan <range>。"
+},
+{
+"p": 7,
+"t": "Format       vlan <vlan-list>"
+},
+{
+"p": 7,
+"t": "Mode         Global Config"
+},
+{
+"p": 7,
+"t": "arp / dot1x / ip"
+},
+{
+"p": 7,
+"t": "特权层入口，详见对应章节。"
+},
+{
+"p": 7,
+"t": "Format       arp <参数>"
+},
+{
+"p": 7,
+"t": "Format       dot1x <参数>"
+},
+{
+"p": 7,
+"t": "Format       ip <参数>"
+},
+{
+"p": 7,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 7,
+"t": ""
+},
+{
+"p": 8,
+"t": "Section 3 全局配置模式命令（Global Config）"
+},
+{
+"p": 8,
+"t": "进入方式：configure。"
+},
+{
+"p": 8,
+"t": "vlan"
+},
+{
+"p": 8,
+"t": "创建 VLAN，支持单 ID、区间（a-b）、逗号列表。"
+},
+{
+"p": 8,
+"t": "Format       vlan <vlan-list>"
+},
+{
+"p": 8,
+"t": "Mode         Global Config"
+},
+{
+"p": 8,
+"t": "Example:     (NoID) (Config)# vlan 10,20"
+},
+{
+"p": 8,
+"t": "vlan routing"
+},
+{
+"p": 8,
+"t": "为指定 VLAN 启用三层路由（SVI 前置条件）。"
+},
+{
+"p": 8,
+"t": "Format       vlan routing <vlan-id>"
+},
+{
+"p": 8,
+"t": "Mode         Global Config"
+},
+{
+"p": 8,
+"t": "Example:     (NoID) (Config)# vlan routing 10"
+},
+{
+"p": 8,
+"t": "interface"
+},
+{
+"p": 8,
+"t": "进入接口视图。端口支持逗号列表与 - 区间；逻辑接口用 lag / loopback / tunnel / vlan 关键字。"
+},
+{
+"p": 8,
+"t": "Format       interface {<slot/port> | lag <n> | loopback <n> | tunnel <n> | vlan <1-4094>}"
+},
+{
+"p": 8,
+"t": "Mode         Global Config"
+},
+{
+"p": 8,
+"t": "Example:     (NoID) (Config)# interface 0/1-0/8"
+},
+{
+"p": 8,
+"t": "ip address（接口视图）"
+},
+{
+"p": 8,
+"t": "为接口（SVI/loopback/lag）配置 IP 地址。SVI 须先 vlan routing。"
+},
+{
+"p": 8,
+"t": "Format       ip address <ipaddr><netmask>"
+},
+{
+"p": 8,
+"t": "Mode         Interface Config"
+},
+{
+"p": 8,
+"t": "Example:     (NoID) (Interface vlan 10)# ip address 192.168.3.1 255.255.255.0"
+},
+{
+"p": 8,
+"t": "ip default-gateway"
+},
+{
+"p": 8,
+"t": "配置全局默认网关（二层模式下管理用）。"
+},
+{
+"p": 8,
+"t": "Format       ip default-gateway <ipaddr>"
+},
+{
+"p": 8,
+"t": "Mode         Global Config"
+},
+{
+"p": 8,
+"t": "Example:     (NoID) (Config)# ip default-gateway 192.168.3.1"
+},
+{
+"p": 8,
+"t": "ip route"
+},
+{
+"p": 8,
+"t": "创建/删除静态路由。"
+},
+{
+"p": 8,
+"t": "Format       ip route <networkaddr><netmask><nexthop>"
+},
+{
+"p": 8,
+"t": ""
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "Example:     (NoID) (Config)# ip route 0.0.0.0 0.0.0.0 192.168.3.1"
+},
+{
+"p": 9,
+"t": "ip routing"
+},
+{
+"p": 9,
+"t": "启用 IP 路由总开关。"
+},
+{
+"p": 9,
+"t": "Format       ip routing"
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "ip / ipv6"
+},
+{
+"p": 9,
+"t": "IP 与 IPv6 其余参数（DHCP、组播、VRRP、Helper、ACL 挂载等）按 ip ? / ipv6 ? 子命令展开，二级命令见 Section 7。"
+},
+{
+"p": 9,
+"t": "Format       ip <keyword>"
+},
+{
+"p": 9,
+"t": "Format       ipv6 <keyword>"
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "arp"
+},
+{
+"p": 9,
+"t": "配置 ARP 相关参数（静态 ARP、老化、DAI 等）。"
+},
+{
+"p": 9,
+"t": "Format       arp {<ipaddr><mac><intf> | timeout <秒> | retries <n> | cachesize <n> | access-list <name>}"
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "Example:     (NoID) (Config)# arp timeout 1200"
+},
+{
+"p": 9,
+"t": "spanning-tree"
+},
+{
+"p": 9,
+"t": "启用生成树。"
+},
+{
+"p": 9,
+"t": "Format       spanning-tree"
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "spanning-tree mode"
+},
+{
+"p": 9,
+"t": "选择 STP 模式。"
+},
+{
+"p": 9,
+"t": "Default      mst（本机现网）"
+},
+{
+"p": 9,
+"t": "Format       spanning-tree mode {stp | rstp | mst}"
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "Example:     (NoID) (Config)# spanning-tree mode mst"
+},
+{
+"p": 9,
+"t": "spanning-tree configuration name"
+},
+{
+"p": 9,
+"t": "设置 MST 域名称，同域设备必须一致。"
+},
+{
+"p": 9,
+"t": "Format       spanning-tree configuration name \"<name>\""
+},
+{
+"p": 9,
+"t": "Mode         Global Config"
+},
+{
+"p": 9,
+"t": "Example:     (NoID) (Config)# spanning-tree configuration name \"RTL8372N\""
+},
+{
+"p": 9,
+"t": ""
+},
+{
+"p": 10,
+"t": "spanning-tree mst"
+},
+{
+"p": 10,
+"t": "创建 MST 实例或做实例与 VLAN 映射。"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree mst instance <id>"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree mst vlan <instance><vlan-list>"
+},
+{
+"p": 10,
+"t": "Mode         Global Config"
+},
+{
+"p": 10,
+"t": "Example:     (NoID) (Config)# spanning-tree mst vlan 1 10"
+},
+{
+"p": 10,
+"t": "spanning-tree 定时器 / 防护"
+},
+{
+"p": 10,
+"t": "转发延迟、老化、跳数、发送参数与 BPDU 防护。"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree forward-time <4-30>"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree max-age <6-40>"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree max-hops <n>"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree transmit hold-count <n>"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree bpdufilter | bpduguard"
+},
+{
+"p": 10,
+"t": "Format       spanning-tree backbonefast | uplinkfast"
+},
+{
+"p": 10,
+"t": "Mode         Global Config"
+},
+{
+"p": 10,
+"t": "Example:     (NoID) (Config)# spanning-tree bpduguard"
+},
+{
+"p": 10,
+"t": "snmp-server community"
+},
+{
+"p": 10,
+"t": "设置 SNMP 团体名并启用 SNMP（读写权限参数【待上板确认】）。"
+},
+{
+"p": 10,
+"t": "Format       snmp-server community <1-20 字符> [ro|rw]"
+},
+{
+"p": 10,
+"t": "Mode         Global Config"
+},
+{
+"p": 10,
+"t": "Example:     (NoID) (Config)# snmp-server community public ro"
+},
+{
+"p": 10,
+"t": "snmp-server host"
+},
+{
+"p": 10,
+"t": "指定 SNMP Trap 接收主机。"
+},
+{
+"p": 10,
+"t": "Format       snmp-server host <ipaddr|ipv6addr|hostname>"
+},
+{
+"p": 10,
+"t": "Mode         Global Config"
+},
+{
+"p": 10,
+"t": "Example:     (NoID) (Config)# snmp-server host 192.168.3.30"
+},
+{
+"p": 10,
+"t": "snmp-server 其他"
+},
+{
+"p": 10,
+"t": "系统信息、Trap、v3 用户/组/视图等。"
+},
+{
+"p": 10,
+"t": "Format       snmp-server {sysname | location | contact} <text>"
+},
+{
+"p": 10,
+"t": "Format       snmp-server enable traps"
+},
+{
+"p": 10,
+"t": "Format       snmp-server user <name><group> v3 ..."
+},
+{
+"p": 10,
+"t": "Format       snmp-server group <name> v3 {priv|auth|noauth}"
+},
+{
+"p": 10,
+"t": "Format       snmp-server view <name> ..."
+},
+{
+"p": 10,
+"t": "Mode         Global Config"
+},
+{
+"p": 10,
+"t": ""
+},
+{
+"p": 11,
+"t": "logging host"
+},
+{
+"p": 11,
+"t": "配置 syslog 服务器。"
+},
+{
+"p": 11,
+"t": "Format       logging host <ipaddr|hostname>"
+},
+{
+"p": 11,
+"t": "Mode         Global Config"
+},
+{
+"p": 11,
+"t": "Example:     (NoID) (Config)# logging host 192.168.3.30"
+},
+{
+"p": 11,
+"t": "logging 其他"
+},
+{
+"p": 11,
+"t": "日志级别、方式与审计。"
+},
+{
+"p": 11,
+"t": "Format       logging console <级别>"
+},
+{
+"p": 11,
+"t": "Format       logging buffered <级别>"
+},
+{
+"p": 11,
+"t": "Format       logging persistent"
+},
+{
+"p": 11,
+"t": "Format       logging syslog"
+},
+{
+"p": 11,
+"t": "Format       logging cli-command"
+},
+{
+"p": 11,
+"t": "Format       logging protocol {1|2}"
+},
+{
+"p": 11,
+"t": "Mode         Global Config"
+},
+{
+"p": 11,
+"t": "Example:     (NoID) (Config)# logging console error"
+},
+{
+"p": 11,
+"t": "username"
+},
+{
+"p": 11,
+"t": "管理用户账号。"
+},
+{
+"p": 11,
+"t": "Format       username <name> [privilege <n>] [password <pw>]"
+},
+{
+"p": 11,
+"t": "Mode         Global Config"
+},
+{
+"p": 11,
+"t": "Example:     (NoID) (Config)# username admin privilege 15 password admin"
+},
+{
+"p": 11,
+"t": "line"
+},
+{
+"p": 11,
+"t": "进入线路配置视图（console / telnet / ssh）。"
+},
+{
+"p": 11,
+"t": "Format       line {console | telnet | ssh}"
+},
+{
+"p": 11,
+"t": "Mode         Global Config"
+},
+{
+"p": 11,
+"t": "Example:     (NoID) (Config)# line console"
+},
+{
+"p": 11,
+"t": "clock set / timezone"
+},
+{
+"p": 11,
+"t": "设置系统时间与时区（中国需 timezone 8 CST）。"
+},
+{
+"p": 11,
+"t": "Format       clock set <hh:mm:ss><月><日><年>"
+},
+{
+"p": 11,
+"t": "Format       clock timezone <偏移><zone>"
+},
+{
+"p": 11,
+"t": "Mode         Global Config"
+},
+{
+"p": 11,
+"t": "Example:     (NoID) (Config)# clock timezone 8 CST"
+},
+{
+"p": 11,
+"t": "sntp / ntp"
+},
+{
+"p": 11,
+"t": "网络时间同步。"
+},
+{
+"p": 11,
+"t": ""
+},
+{
+"p": 12,
+"t": "Format       sntp client"
+},
+{
+"p": 12,
+"t": "Format       sntp server <ipaddr>"
+},
+{
+"p": 12,
+"t": "Format       ntp client <参数>"
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "Example:     (NoID) (Config)# sntp server 192.168.3.5"
+},
+{
+"p": 12,
+"t": "access-list"
+},
+{
+"p": 12,
+"t": "IP 标准/扩展 ACL（单行带序号）。"
+},
+{
+"p": 12,
+"t": "Format       access-list {<1-99>|<100-199>} <序号> {permit|deny|remark} ..."
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "Example:     (NoID) (Config)# access-list 101 permit ip any any"
+},
+{
+"p": 12,
+"t": "mac access-list"
+},
+{
+"p": 12,
+"t": "MAC 扩展 ACL。"
+},
+{
+"p": 12,
+"t": "Format       mac access-list extended <name>"
+},
+{
+"p": 12,
+"t": "Format       mac access-list resequence"
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "class-map / policy-map"
+},
+{
+"p": 12,
+"t": "DiffServ 类与策略。"
+},
+{
+"p": 12,
+"t": "Format       class-map {match-all} <name>"
+},
+{
+"p": 12,
+"t": "Format       policy-map <name> {in|out}"
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "classofservice / cos-queue / diffserv"
+},
+{
+"p": 12,
+"t": "QoS 信任模式、队列与 DiffServ 开关。"
+},
+{
+"p": 12,
+"t": "Format       classofservice trust {dot1p | ip-dscp | untrusted}"
+},
+{
+"p": 12,
+"t": "Format       classofservice dot1p-mapping <prio><queue>"
+},
+{
+"p": 12,
+"t": "Format       classofservice ip-dscp-mapping <dscp><tc>"
+},
+{
+"p": 12,
+"t": "Format       cos-queue <参数>"
+},
+{
+"p": 12,
+"t": "Format       diffserv"
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "monitor session"
+},
+{
+"p": 12,
+"t": "配置端口镜像会话。"
+},
+{
+"p": 12,
+"t": "Format       monitor session <1-4>"
+},
+{
+"p": 12,
+"t": "Mode         Global Config"
+},
+{
+"p": 12,
+"t": "storm-control / bandwidth-control"
+},
+{
+"p": 12,
+"t": "风暴抑制（全局）与限速（接口）。"
+},
+{
+"p": 12,
+"t": ""
+},
+{
+"p": 13,
+"t": "Format       storm-control {broadcast | multicast | unicast}"
+},
+{
+"p": 13,
+"t": "Mode         Global Config"
+},
+{
+"p": 13,
+"t": "mac address-table / macfilter"
+},
+{
+"p": 13,
+"t": "静态 MAC 表与 MAC 过滤。"
+},
+{
+"p": 13,
+"t": "Format       mac address-table static <mac> vlan <id> interface <intf>"
+},
+{
+"p": 13,
+"t": "Format       macfilter <mac> vlan <id>"
+},
+{
+"p": 13,
+"t": "Mode         Global Config"
+},
+{
+"p": 13,
+"t": "port-channel / port lacpmode"
+},
+{
+"p": 13,
+"t": "链路聚合组与 LACP 全局参数。"
+},
+{
+"p": 13,
+"t": "Format       port-channel <参数>"
+},
+{
+"p": 13,
+"t": "Format       port lacpmode {enable|disable} all"
+},
+{
+"p": 13,
+"t": "Format       port lacptimeout <值>"
+},
+{
+"p": 13,
+"t": "Mode         Global Config"
+},
+{
+"p": 13,
+"t": "poe"
+},
+{
+"p": 13,
+"t": "PoE 供电管理（外置 PoE 模块，24 个 PoE 口 0/1–0/24，总功率 2336W）。当前设备 PSE 状态 OFF，供电功能未开启。"
+},
+{
+"p": 13,
+"t": "poe auto-reset"
+},
+{
+"p": 13,
+"t": "配置 PoE 端口自动复位：统计周期内收到的报文数低于阈值时，自动复位端口 PoE 供电。"
+},
+{
+"p": 13,
+"t": "Format       poe auto-reset min-packets <10-1000000>"
+},
+{
+"p": 13,
+"t": "Format       poe auto-reset period <0-10000>"
+},
+{
+"p": 13,
+"t": "Mode         Global Config"
+},
+{
+"p": 13,
+"t": "Example:     (NoID) (Config)# poe auto-reset min-packets 1000"
+},
+{
+"p": 13,
+"t": "             (NoID) (Config)# poe auto-reset period 5"
+},
+{
+"p": 13,
+"t": "period 单位分钟，0 表示禁用 auto-reset 功能。"
+},
+{
+"p": 13,
+"t": "poe high-power"
+},
+{
+"p": 13,
+"t": "设置 PoE 高功率模式（802.3af / at / bt）。"
+},
+{
+"p": 13,
+"t": "Format       poe high-power {dot3af | dot3at | dot3bt}"
+},
+{
+"p": 13,
+"t": "Mode         Global Config"
+},
+{
+"p": 13,
+"t": "Example:     (NoID) (Config)# poe high-power dot3at"
+},
+{
+"p": 13,
+"t": "注意： 实采注意：dot3bt 在帮助中列出，但实际下发报错 Poe High-Power mode must be <legacy/pre-dot3at/dot3at>，疑似固件帮助文字与实际校验不一致，使用前需上板验证。"
+},
+{
+"p": 13,
+"t": "poe power limit"
+},
+{
+"p": 13,
+"t": "配置 PoE 端口功率限制模式。"
+},
+{
+"p": 13,
+"t": "Format       poe power limit class-based"
+},
+{
+"p": 13,
+"t": ""
+},
+{
+"p": 14,
+"t": "Format       poe power limit none"
+},
+{
+"p": 14,
+"t": "Format       poe power limit user-defined <3000-90000>"
+},
+{
+"p": 14,
+"t": "Mode         Global Config"
+},
+{
+"p": 14,
+"t": "Example:     (NoID) (Config)# poe power limit user-defined 30000"
+},
+{
+"p": 14,
+"t": "user-defined 单位 mW，范围 3000–90000 mW（3–90W）。"
+},
+{
+"p": 14,
+"t": "poe traps"
+},
+{
+"p": 14,
+"t": "启用 PoE 告警 Trap。"
+},
+{
+"p": 14,
+"t": "Format       poe traps"
+},
+{
+"p": 14,
+"t": "Mode         Global Config"
+},
+{
+"p": 14,
+"t": "Example:     (NoID) (Config)# poe traps"
+},
+{
+"p": 14,
+"t": "poe usagethreshold"
+},
+{
+"p": 14,
+"t": "配置 PoE 总功率使用率告警阈值。"
+},
+{
+"p": 14,
+"t": "Format       poe usagethreshold <1-100>"
+},
+{
+"p": 14,
+"t": "Mode         Global Config"
+},
+{
+"p": 14,
+"t": "Example:     (NoID) (Config)# poe usagethreshold 90"
+},
+{
+"p": 14,
+"t": "其他全局配置命令"
+},
+{
+"p": 14,
+"t": "以下命令参数按 命令 ? 展开：aaa、access、acl-trapflags、authorization、auto-negotiate、auto-voip、bfd、bootpdhcprelay、bridge、capture、cpu-traffic、crypto、"
+},
+{
+"p": 14,
+"t": "deleteport、dhcp、do、dos-control、dot1x、dvlan-tunnel、environment、erps、errdisable、feature、file、flowcontrol、isdp、link、lldp、loop-protect、mbuf、media-"
+},
+{
+"p": 14,
+"t": "redundancy、memory、mvr、oam、passwords、policy-map、port-security、process、protocol、radius、random-detect、rmon、route-map、router、sdm、service、service-"
+},
+{
+"p": 14,
+"t": "policy、set、sflow、shutdown、slot、snmp、snmptrap、speed、stats、switchport、tacacs-server、time-range、udld、voice。"
+},
+{
+"p": 14,
+"t": "Section 4 接口视图命令（Interface Config）"
+},
+{
+"p": 14,
+"t": "进入方式：configure → interface 0/1（端口 0/1–0/24 千兆电口，0/25–0/28 万兆 SFP+ 光口）。"
+},
+{
+"p": 14,
+"t": "description"
+},
+{
+"p": 14,
+"t": "给接口添加描述。"
+},
+{
+"p": 14,
+"t": "Format       description <text>"
+},
+{
+"p": 14,
+"t": "Mode         Interface Config"
+},
+{
+"p": 14,
+"t": "Example:     (NoID) (Interface 0/1)# description \"Uplink-to-Core\""
+},
+{
+"p": 14,
+"t": "shutdown / no shutdown"
+},
+{
+"p": 14,
+"t": "关闭 / 开启端口。"
+},
+{
+"p": 14,
+"t": "Format       shutdown"
+},
+{
+"p": 14,
+"t": ""
+},
+{
+"p": 15,
+"t": "Format       no shutdown"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "Example:     (NoID) (Interface 0/1)# shutdown"
+},
+{
+"p": 15,
+"t": "speed"
+},
+{
+"p": 15,
+"t": "设置端口速率与自协商。"
+},
+{
+"p": 15,
+"t": "Format       speed {10 | 100 | 1000 | 10G | auto-detect | auto-neg}"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "Example:     (NoID) (Interface 0/1)# speed 1000"
+},
+{
+"p": 15,
+"t": "auto-negotiate"
+},
+{
+"p": 15,
+"t": "启用 / 关闭自动协商。"
+},
+{
+"p": 15,
+"t": "Format       auto-negotiate"
+},
+{
+"p": 15,
+"t": "Format       no auto-negotiate"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "media-type"
+},
+{
+"p": 15,
+"t": "万兆口光模块 / DAC 类型选择，选错端口不亮。"
+},
+{
+"p": 15,
+"t": "Format       media-type {sfp-fiber | fiber10g | dac50cm | dac100cm | dac300cm | dac500cm}"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "Example:     (NoID) (Interface 0/25)# media-type fiber10g"
+},
+{
+"p": 15,
+"t": "mtu"
+},
+{
+"p": 15,
+"t": "设置 MTU。"
+},
+{
+"p": 15,
+"t": "Format       mtu <1500-12270>"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "Example:     (NoID) (Interface 0/1)# mtu 9216"
+},
+{
+"p": 15,
+"t": "flowcontrol"
+},
+{
+"p": 15,
+"t": "对称 / 非对称 802.3x 流控。"
+},
+{
+"p": 15,
+"t": "Format       flowcontrol {symmetric | asymmetric}"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": "Example:     (NoID) (Interface 0/1)# flowcontrol symmetric"
+},
+{
+"p": 15,
+"t": "load-interval"
+},
+{
+"p": 15,
+"t": "设置利用率统计周期。"
+},
+{
+"p": 15,
+"t": "Format       load-interval <30-600>"
+},
+{
+"p": 15,
+"t": "Mode         Interface Config"
+},
+{
+"p": 15,
+"t": ""
+},
+{
+"p": 16,
+"t": "switchport mode"
+},
+{
+"p": 16,
+"t": "设置端口二层模式。"
+},
+{
+"p": 16,
+"t": "Format       switchport mode {access | trunk | general | private-vlan}"
+},
+{
+"p": 16,
+"t": "Mode         Interface Config"
+},
+{
+"p": 16,
+"t": "Example:     (NoID) (Interface 0/1)# switchport mode trunk"
+},
+{
+"p": 16,
+"t": "switchport access vlan"
+},
+{
+"p": 16,
+"t": "接入口划入 VLAN。"
+},
+{
+"p": 16,
+"t": "Format       switchport access vlan <vlan-id>"
+},
+{
+"p": 16,
+"t": "Mode         Interface Config"
+},
+{
+"p": 16,
+"t": "Example:     (NoID) (Interface 0/1)# switchport access vlan 10"
+},
+{
+"p": 16,
+"t": "switchport trunk"
+},
+{
+"p": 16,
+"t": "trunk 放通 VLAN 与 native VLAN。"
+},
+{
+"p": 16,
+"t": "Format       switchport trunk allowed vlan {<vlan-list>|add <vlan>|remove <vlan>|all}"
+},
+{
+"p": 16,
+"t": "Format       switchport trunk native vlan <vlan-id>"
+},
+{
+"p": 16,
+"t": "Mode         Interface Config"
+},
+{
+"p": 16,
+"t": "Example:     (NoID) (Interface 0/1)# switchport trunk allowed vlan 10,20"
+},
+{
+"p": 16,
+"t": "switchport protected"
+},
+{
+"p": 16,
+"t": "端口保护（同 VLAN 端口隔离）。"
+},
+{
+"p": 16,
+"t": "Format       switchport protected"
+},
+{
+"p": 16,
+"t": "Mode         Interface Config"
+},
+{
+"p": 16,
+"t": "vlan pvid / participation / tagging / acceptframe"
+},
+{
+"p": 16,
+"t": "802.1Q 底层参数。"
+},
+{
+"p": 16,
+"t": "Format       vlan pvid <1-4094>"
+},
+{
+"p": 16,
+"t": "Format       vlan participation {include | exclude | auto} <vlan-list>"
+},
+{
+"p": 16,
+"t": "Format       vlan tagging <vlan-list>"
+},
+{
+"p": 16,
+"t": "Format       vlan acceptframe {all | vlanonly | admituntaggedonly}"
+},
+{
+"p": 16,
+"t": "Mode         Interface Config"
+},
+{
+"p": 16,
+"t": "Example:     (NoID) (Interface 0/1)# vlan pvid 10"
+},
+{
+"p": 16,
+"t": "spanning-tree（端口级）"
+},
+{
+"p": 16,
+"t": "端口 STP 参数。"
+},
+{
+"p": 16,
+"t": "Format       spanning-tree port mode"
+},
+{
+"p": 16,
+"t": "Format       spanning-tree edgeport"
+},
+{
+"p": 16,
+"t": "Format       spanning-tree auto-edge"
+},
+{
+"p": 16,
+"t": ""
+},
+{
+"p": 17,
+"t": "Format       spanning-tree cost <n>"
+},
+{
+"p": 17,
+"t": "Format       spanning-tree port-priority <0-240>"
+},
+{
+"p": 17,
+"t": "Format       spanning-tree guard {loop | root | none}"
+},
+{
+"p": 17,
+"t": "Format       spanning-tree bpdufilter enable|disable"
+},
+{
+"p": 17,
+"t": "Format       spanning-tree bpduflood"
+},
+{
+"p": 17,
+"t": "Format       spanning-tree tcnguard"
+},
+{
+"p": 17,
+"t": "Mode         Interface Config"
+},
+{
+"p": 17,
+"t": "Example:     (NoID) (Interface 0/1)# spanning-tree edgeport"
+},
+{
+"p": 17,
+"t": "port-security"
+},
+{
+"p": 17,
+"t": "端口 MAC 锁定 / 安全。"
+},
+{
+"p": 17,
+"t": "Format       port-security"
+},
+{
+"p": 17,
+"t": "Format       port-security max-dynamic <n>"
+},
+{
+"p": 17,
+"t": "Format       port-security max-static <n>"
+},
+{
+"p": 17,
+"t": "Format       port-security mac-address <mac>"
+},
+{
+"p": 17,
+"t": "Format       port-security violation {protect | restrict | shutdown}"
+},
+{
+"p": 17,
+"t": "Mode         Interface Config"
+},
+{
+"p": 17,
+"t": "Example:     (NoID) (Interface 0/1)# port-security violation shutdown"
+},
+{
+"p": 17,
+"t": "dot1x"
+},
+{
+"p": 17,
+"t": "802.1X 端口认证。"
+},
+{
+"p": 17,
+"t": "Format       dot1x port-control {auto | force-authorized | force-unauthorized}"
+},
+{
+"p": 17,
+"t": "Format       dot1x pae {authenticator | supplicant}"
+},
+{
+"p": 17,
+"t": "Format       dot1x max-users <n>"
+},
+{
+"p": 17,
+"t": "Format       dot1x max-req <n>"
+},
+{
+"p": 17,
+"t": "Format       dot1x guest-vlan <vlan-id>"
+},
+{
+"p": 17,
+"t": "Format       dot1x mac-auth-bypass"
+},
+{
+"p": 17,
+"t": "Mode         Interface Config"
+},
+{
+"p": 17,
+"t": "Example:     (NoID) (Interface 0/1)# dot1x port-control auto"
+},
+{
+"p": 17,
+"t": "storm-control"
+},
+{
+"p": 17,
+"t": "端口风暴抑制（阈值单位 pps/kbps 待上板确认）。"
+},
+{
+"p": 17,
+"t": "Format       storm-control {broadcast | multicast | unicast} [level <n>] [rate <n>] [action {shutdown|drop}]"
+},
+{
+"p": 17,
+"t": "Mode         Interface Config"
+},
+{
+"p": 17,
+"t": "Example:     (NoID) (Interface 0/1)# storm-control broadcast level 1000"
+},
+{
+"p": 17,
+"t": "bandwidth-control"
+},
+{
+"p": 17,
+"t": "端口入 / 出方向限速（单位待上板确认）。"
+},
+{
+"p": 17,
+"t": "Format       bandwidth-control {ingress | egress} <rate>"
+},
+{
+"p": 17,
+"t": "Mode         Interface Config"
+},
+{
+"p": 17,
+"t": "Example:     (NoID) (Interface 0/1)# bandwidth-control ingress 100000"
+},
+{
+"p": 17,
+"t": ""
+},
+{
+"p": 18,
+"t": "addport / deleteport / lacp"
+},
+{
+"p": 18,
+"t": "链路聚合成员与 LACP 参数。"
+},
+{
+"p": 18,
+"t": "Format       addport <lag-id>"
+},
+{
+"p": 18,
+"t": "Format       deleteport <lag-id>"
+},
+{
+"p": 18,
+"t": "Format       lacp {actor | admin | collector | partner} <参数>"
+},
+{
+"p": 18,
+"t": "Mode         Interface Config"
+},
+{
+"p": 18,
+"t": "Example:     (NoID) (Interface 0/1)# addport 1"
+},
+{
+"p": 18,
+"t": "lldp"
+},
+{
+"p": 18,
+"t": "端口 LLDP 参数。"
+},
+{
+"p": 18,
+"t": "Format       lldp {transmit | receive}"
+},
+{
+"p": 18,
+"t": "Format       lldp notification"
+},
+{
+"p": 18,
+"t": "Format       lldp portid-subtype {mac-address | interface-name}"
+},
+{
+"p": 18,
+"t": "Format       lldp transmit-mgmt"
+},
+{
+"p": 18,
+"t": "Format       lldp transmit-tlv <tlv>"
+},
+{
+"p": 18,
+"t": "Format       lldp med <参数>"
+},
+{
+"p": 18,
+"t": "Mode         Interface Config"
+},
+{
+"p": 18,
+"t": "Example:     (NoID) (Interface 0/1)# lldp transmit"
+},
+{
+"p": 18,
+"t": "ip access-group / mac access-group"
+},
+{
+"p": 18,
+"t": "接口挂载 IP / MAC ACL。"
+},
+{
+"p": 18,
+"t": "Format       ip access-group <acl> {in | out}"
+},
+{
+"p": 18,
+"t": "Format       mac access-group <name> in"
+},
+{
+"p": 18,
+"t": "Mode         Interface Config"
+},
+{
+"p": 18,
+"t": "routing / autostate / dampening / loopback"
+},
+{
+"p": 18,
+"t": "接口三层参与、SVI 状态跟随、震荡抑制、自环测试。"
+},
+{
+"p": 18,
+"t": "Format       routing"
+},
+{
+"p": 18,
+"t": "Format       autostate"
+},
+{
+"p": 18,
+"t": "Format       dampening"
+},
+{
+"p": 18,
+"t": "Format       loopback"
+},
+{
+"p": 18,
+"t": "Mode         Interface Config"
+},
+{
+"p": 18,
+"t": "classofservice / cos-queue / service-policy / random-detect"
+},
+{
+"p": 18,
+"t": "端口 QoS。"
+},
+{
+"p": 18,
+"t": "Format       classofservice trust {dot1p | ip-dscp | untrusted}"
+},
+{
+"p": 18,
+"t": "Format       cos-queue <参数>"
+},
+{
+"p": 18,
+"t": "Format       service-policy {in|out} <policy>"
+},
+{
+"p": 18,
+"t": "Format       random-detect"
+},
+{
+"p": 18,
+"t": "Mode         Interface Config"
+},
+{
+"p": 18,
+"t": ""
+},
+{
+"p": 19,
+"t": "poe（接口级）"
+},
+{
+"p": 19,
+"t": "接口视图下的 PoE 供电配置。"
+},
+{
+"p": 19,
+"t": "Format       poe auto-reset enable"
+},
+{
+"p": 19,
+"t": "Format       poe high-power {dot3af | dot3at | dot3bt}"
+},
+{
+"p": 19,
+"t": "Format       poe manual power-on"
+},
+{
+"p": 19,
+"t": "Format       poe power limit {class-based | none | user-defined <3000-90000>}"
+},
+{
+"p": 19,
+"t": "Format       poe timer schedule <name>"
+},
+{
+"p": 19,
+"t": "Format       poe watchdog {enable | detect-mode {arp|icmp|tcping} | interval <5-300> | failure-count <3-15> | start-delay <10-100000> | off-delay <1-600> | ip <ipaddr>}"
+},
+{
+"p": 19,
+"t": "Mode         Interface Config"
+},
+{
+"p": 19,
+"t": "poe auto-reset"
+},
+{
+"p": 19,
+"t": "启用本端口 PoE 自动复位。"
+},
+{
+"p": 19,
+"t": "Format       poe auto-reset enable"
+},
+{
+"p": 19,
+"t": "Mode         Interface Config"
+},
+{
+"p": 19,
+"t": "Example:     (NoID) (Interface 0/1)# poe auto-reset enable"
+},
+{
+"p": 19,
+"t": "poe high-power"
+},
+{
+"p": 19,
+"t": "设置本端口 PoE 高功率模式。"
+},
+{
+"p": 19,
+"t": "Format       poe high-power {dot3af | dot3at | dot3bt}"
+},
+{
+"p": 19,
+"t": "Mode         Interface Config"
+},
+{
+"p": 19,
+"t": "Example:     (NoID) (Interface 0/1)# poe high-power dot3at"
+},
+{
+"p": 19,
+"t": "实采注意：dot3bt 实际下发报错 Could not enable PoE high power mode on PoE port 0/1.，需上板验证端口支持情况。"
+},
+{
+"p": 19,
+"t": "poe manual power-on"
+},
+{
+"p": 19,
+"t": "手动强制开启本端口 PSE 供电输出。"
+},
+{
+"p": 19,
+"t": "Format       poe manual power-on"
+},
+{
+"p": 19,
+"t": "Mode         Interface Config"
+},
+{
+"p": 19,
+"t": "Example:     (NoID) (Interface 0/1)# poe manual power-on"
+},
+{
+"p": 19,
+"t": "注意： 注意：撤销用 no poe（删除接口全部 PoE 配置）；no poe manual 实测不受支持（报 Invalid input）。"
+},
+{
+"p": 19,
+"t": "poe power limit"
+},
+{
+"p": 19,
+"t": "配置本端口功率限制模式。"
+},
+{
+"p": 19,
+"t": "Format       poe power limit {class-based | none | user-defined <3000-90000>}"
+},
+{
+"p": 19,
+"t": "Mode         Interface Config"
+},
+{
+"p": 19,
+"t": "Example:     (NoID) (Interface 0/1)# poe power limit user-defined 30000"
+},
+{
+"p": 19,
+"t": "user-defined 单位 mW，范围 3000–90000 mW（3–90W）。"
+},
+{
+"p": 19,
+"t": ""
+},
+{
+"p": 20,
+"t": "poe timer schedule"
+},
+{
+"p": 20,
+"t": "给本端口 PoE 供电挂接时间计划（配合 time-range 使用）。"
+},
+{
+"p": 20,
+"t": "Format       poe timer schedule <name>"
+},
+{
+"p": 20,
+"t": "Mode         Interface Config"
+},
+{
+"p": 20,
+"t": "Example:     (NoID) (Interface 0/1)# poe timer schedule work-hours"
+},
+{
+"p": 20,
+"t": "poe watchdog"
+},
+{
+"p": 20,
+"t": "配置 PoE 看门狗：周期性探测远端 IP，连续失败达到阈值后自动断电重启受电设备。"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog enable"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog detect-mode {arp | icmp | tcping}"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog ip <ipaddr>"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog interval <5-300>"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog failure-count <3-15>"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog start-delay <10-100000>"
+},
+{
+"p": 20,
+"t": "Format       poe watchdog off-delay <1-600>"
+},
+{
+"p": 20,
+"t": "Mode         Interface Config"
+},
+{
+"p": 20,
+"t": "Example:     (NoID) (Interface 0/1)# poe watchdog enable"
+},
+{
+"p": 20,
+"t": "             (NoID) (Interface 0/1)# poe watchdog detect-mode icmp"
+},
+{
+"p": 20,
+"t": "             (NoID) (Interface 0/1)# poe watchdog ip 192.168.3.50"
+},
+{
+"p": 20,
+"t": "             (NoID) (Interface 0/1)# poe watchdog interval 30"
+},
+{
+"p": 20,
+"t": "             (NoID) (Interface 0/1)# poe watchdog failure-count 3"
+},
+{
+"p": 20,
+"t": "参数：interval 探测间隔（秒）；failure-count 连续失败阈值；start-delay 探测周期开始前等待（秒）；off-delay 断电时长（秒）。"
+},
+{
+"p": 20,
+"t": "其他接口命令"
+},
+{
+"p": 20,
+"t": "auto-voip、bfd、dhcp、do、dvlan-tunnel、encapsulation、interface、ip、ipv6、isdp、link、llpf、mac、mac-authentication、macfilter、mode、mvr、oam、port、"
+},
+{
+"p": 20,
+"t": "protocol vlan、rmon、set、sflow、show、snmp、snmp-server、stats、udld、vlan（mapping）、voice vlan 按 命令 ? 展开。"
+},
+{
+"p": 20,
+"t": "Section 5 VLAN 视图与线路视图"
+},
+{
+"p": 20,
+"t": "VLAN 视图（Config-Vlan）"
+},
+{
+"p": 20,
+"t": "进入方式：全局配置下 vlan 1。"
+},
+{
+"p": 20,
+"t": "Format       private-vlan {primary | isolated | community}"
+},
+{
+"p": 20,
+"t": "Format       remote-span"
+},
+{
+"p": 20,
+"t": "Mode         VLAN Config"
+},
+{
+"p": 20,
+"t": "线路视图（Config-line）"
+},
+{
+"p": 20,
+"t": "进入方式：全局配置下 line console|telnet|ssh。"
+},
+{
+"p": 20,
+"t": "Format       password"
+},
+{
+"p": 20,
+"t": ""
+},
+{
+"p": 21,
+"t": "Format       login"
+},
+{
+"p": 21,
+"t": "Format       length <n>"
+},
+{
+"p": 21,
+"t": "Format       serial {baudrate <n> | timeout <n>}"
+},
+{
+"p": 21,
+"t": "Format       session-limit <n>"
+},
+{
+"p": 21,
+"t": "Format       session-timeout <n>"
+},
+{
+"p": 21,
+"t": "Format       transport input {telnet | ssh | none}"
+},
+{
+"p": 21,
+"t": "Format       accounting <参数>"
+},
+{
+"p": 21,
+"t": "Format       authorization <参数>"
+},
+{
+"p": 21,
+"t": "Mode         Line Config"
+},
+{
+"p": 21,
+"t": "Example:     (NoID) (Config-line)# transport input ssh"
+},
+{
+"p": 21,
+"t": "Section 6 路由协议视图命令（Router Config）"
+},
+{
+"p": 21,
+"t": "进入方式：全局配置下 router {ospf | rip | bgp <asn>}，提示符 (NoID) (Config-router)#。"
+},
+{
+"p": 21,
+"t": "router ospf"
+},
+{
+"p": 21,
+"t": "启用 OSPF 并进入 OSPF 视图。"
+},
+{
+"p": 21,
+"t": "Format       router ospf"
+},
+{
+"p": 21,
+"t": "Mode         Global Config"
+},
+{
+"p": 21,
+"t": "命令"
+},
+{
+"p": 21,
+"t": "Format"
+},
+{
+"p": 21,
+"t": "说明"
+},
+{
+"p": 21,
+"t": "1583compatibility"
+},
+{
+"p": 21,
+"t": "1583compatibility"
+},
+{
+"p": 21,
+"t": "RFC 1583 兼容"
+},
+{
+"p": 21,
+"t": "area"
+},
+{
+"p": 21,
+"t": "`area <areaid> {default-cost"
+},
+{
+"p": 21,
+"t": "nssa"
+},
+{
+"p": 21,
+"t": "stub"
+},
+{
+"p": 21,
+"t": "...}`"
+},
+{
+"p": 21,
+"t": "配置 OSPF 区域"
+},
+{
+"p": 21,
+"t": "auto-cost"
+},
+{
+"p": 21,
+"t": "auto-cost reference-"
+},
+{
+"p": 21,
+"t": "bandwidth <1-4294967>"
+},
+{
+"p": 21,
+"t": "参考带宽"
+},
+{
+"p": 21,
+"t": "bfd"
+},
+{
+"p": 21,
+"t": "bfd"
+},
+{
+"p": 21,
+"t": "全局 BFD"
+},
+{
+"p": 21,
+"t": "capability"
+},
+{
+"p": 21,
+"t": "capability opaque"
+},
+{
+"p": 21,
+"t": "OSPF 能力"
+},
+{
+"p": 21,
+"t": "default-information"
+},
+{
+"p": 21,
+"t": "default-information"
+},
+{
+"p": 21,
+"t": "originate"
+},
+{
+"p": 21,
+"t": "下发默认路由"
+},
+{
+"p": 21,
+"t": "default-metric"
+},
+{
+"p": 21,
+"t": "default-metric <1-"
+},
+{
+"p": 21,
+"t": "16777214>"
+},
+{
+"p": 21,
+"t": "重发布默认度量"
+},
+{
+"p": 21,
+"t": "distance"
+},
+{
+"p": 21,
+"t": "distance ospf <n>"
+},
+{
+"p": 21,
+"t": "管理距离"
+},
+{
+"p": 21,
+"t": "distribute-list"
+},
+{
+"p": 21,
+"t": "distribute-list <acl> out"
+},
+{
+"p": 21,
+"t": "路由过滤"
+},
+{
+"p": 21,
+"t": "enable"
+},
+{
+"p": 21,
+"t": "enable"
+},
+{
+"p": 21,
+"t": "OSPF 管理开关"
+},
+{
+"p": 21,
+"t": "exit-overflow-interval"
+},
+{
+"p": 21,
+"t": "exit-overflow-interval <秒>"
+},
+{
+"p": 21,
+"t": "溢出退出间隔"
+},
+{
+"p": 21,
+"t": "external-lsdb-limit"
+},
+{
+"p": 21,
+"t": "external-lsdb-limit <n>"
+},
+{
+"p": 21,
+"t": "外部 LSDB 上限"
+},
+{
+"p": 21,
+"t": "log-adjacency-changes"
+},
+{
+"p": 21,
+"t": "log-adjacency-changes"
+},
+{
+"p": 21,
+"t": "邻居状态变化日志"
+},
+{
+"p": 21,
+"t": "max-metric"
+},
+{
+"p": 21,
+"t": "max-metric router-lsa"
+},
+{
+"p": 21,
+"t": "最大度量通告"
+},
+{
+"p": 21,
+"t": "maximum-paths"
+},
+{
+"p": 21,
+"t": "maximum-paths <n>"
+},
+{
+"p": 21,
+"t": "等价路径数"
+},
+{
+"p": 21,
+"t": "network"
+},
+{
+"p": 21,
+"t": "network <net><mask> area"
+},
+{
+"p": 21,
+"t": "<id>"
+},
+{
+"p": 21,
+"t": "宣告网络"
+},
+{
+"p": 21,
+"t": "nsf"
+},
+{
+"p": 21,
+"t": "nsf [ietf] [helper]"
+},
+{
+"p": 21,
+"t": "优雅重启"
+},
+{
+"p": 21,
+"t": "passive-interface"
+},
+{
+"p": 21,
+"t": "passive-interface"
+},
+{
+"p": 21,
+"t": "[default]"
+},
+{
+"p": 21,
+"t": "被动接口"
+},
+{
+"p": 21,
+"t": ""
+},
+{
+"p": 22,
+"t": "prefix-suppression"
+},
+{
+"p": 22,
+"t": "prefix-suppression"
+},
+{
+"p": 22,
+"t": "前缀抑制"
+},
+{
+"p": 22,
+"t": "redistribute"
+},
+{
+"p": 22,
+"t": "redistribute <协议>"
+},
+{
+"p": 22,
+"t": "路由重发布"
+},
+{
+"p": 22,
+"t": "router-id"
+},
+{
+"p": 22,
+"t": "router-id <ipaddr>"
+},
+{
+"p": 22,
+"t": "路由器 ID"
+},
+{
+"p": 22,
+"t": "timers"
+},
+{
+"p": 22,
+"t": "timers <参数>"
+},
+{
+"p": 22,
+"t": "计时器"
+},
+{
+"p": 22,
+"t": "trapflags"
+},
+{
+"p": 22,
+"t": "trapflags"
+},
+{
+"p": 22,
+"t": "OSPF Trap"
+},
+{
+"p": 22,
+"t": "router rip"
+},
+{
+"p": 22,
+"t": "启用 RIP 并进入 RIP 视图。"
+},
+{
+"p": 22,
+"t": "Format       router rip"
+},
+{
+"p": 22,
+"t": "Mode         Global Config"
+},
+{
+"p": 22,
+"t": "命令"
+},
+{
+"p": 22,
+"t": "Format"
+},
+{
+"p": 22,
+"t": "说明"
+},
+{
+"p": 22,
+"t": "auto-summary"
+},
+{
+"p": 22,
+"t": "auto-summary"
+},
+{
+"p": 22,
+"t": "自动汇总"
+},
+{
+"p": 22,
+"t": "default-information"
+},
+{
+"p": 22,
+"t": "default-information originate"
+},
+{
+"p": 22,
+"t": "默认路由"
+},
+{
+"p": 22,
+"t": "default-metric"
+},
+{
+"p": 22,
+"t": "default-metric <1-15>"
+},
+{
+"p": 22,
+"t": "默认度量"
+},
+{
+"p": 22,
+"t": "distance"
+},
+{
+"p": 22,
+"t": "distance <n>"
+},
+{
+"p": 22,
+"t": "管理距离"
+},
+{
+"p": 22,
+"t": "distribute-list"
+},
+{
+"p": 22,
+"t": "distribute-list <acl>"
+},
+{
+"p": 22,
+"t": "路由过滤"
+},
+{
+"p": 22,
+"t": "enable"
+},
+{
+"p": 22,
+"t": "enable"
+},
+{
+"p": 22,
+"t": "RIP 管理开关"
+},
+{
+"p": 22,
+"t": "hostroutesaccept"
+},
+{
+"p": 22,
+"t": "hostroutesaccept"
+},
+{
+"p": 22,
+"t": "接受主机路由"
+},
+{
+"p": 22,
+"t": "redistribute"
+},
+{
+"p": 22,
+"t": "redistribute <协议>"
+},
+{
+"p": 22,
+"t": "重发布"
+},
+{
+"p": 22,
+"t": "split-horizon"
+},
+{
+"p": 22,
+"t": "`split-horizon {none"
+},
+{
+"p": 22,
+"t": "poison"
+},
+{
+"p": 22,
+"t": "simple}`"
+},
+{
+"p": 22,
+"t": "水平分割"
+},
+{
+"p": 22,
+"t": "router bgp"
+},
+{
+"p": 22,
+"t": "进入 BGP 视图。"
+},
+{
+"p": 22,
+"t": "Format       router bgp <asn>"
+},
+{
+"p": 22,
+"t": "Mode         Global Config"
+},
+{
+"p": 22,
+"t": "Example:     (NoID) (Config)# router bgp 65001"
+},
+{
+"p": 22,
+"t": "命令"
+},
+{
+"p": 22,
+"t": "Format"
+},
+{
+"p": 22,
+"t": "说明"
+},
+{
+"p": 22,
+"t": "address-family"
+},
+{
+"p": 22,
+"t": "`address-family {ipv4"
+},
+{
+"p": 22,
+"t": "ipv6"
+},
+{
+"p": 22,
+"t": "vpnv4} [unicast]`"
+},
+{
+"p": 22,
+"t": "地址族"
+},
+{
+"p": 22,
+"t": "aggregate-address"
+},
+{
+"p": 22,
+"t": "aggregate-address <net><mask>"
+},
+{
+"p": 22,
+"t": "地址聚合"
+},
+{
+"p": 22,
+"t": "bgp"
+},
+{
+"p": 22,
+"t": "`bgp {always-compare-med"
+},
+{
+"p": 22,
+"t": "bestpath"
+},
+{
+"p": 22,
+"t": "...}`"
+},
+{
+"p": 22,
+"t": "BGP 全局参数"
+},
+{
+"p": 22,
+"t": "default-information"
+},
+{
+"p": 22,
+"t": "default-information originate"
+},
+{
+"p": 22,
+"t": "默认路由"
+},
+{
+"p": 22,
+"t": "default-metric"
+},
+{
+"p": 22,
+"t": "default-metric <n>"
+},
+{
+"p": 22,
+"t": "默认度量"
+},
+{
+"p": 22,
+"t": "distance"
+},
+{
+"p": 22,
+"t": "distance <n>"
+},
+{
+"p": 22,
+"t": "管理距离"
+},
+{
+"p": 22,
+"t": "distribute-list"
+},
+{
+"p": 22,
+"t": "distribute-list prefix <name>"
+},
+{
+"p": 22,
+"t": "in/out"
+},
+{
+"p": 22,
+"t": "前缀过滤"
+},
+{
+"p": 22,
+"t": "enable"
+},
+{
+"p": 22,
+"t": "enable"
+},
+{
+"p": 22,
+"t": "BGP 管理开关"
+},
+{
+"p": 22,
+"t": "maximum-paths"
+},
+{
+"p": 22,
+"t": "maximum-paths <n>"
+},
+{
+"p": 22,
+"t": "等价路径数"
+},
+{
+"p": 22,
+"t": ""
+},
+{
+"p": 23,
+"t": "neighbor"
+},
+{
+"p": 23,
+"t": "`neighbor <ip> {activate"
+},
+{
+"p": 23,
+"t": "...}`"
+},
+{
+"p": 23,
+"t": "配置 BGP 邻居"
+},
+{
+"p": 23,
+"t": "network"
+},
+{
+"p": 23,
+"t": "network <net><mask>"
+},
+{
+"p": 23,
+"t": "宣告网络"
+},
+{
+"p": 23,
+"t": "redistribute"
+},
+{
+"p": 23,
+"t": "redistribute <协议>"
+},
+{
+"p": 23,
+"t": "重发布"
+},
+{
+"p": 23,
+"t": "template"
+},
+{
+"p": 23,
+"t": "template peer <name>"
+},
+{
+"p": 23,
+"t": "邻居模板"
+},
+{
+"p": 23,
+"t": "timers"
+},
+{
+"p": 23,
+"t": "timers <参数>"
+},
+{
+"p": 23,
+"t": "计时器"
+},
+{
+"p": 23,
+"t": "Section 7 ACL 与 QoS 命令"
+},
+{
+"p": 23,
+"t": "access-list（IP ACL，单行带序号）"
+},
+{
+"p": 23,
+"t": "Format       access-list {<1-99>|<100-199>} <1-2147483647> {permit|deny|remark} ..."
+},
+{
+"p": 23,
+"t": "Mode         Global Config"
+},
+{
+"p": 23,
+"t": "Example:     (NoID) (Config)# access-list 101 permit ip any any"
+},
+{
+"p": 23,
+"t": "access-list 101 permit ? 匹配协议：<0-255>、eigrp、every、gre、icmp、igmp、ip、ipinip、ospf、pim、tcp、udp。"
+},
+{
+"p": 23,
+"t": "mac access-list（MAC ACL）"
+},
+{
+"p": 23,
+"t": "Format       mac access-list extended <name>"
+},
+{
+"p": 23,
+"t": "Format       mac access-list resequence"
+},
+{
+"p": 23,
+"t": "Mode         Global Config"
+},
+{
+"p": 23,
+"t": "class-map / policy-map / service-policy"
+},
+{
+"p": 23,
+"t": "Format       class-map match-all <name>"
+},
+{
+"p": 23,
+"t": "Format       policy-map <name> {in|out}"
+},
+{
+"p": 23,
+"t": "Format       service-policy {in|out} <policy>"
+},
+{
+"p": 23,
+"t": "Mode         Global Config / Interface Config"
+},
+{
+"p": 23,
+"t": "classofservice / cos-queue / diffserv / random-detect"
+},
+{
+"p": 23,
+"t": "QoS 信任模式、队列、DiffServ、WRED，见 Section 3 / Section 4。"
+},
+{
+"p": 23,
+"t": "Section 8 show 命令族（Privileged EXEC，查询）"
+},
+{
+"p": 23,
+"t": "show ? 实测共 100+ 个子命令，全部按字母序列出；具体输出用 show <关键字> ? 二次确认。"
+},
+{
+"p": 23,
+"t": "show version 在特权模式下有效，显示设备型号、固件版本、Bootcode 等信息；用户模式下 show 仅提供只读子集，需先 enable 进特权模式再查询。"
+},
+{
+"p": 23,
+"t": "show 关键字"
+},
+{
+"p": 23,
+"t": "说明"
+},
+{
+"p": 23,
+"t": "aaa / users / loginsession / passwords"
+},
+{
+"p": 23,
+"t": "AAA 用户与会话"
+},
+{
+"p": 23,
+"t": "access / access-lists"
+},
+{
+"p": 23,
+"t": "访问管理 / IP ACL"
+},
+{
+"p": 23,
+"t": "accounting / authentication / authorization"
+},
+{
+"p": 23,
+"t": "认证计费列表"
+},
+{
+"p": 23,
+"t": "arp / ip arp"
+},
+{
+"p": 23,
+"t": "ARP 缓存 / DAI"
+},
+{
+"p": 23,
+"t": ""
+},
+{
+"p": 24,
+"t": "auto-voip / voice"
+},
+{
+"p": 24,
+"t": "语音 VLAN"
+},
+{
+"p": 24,
+"t": "backup-config / startup-config / running-config"
+},
+{
+"p": 24,
+"t": "配置（备份/启动/运行）"
+},
+{
+"p": 24,
+"t": "bfd / udld"
+},
+{
+"p": 24,
+"t": "BFD / UDLD"
+},
+{
+"p": 24,
+"t": "bgp / ip bgp"
+},
+{
+"p": 24,
+"t": "BGP"
+},
+{
+"p": 24,
+"t": "bist"
+},
+{
+"p": 24,
+"t": "系统 BIST"
+},
+{
+"p": 24,
+"t": "bootpdhcprelay / dhcp"
+},
+{
+"p": 24,
+"t": "DHCP 中继"
+},
+{
+"p": 24,
+"t": "bootvar"
+},
+{
+"p": 24,
+"t": "启动镜像"
+},
+{
+"p": 24,
+"t": "capture / cpu-traffic / process / mbuf / msg-queue"
+},
+{
+"p": 24,
+"t": "CPU 抓包/流量/进程/缓冲"
+},
+{
+"p": 24,
+"t": "class-map / policy-map / service-policy"
+},
+{
+"p": 24,
+"t": "DiffServ"
+},
+{
+"p": 24,
+"t": "classofservice / cos-queue / diffserv"
+},
+{
+"p": 24,
+"t": "QoS"
+},
+{
+"p": 24,
+"t": "clibanner"
+},
+{
+"p": 24,
+"t": "CLI 横幅"
+},
+{
+"p": 24,
+"t": "clock / sntp"
+},
+{
+"p": 24,
+"t": "时间 / SNTP"
+},
+{
+"p": 24,
+"t": "dampening"
+},
+{
+"p": 24,
+"t": "震荡抑制"
+},
+{
+"p": 24,
+"t": "debugging"
+},
+{
+"p": 24,
+"t": "调试配置"
+},
+{
+"p": 24,
+"t": "dos-control"
+},
+{
+"p": 24,
+"t": "DoS 防护"
+},
+{
+"p": 24,
+"t": "dot1x"
+},
+{
+"p": 24,
+"t": "802.1X"
+},
+{
+"p": 24,
+"t": "dvlan-tunnel"
+},
+{
+"p": 24,
+"t": "QinQ"
+},
+{
+"p": 24,
+"t": "environment / hardware"
+},
+{
+"p": 24,
+"t": "环境 / 硬件信息"
+},
+{
+"p": 24,
+"t": "erps"
+},
+{
+"p": 24,
+"t": "环网保护"
+},
+{
+"p": 24,
+"t": "errdisable"
+},
+{
+"p": 24,
+"t": "错误禁用"
+},
+{
+"p": 24,
+"t": "ethernet"
+},
+{
+"p": 24,
+"t": "以太网参数"
+},
+{
+"p": 24,
+"t": "eventlog / logging / traplogs"
+},
+{
+"p": 24,
+"t": "事件日志 / 日志"
+},
+{
+"p": 24,
+"t": "fiber-ports"
+},
+{
+"p": 24,
+"t": "光口状态"
+},
+{
+"p": 24,
+"t": "flowcontrol"
+},
+{
+"p": 24,
+"t": "流控"
+},
+{
+"p": 24,
+"t": "forwardingdb / mac-addr-table / mac-address-table / mac"
+},
+{
+"p": 24,
+"t": "转发表 / MAC 表"
+},
+{
+"p": 24,
+"t": "garp / gmrp / gvrp"
+},
+{
+"p": 24,
+"t": "GARP/GMRP/GVRP"
+},
+{
+"p": 24,
+"t": "hosts / ip"
+},
+{
+"p": 24,
+"t": "主机解析 / IP"
+},
+{
+"p": 24,
+"t": "igmpsnooping / mldsnooping / mvr"
+},
+{
+"p": 24,
+"t": "组播侦听"
+},
+{
+"p": 24,
+"t": "interface / interfaces"
+},
+{
+"p": 24,
+"t": "IP 接口 / 接口信息"
+},
+{
+"p": 24,
+"t": "ipv6"
+},
+{
+"p": 24,
+"t": "IPv6"
+},
+{
+"p": 24,
+"t": "isdp / lldp"
+},
+{
+"p": 24,
+"t": "邻居发现"
+},
+{
+"p": 24,
+"t": "lacp / port-channel"
+},
+{
+"p": 24,
+"t": "链路聚合"
+},
+{
+"p": 24,
+"t": "link"
+},
+{
+"p": 24,
+"t": "链路依赖组"
+},
+{
+"p": 24,
+"t": "llpf"
+},
+{
+"p": 24,
+"t": "链路级协议过滤"
+},
+{
+"p": 24,
+"t": "loop-protect"
+},
+{
+"p": 24,
+"t": "环路保护"
+},
+{
+"p": 24,
+"t": "media-redundancy"
+},
+{
+"p": 24,
+"t": "MRP"
+},
+{
+"p": 24,
+"t": "monitor"
+},
+{
+"p": 24,
+"t": "镜像"
+},
+{
+"p": 24,
+"t": "network"
+},
+{
+"p": 24,
+"t": "带内管理"
+},
+{
+"p": 24,
+"t": ""
+},
+{
+"p": 25,
+"t": "platform / slot / supported / sdm"
+},
+{
+"p": 25,
+"t": "平台/槽位/支持型号/资源模板"
+},
+{
+"p": 25,
+"t": "poe"
+},
+{
+"p": 25,
+"t": "PoE 供电状态与端口信息"
+},
+{
+"p": 25,
+"t": "port / switchport"
+},
+{
+"p": 25,
+"t": "端口 / 二层模式"
+},
+{
+"p": 25,
+"t": "port-security"
+},
+{
+"p": 25,
+"t": "端口安全"
+},
+{
+"p": 25,
+"t": "protocol"
+},
+{
+"p": 25,
+"t": "协议 VLAN"
+},
+{
+"p": 25,
+"t": "radius / tacacs"
+},
+{
+"p": 25,
+"t": "认证服务器"
+},
+{
+"p": 25,
+"t": "rmon / sflow / stats"
+},
+{
+"p": 25,
+"t": "监控采样统计"
+},
+{
+"p": 25,
+"t": "route-map / routing"
+},
+{
+"p": 25,
+"t": "路由策略 / 路由"
+},
+{
+"p": 25,
+"t": "serial / terminal"
+},
+{
+"p": 25,
+"t": "串口 / 终端"
+},
+{
+"p": 25,
+"t": "snmp / snmp-server / trapflags"
+},
+{
+"p": 25,
+"t": "SNMP"
+},
+{
+"p": 25,
+"t": "spanning-tree"
+},
+{
+"p": 25,
+"t": "生成树"
+},
+{
+"p": 25,
+"t": "storm-control"
+},
+{
+"p": 25,
+"t": "风暴抑制"
+},
+{
+"p": 25,
+"t": "sysinfo / version"
+},
+{
+"p": 25,
+"t": "系统信息 / 版本"
+},
+{
+"p": 25,
+"t": "tech-support"
+},
+{
+"p": 25,
+"t": "一键排障收集"
+},
+{
+"p": 25,
+"t": "telnet / telnetcon"
+},
+{
+"p": 25,
+"t": "Telnet 配置"
+},
+{
+"p": 25,
+"t": "time-range"
+},
+{
+"p": 25,
+"t": "时间范围"
+},
+{
+"p": 25,
+"t": "vlan"
+},
+{
+"p": 25,
+"t": "VLAN"
+},
+{
+"p": 25,
+"t": "show poe"
+},
+{
+"p": 25,
+"t": "显示 PoE 全局状态（外置模块、总功率、阈值、供电模式）。"
+},
+{
+"p": 25,
+"t": "Format       show poe"
+},
+{
+"p": 25,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 25,
+"t": "Example:     (NoID) # show poe"
+},
+{
+"p": 25,
+"t": "show poe port"
+},
+{
+"p": 25,
+"t": "显示 PoE 端口级配置 / 实时信息 / 看门狗状态。PoE 端口为 0/1–0/24（24 电口）。"
+},
+{
+"p": 25,
+"t": "Format       show poe port configuration interface {<slot/port> | all}"
+},
+{
+"p": 25,
+"t": "Format       show poe port info interface {<slot/port> | all}"
+},
+{
+"p": 25,
+"t": "Format       show poe port watchdog interface {<slot/port> | all}"
+},
+{
+"p": 25,
+"t": "Mode         Privileged EXEC"
+},
+{
+"p": 25,
+"t": "Example:     (NoID) # show poe port configuration interface all"
+},
+{
+"p": 25,
+"t": "接口级 PoE 看门狗示例："
+},
+{
+"p": 25,
+"t": "(NoID) # configure"
+},
+{
+"p": 25,
+"t": "(NoID) (Config)# interface 0/1"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe power limit class-based"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe watchdog enable"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe watchdog detect-mode icmp"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe watchdog ip 192.168.3.50"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe watchdog interval 30"
+},
+{
+"p": 25,
+"t": "(NoID) (Interface 0/1)# poe watchdog failure-count 3"
+},
+{
+"p": 25,
+"t": ""
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/1)# write memory"
+},
+{
+"p": 26,
+"t": "Section 9 典型配置示例"
+},
+{
+"p": 26,
+"t": "以下示例均为本机实采语法，可作为量产基线参考（变量按现场修改）。"
+},
+{
+"p": 26,
+"t": "9.1 设备当前运行配置（实采 show running-config）"
+},
+{
+"p": 26,
+"t": "network parms 192.168.3.243 255.255.255.0 0.0.0.0"
+},
+{
+"p": 26,
+"t": "snmp-server enable"
+},
+{
+"p": 26,
+"t": "vlan database"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "configure"
+},
+{
+"p": 26,
+"t": "aaa authentication dot1x default radius"
+},
+{
+"p": 26,
+"t": "line console"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "line telnet"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "line ssh"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "no access management"
+},
+{
+"p": 26,
+"t": "no spanning-tree"
+},
+{
+"p": 26,
+"t": "snmp-server community \"public\" ro"
+},
+{
+"p": 26,
+"t": "router rip"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "router ospf"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "ipv6 router ospf"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "exit"
+},
+{
+"p": 26,
+"t": "9.2 常用二层配置基线"
+},
+{
+"p": 26,
+"t": "(NoID) # configure"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# vlan 10,20"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# interface 0/1"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/1)# switchport mode access"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/1)# switchport access vlan 10"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/1)# exit"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# interface 0/25"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/25)# media-type fiber10g"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/25)# switchport mode trunk"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/25)# switchport trunk allowed vlan 10,20"
+},
+{
+"p": 26,
+"t": "(NoID) (Interface 0/25)# exit"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# spanning-tree mode mst"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# write memory"
+},
+{
+"p": 26,
+"t": "9.3 三层 SVI 与静态路由"
+},
+{
+"p": 26,
+"t": "(NoID) # configure"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# vlan 10"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# vlan routing 10"
+},
+{
+"p": 26,
+"t": "(NoID) (Config)# interface vlan 10"
+},
+{
+"p": 26,
+"t": ""
+},
+{
+"p": 27,
+"t": "(NoID) (Interface vlan 10)# ip address 192.168.3.1 255.255.255.0"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface vlan 10)# exit"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# ip routing"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# ip route 0.0.0.0 0.0.0.0 192.168.3.254"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# write memory"
+},
+{
+"p": 27,
+"t": "9.4 管理安全加固"
+},
+{
+"p": 27,
+"t": "(NoID) # configure"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# username admin privilege 15 password <新密码>   # privilege/password 参数待上板确认"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# line console"
+},
+{
+"p": 27,
+"t": "(NoID) (Config-line)# session-timeout 10"
+},
+{
+"p": 27,
+"t": "(NoID) (Config-line)# exit"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# line ssh"
+},
+{
+"p": 27,
+"t": "(NoID) (Config-line)# transport input ssh"
+},
+{
+"p": 27,
+"t": "(NoID) (Config-line)# exit"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# clock timezone 8 CST"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# sntp client"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# sntp server 192.168.3.5"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# write memory"
+},
+{
+"p": 27,
+"t": "9.5 PoE 供电管理基线"
+},
+{
+"p": 27,
+"t": "(NoID) # configure"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# poe power limit class-based"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# poe usagethreshold 90"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# poe traps"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# poe auto-reset min-packets 1000"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# poe auto-reset period 5"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# write memory"
+},
+{
+"p": 27,
+"t": "(NoID) # show poe"
+},
+{
+"p": 27,
+"t": "(NoID) # show poe port configuration interface all"
+},
+{
+"p": 27,
+"t": "接口级 PoE 看门狗示例："
+},
+{
+"p": 27,
+"t": "(NoID) # configure"
+},
+{
+"p": 27,
+"t": "(NoID) (Config)# interface 0/1"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe power limit class-based"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe watchdog enable"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe watchdog detect-mode icmp"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe watchdog ip 192.168.3.50"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe watchdog interval 30"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# poe watchdog failure-count 3"
+},
+{
+"p": 27,
+"t": "(NoID) (Interface 0/1)# write memory"
+},
+{
+"p": 27,
+"t": "Section 10 附录：与旧版《ICOS CLI Command Reference 3.3.1》的差异"
+},
+{
+"p": 27,
+"t": "•"
+},
+{
+"p": 27,
+"t": "已移除（本手册不再收录）：icos-show、linuxsh、bcmsh、application、mail-server、vxlan、nvgre、mplsd、openflow、vpc、peer-keepalive、fip-snooping、priority-"
+},
+{
+"p": 27,
+"t": "flow-control、qcn、fec、fhrp、watchdog、track、dying-gasp、bst、bhd、fpti、cut-through、port-locator、mirror、smonitor、reflector-port、erspan-id、police-*、"
+},
+{
+"p": 27,
+"t": "traffic-shape、traffic-class-group、serviceport 系列、system urpf、management access-class、system-mac、system-priority、mac-address-table limit、"
+},
+{
+"p": 27,
+"t": "task/taskgroup/usergroup 等。"
+},
+{
+"p": 27,
+"t": ""
+},
+{
+"p": 28,
+"t": "•"
+},
+{
+"p": 28,
+"t": "新增（旧版无）：erps、loop-protect、media-redundancy、oam、auto-voip、voice、bandwidth-control、mac-authentication、selftest、autostate、media-type、"
+},
+{
+"p": 28,
+"t": "cablestatus、fiber-ports、sdm、slot、service、ntp、snmp、access、save、configure（旧版为 configuration）、poe（固件新增 PoE 管理，含接口级 poe manual/poe"
+},
+{
+"p": 28,
+"t": "timer/poe watchdog）。"
+},
+{
+"p": 28,
+"t": "•"
+},
+{
+"p": 28,
+"t": "改名/语法变化：configuration→configure、serviceport ip→network parms、mirror→monitor session、ACL 单行带序号、SVI 需先 vlan routing 等。"
+},
+{
+"p": 28,
+"t": ""
+},
+{
+"p": 28,
+"t": ""
+}
+]

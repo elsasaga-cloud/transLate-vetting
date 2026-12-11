@@ -1,0 +1,4676 @@
+{
+ "counts": {
+  "P2-01": 50,
+  "P0-08": 35,
+  "P0-09 residual": 166,
+  "P0-01": 14,
+  "P0-09": 2,
+  "P0-05/P0-07": 13,
+  "P1-07": 1,
+  "P0-10": 25,
+  "P1-05": 2,
+  "P1-03": 1,
+  "P1-04": 2,
+  "P1-08": 4,
+  "P1-09": 1,
+  "P1-06": 9,
+  "P2-03 (report only)": 1,
+  "P1-02": 15,
+  "P0-05/P1-02": 1,
+  "P1-01": 118,
+  "P2-02": 3,
+  "extra (dead link)": 39,
+  "extra (report only)": 1,
+  "P0-06": 16,
+  "P0-06 (report only)": 2,
+  "P0-06/P0-08": 1,
+  "P2-03": 1
+ },
+ "edits": [
+  {
+   "item": "P2-01",
+   "where": "body[1047]",
+   "before": "xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1701]",
+   "before": "00:01:\\ E3",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1704]",
+   "before": "00:0\\ F:E2",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1705]",
+   "before": "00:60:\\ B9",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1707]",
+   "before": "00:\\ E0:75",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[2171]",
+   "before": "x:\\ x:\\ x:\\ x:\\ x:\\ x:\\ x:\\ x",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[2296]",
+   "before": "01:23:45:67:89:\\ AB",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[2904]",
+   "before": "00:06:29:\\ 32:81:40",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5600]",
+   "before": "00:01:1\\ A:B2:53:4D",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5603]",
+   "before": "00:00:00:\\ 00:00:00",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5604]",
+   "before": "01:80:\\ C2:00:00:00",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5604]",
+   "before": "01:80:\\ C2:00:00:0F",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5605]",
+   "before": "01:80:\\ C2:00:00:20",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5605]",
+   "before": "01:80:\\ C2:00:00:21",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[5606]",
+   "before": "FF:FF:FF:\\ FF:FF:FF:\\ FF",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6066]",
+   "before": "xx:\\ xx:\\ xx:\\ xx:\\ xx:\\ xx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6067]",
+   "before": "01:80:\\ C2:\\ xx:\\ xx:\\ xx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6069]",
+   "before": "xx:\\ xx:\\ xx:\\ xx:\\ xx:\\ xx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6069]",
+   "before": "00:00:00:\\ ff:ff:ff",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6088]",
+   "before": "xx:\\ xx:\\ xx:\\ xx:\\ xx:\\ xx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[6090]",
+   "before": "xx:\\ xx:\\ xx:\\ xx:\\ xx:\\ xx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[7183]",
+   "before": "xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx:\\ xxxx",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[7356]",
+   "before": "01:02:1\\ A:BC:DE:EF",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[7357]",
+   "before": "00:00:00:\\ 00:FF:FF",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[7359]",
+   "before": "02:02:1\\ A:BC:DE:EF",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[7360]",
+   "before": "00:00:00:\\ 00:FF:FF",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "dd:\\ hh:\\ mm",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "01:23:45:67:89:\\ AB",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "hh:\\ mm:\\ ss",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "table",
+   "before": "00:01:1\\ A:B2:53:4D",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P2-01",
+   "where": "whole document",
+   "before": "spaces inside MAC addresses, IPv6 formats and hh:mm:ss times",
+   "after": "47 literals closed up"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7363] split reference",
+   "before": "\\s+on\\s*$",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7364] split reference",
+   "before": "^\\s*page\\s+\\d{1,4}\\s*",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "\\bofthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bofthe\\b",
+   "before": "9 occurrence(s)",
+   "after": "of the  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnexthop\\b",
+   "before": "\\bnexthop\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnexthop\\b",
+   "before": "\\bnexthop\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnexthop\\b",
+   "before": "\\bnexthop\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnexthop\\b",
+   "before": "\\bnexthop\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnexthop\\b",
+   "before": "4 occurrence(s)",
+   "after": "next hop  [the manual writes \"next hop\" 9x and \"Next Hop\" 18x]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bbythe\\b",
+   "before": "\\bbythe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bbythe\\b",
+   "before": "\\bbythe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bbythe\\b",
+   "before": "2 occurrence(s)",
+   "after": "by the  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfromthe\\b",
+   "before": "\\bfromthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfromthe\\b",
+   "before": "\\bfromthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfromthe\\b",
+   "before": "2 occurrence(s)",
+   "after": "from the  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnotwant\\b",
+   "before": "\\bnotwant\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bnotwant\\b",
+   "before": "1 occurrence(s)",
+   "after": "not want  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthelink\\b",
+   "before": "\\bthelink\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthelink\\b",
+   "before": "1 occurrence(s)",
+   "after": "the link  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bagedout\\b",
+   "before": "\\bagedout\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bagedout\\b",
+   "before": "1 occurrence(s)",
+   "after": "aged out  [the manual writes \"age-out\" / \"aged out\" elsewhere]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthetwo\\b",
+   "before": "\\bthetwo\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthetwo\\b",
+   "before": "1 occurrence(s)",
+   "after": "the two  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bknownas\\b",
+   "before": "\\bknownas\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bknownas\\b",
+   "before": "1 occurrence(s)",
+   "after": "known as  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\batthe\\b",
+   "before": "\\batthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\batthe\\b",
+   "before": "1 occurrence(s)",
+   "after": "at the  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bperport\\b",
+   "before": "\\bperport\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bperport\\b",
+   "before": "1 occurrence(s)",
+   "after": "per port  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "\\bI Dis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Dis\\b",
+   "before": "7 occurrence(s)",
+   "after": "ID is  [\"An area ID is a 32-bit integer\" occurs 5x correctly]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b32 bit\\b",
+   "before": "\\b32 bit\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b32 bit\\b",
+   "before": "1 occurrence(s)",
+   "after": "32-bit  [\"32-bit\" occurs 35x; \"32 bit\" once]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\blik ID\\b",
+   "before": "\\blik ID\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\blik ID\\b",
+   "before": "1 occurrence(s)",
+   "after": "link ID  [OSPF \"link ID\"; the D was dropped by the OCR round]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "eesti nation",
+   "before": "eesti nation",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "eesti nation",
+   "before": "1 occurrence(s)",
+   "after": "destination  [same paragraph: \"the IPv6 destination unreachables mode\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bhroup\\b",
+   "before": "\\bhroup\\b",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bhroup\\b",
+   "before": "2 occurrence(s)",
+   "after": "group  [same paragraph: \"Click Group IP from the Search list\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bmseconds\\b",
+   "before": "\\bmseconds\\b",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bmseconds\\b",
+   "before": "2 occurrence(s)",
+   "after": "milliseconds  [\"milliseconds\" occurs 8x; 100 packets/s = 1000 ms]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "MST I and IST",
+   "before": "MST I and IST",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "MST I and IST",
+   "before": "1 occurrence(s)",
+   "after": "MST ID and IST  [\"MST ID\" occurs 10x]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "50μmfiber",
+   "before": "50μmfiber",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "50μmfiber",
+   "before": "1 occurrence(s)",
+   "after": "50 μm fiber  [fibre core diameter; unit separated from the number]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "62,5μmfiber",
+   "before": "62,5μmfiber",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "62,5μmfiber",
+   "before": "1 occurrence(s)",
+   "after": "62.5 μm fiber  [source used a decimal comma: 62,5 μm = 62.5 μm]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "whole document",
+   "before": "20 residual welds listed",
+   "after": "41 occurrences repaired"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "\\bforexample\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample\\b",
+   "before": "12 occurrence(s)",
+   "after": "for example  [in wordfreq's tail, so the splitter kept it; the manual writes \"for example\" 29x]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample(?=\\d)",
+   "before": "\\bforexample(?=\\d)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample(?=\\d)",
+   "before": "\\bforexample(?=\\d)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bforexample(?=\\d)",
+   "before": "2 occurrence(s)",
+   "after": "for example   [same weld glued to the example value]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "\\bfor example,(?=\\S)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bfor example,(?=\\S)",
+   "before": "8 occurrence(s)",
+   "after": "for example,   [space after the comma (1 pre-existing + 7 freed above)]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bseta\\b",
+   "before": "\\bseta\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bseta\\b",
+   "before": "\\bseta\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bseta\\b",
+   "before": "2 occurrence(s)",
+   "after": "set a  [\"to set a default for the metric\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthatis\\b",
+   "before": "\\bthatis\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthatis\\b",
+   "before": "1 occurrence(s)",
+   "after": "that is  [\"no delay; that is, two SPF calculations\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bornot\\b",
+   "before": "\\bornot\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bornot\\b",
+   "before": "1 occurrence(s)",
+   "after": "or not  [\"redistributed (Enable) or not (Disable)\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthatthe\\b",
+   "before": "\\bthatthe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bthatthe\\b",
+   "before": "1 occurrence(s)",
+   "after": "that the  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bbya\\b",
+   "before": "\\bbya\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bbya\\b",
+   "before": "1 occurrence(s)",
+   "after": "by a  [\"queries sent by a querier\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\byoucan\\b",
+   "before": "\\byoucan\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\byoucan\\b",
+   "before": "1 occurrence(s)",
+   "after": "you can  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\btobe\\b",
+   "before": "\\btobe\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\btobe\\b",
+   "before": "1 occurrence(s)",
+   "after": "to be  [\"to force Switch 1 to be the root bridge\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bonan\\b",
+   "before": "\\bonan\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bonan\\b",
+   "before": "1 occurrence(s)",
+   "after": "on an  [\"suppression on an interface\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bandso on\\b",
+   "before": "\\bandso on\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bandso on\\b",
+   "before": "\\bandso on\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bandso on\\b",
+   "before": "2 occurrence(s)",
+   "after": "and so on  [function-word weld]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bamore\\b",
+   "before": "\\bamore\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bamore\\b",
+   "before": "1 occurrence(s)",
+   "after": "a more  [\"do not match a more specific route\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bisar outer\\b",
+   "before": "\\bisar outer\\b",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bisar outer\\b",
+   "before": "2 occurrence(s)",
+   "after": "is a router  [same sentence continues \"If the neighbor is not a router, the value is False\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bsubnet ted\\b",
+   "before": "\\bsubnet ted\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bsubnet ted\\b",
+   "before": "1 occurrence(s)",
+   "after": "subnetted  [space inserted inside the word]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\breena ble\\b",
+   "before": "\\breena ble\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\breena ble\\b",
+   "before": "\\breena ble\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\breena ble\\b",
+   "before": "\\breena ble\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\breena ble\\b",
+   "before": "3 occurrence(s)",
+   "after": "reenable  [the manual writes \"reenable\" 5x]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bret ran smit\\b(?!s)",
+   "before": "\\bret ran smit\\b(?!s)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bret ran smit\\b(?!s)",
+   "before": "1 occurrence(s)",
+   "after": "retransmit  [the manual writes \"retransmit\" 12x]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bret ran smits\\b",
+   "before": "\\bret ran smits\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bret ran smits\\b",
+   "before": "1 occurrence(s)",
+   "after": "retransmits  [same word, third person]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Diss eton the\\b",
+   "before": "\\bI Diss eton the\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bI Diss eton the\\b",
+   "before": "1 occurrence(s)",
+   "after": "ID is set on the  [same paragraph: \"To change the router ID you must first disable OSPFv3\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bclass i fier\\b",
+   "before": "\\bclass i fier\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bclass i fier\\b",
+   "before": "1 occurrence(s)",
+   "after": "classifier  [\"the classifier of the policy instance itself\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bresta blis he sad jac enc ies\\b",
+   "before": "\\bresta blis he sad jac enc ies\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bresta blis he sad jac enc ies\\b",
+   "before": "\\bresta blis he sad jac enc ies\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bresta blis he sad jac enc ies\\b",
+   "before": "2 occurrence(s)",
+   "after": "re-establishes adjacencies  [standard OSPF DR wording; \"adjacency/adjacencies\" is used throughout the chapter]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "802\\.11W ire less\\b",
+   "before": "802\\.11W ire less\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "802\\.11W ire less\\b",
+   "before": "1 occurrence(s)",
+   "after": "802.11 Wireless  [\"IEEE 802.11 Wireless LANs\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bex it\\b",
+   "before": "\\bex it\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bex it\\b",
+   "before": "1 occurrence(s)",
+   "after": "exit  [\"If you enter an exit overflow interval of 0\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bDisabl\\.",
+   "before": "\\bDisabl\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bDisabl\\.",
+   "before": "1 occurrence(s)",
+   "after": "Disable.  [\"select Enable or Disable.\" -- the e was dropped]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "HMAC-MD 5\\b",
+   "before": "HMAC-MD 5\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "HMAC-MD 5\\b",
+   "before": "1 occurrence(s)",
+   "after": "HMAC-MD5  [space inserted inside the algorithm name]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "\\bISDP v2\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bISDP v2\\b",
+   "before": "6 occurrence(s)",
+   "after": "ISDPv2  [the manual writes \"ISDPv1\" 6x in the same tables]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "whole document",
+   "before": "26 further defects listed",
+   "after": "56 occurrences repaired"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bis\\u2013(?=\\d)",
+   "before": "\\bis\\u2013(?=\\d)",
+   "after": "3 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bis\\u2013(?=\\d)",
+   "before": "\\bis\\u2013(?=\\d)",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bis\\u2013(?=\\d)",
+   "before": "5 occurrence(s)",
+   "after": "is –  [\"the default value is –1\" -- en dash used as a minus sign]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bof\\u2013(?=\\d)",
+   "before": "\\bof\\u2013(?=\\d)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bof\\u2013(?=\\d)",
+   "before": "1 occurrence(s)",
+   "after": "of –  [\"A value of –1 implies there is no limit\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bvariable\\u2013(?=\\d)",
+   "before": "\\bvariable\\u2013(?=\\d)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bvariable\\u2013(?=\\d)",
+   "before": "\\bvariable\\u2013(?=\\d)",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\bvariable\\u2013(?=\\d)",
+   "before": "2 occurrence(s)",
+   "after": "variable –   [\"robust to robustness variable – 1 packet losses\" (RFC 2236 wording)]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z]",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "\\b(Address|Mask|MAC|Join|CoS|Rate|Size|Digest|Priority):(?=[0-9A-Za-z])",
+   "before": "14 occurrence(s)",
+   "after": "\\1:   [appendix B samples: the manual writes \"VLAN ID: 2\", \"Assign Queue ID: 0\"]"
+  },
+  {
+   "item": "P0-09 residual",
+   "where": "whole document",
+   "before": "4 punctuation defects listed",
+   "after": "22 occurrences repaired"
+  },
+  {
+   "item": "P0-01",
+   "where": "body[91]",
+   "before": "Note: For more information about the topics covered in this manual, please visit the support website support.netgear.com.",
+   "after": "Note: For more information about the topics covered in this manual, contact your OLYCOM service provider."
+  },
+  {
+   "item": "P0-01",
+   "where": "body[91]",
+   "before": "hyperlink r:id=rId9 -> http://support.netgear.com/",
+   "after": "hyperlink object removed"
+  },
+  {
+   "item": "P0-01",
+   "where": "body[145]",
+   "before": "You can connect to the online support site at netgear.com when you are logged into the switch.",
+   "after": "You can contact your OLYCOM service provider for online support when you are logged into the switch."
+  },
+  {
+   "item": "P0-01",
+   "where": "body[2871]",
+   "before": "the NETGEAR switch",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "body[3881] sentence 1",
+   "before": "The NETGEAR Pro Safe Managed Multicast component is best suited for vi",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "body[3881] sentence 2",
+   "before": "The Multicast component includes support for",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-09",
+   "where": "body[3881]",
+   "before": "multi casting",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-09",
+   "where": "body[3881]",
+   "before": "multi point",
+   "after": "2 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "Appendix C abbreviations table",
+   "before": "UPoEUniversal Power over Ethernet. No IEEE standard exists yet for UPoE. NETGEAR UPoE supports power delivery of up to 60 W per port.",
+   "after": "row deleted"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[79]",
+   "before": "'1. Getting Started' (style None)",
+   "after": "'1. Getting Started' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[174]",
+   "before": "'2. Configuring System Information' (style 1)",
+   "after": "'2. Configuring System Information' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[1373]",
+   "before": "'4. Configuring Switching Information' (style 1)",
+   "after": "'3. Configuring Switching Information' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[2480]",
+   "before": "'5. Routing 5' (style None)",
+   "after": "'4. Routing' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[3200]",
+   "before": "'6. OSPF and OSPFv36' (style None)",
+   "after": "'5. OSPF and OSPFv3' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[3872]",
+   "before": "'7. Multicast Routing 7' (style None)",
+   "after": "'6. Multicast Routing' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[4528]",
+   "before": "'8. Configure Quality of Service' (style 1)",
+   "after": "'7. Configure Quality of Service' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[4874]",
+   "before": "'9. Device Security Management' (style 1)",
+   "after": "'8. Device Security Management' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[6436]",
+   "before": "'10. System Monitoring' (style None)",
+   "after": "'9. System Monitoring' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[6847]",
+   "before": "'11. Maintenance' (style None)",
+   "after": "'10. Maintenance' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[7277]",
+   "before": "'A. Default Settings' (style None)",
+   "after": "'A. Default Settings' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[7294]",
+   "before": "'B. Configuration Example Reference' (style 1)",
+   "after": "'B. Configuration Example Reference' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P0-05/P0-07",
+   "where": "body[7601]",
+   "before": "'C. Abbreviations' (style 1)",
+   "after": "'C. Abbreviations' (Heading 1, visible, no trailing digit)"
+  },
+  {
+   "item": "P1-07",
+   "where": "body[65]",
+   "before": "Appendix CA crony ms and Abbreviations",
+   "after": "paragraph deleted"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[75]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[1730]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[3212]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[3245]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[3384]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[3578]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[3610]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7311]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7321]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7324]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7328]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7348]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7362]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7366]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7371]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7379]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7386]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7390]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7459]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7469]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7474]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7486]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7487]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7523]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7525]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7532]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7534]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7564]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7566]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7567]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7578]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7579]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-08",
+   "where": "body[7589]",
+   "before": "\\s*\\bon\\s*page\\s*\\d{1,4}|\\s*\\bonpage\\s*\\d{1,4}",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6853] chapter list",
+   "before": "Uploading Files from the Switch",
+   "after": "Downloading Files from the Switch"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6854] chapter list",
+   "before": "Downloading Files to the Switch",
+   "after": "Uploading Files to the Switch"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6907] was a lead-in sentence styled as Heading 3",
+   "before": "To copy files from the switch to a TFTP server:",
+   "after": "Downloading Files from the Switch Using TFTP"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6947]",
+   "before": "HTTP File Upload",
+   "after": "HTTP File Download"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6948]",
+   "before": "To use HTTP file upload,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6965]",
+   "before": "To upload files from the switch to a USB device,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6969]",
+   "before": "the type of file to be uploaded:",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6973]",
+   "before": "Select image 1 to upload image 1\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6974]",
+   "before": "Select image 2 to upload image 2\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6975]",
+   "before": "the path of the file to be uploaded\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6977]",
+   "before": "the name and path of the file to be uploaded\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6983]",
+   "before": "using TFTP or HTTP to download system files",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[6985]",
+   "before": "To download files, perform the following steps:",
+   "after": "To upload files, perform the following steps:"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7037]",
+   "before": "Downloading Files to the Switch Using HTTP",
+   "after": "Uploading Files to the Switch Using HTTP"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7038]",
+   "before": "to download various types of files to the switch",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7040]",
+   "before": "To download files to the switch using HTTP,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7059]",
+   "before": "To download SSH key files,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7063]",
+   "before": "To download SSL PEM files,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7066]",
+   "before": "the name and path of the file to be downloaded\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7070]",
+   "before": "to start the download\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7077]",
+   "before": "Downloading Files from a USB Device",
+   "after": "Uploading Files from a USB Device"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7078]",
+   "before": "To download files from a USB device,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7087]",
+   "before": "Click image 1 to download to image 1\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7088]",
+   "before": "Click image 2 to download to image 2\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-10",
+   "where": "body[7082] hard-coded number in an auto-numbered list",
+   "before": "^8\\.\\s*",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-05",
+   "where": "body[6864]",
+   "before": "Click and select the check box.",
+   "after": "Select the check box."
+  },
+  {
+   "item": "P1-05",
+   "where": "body[6866]",
+   "before": "The configuration changes you made are saved when the system restarts. The switch retains all changes committed since the last save or system restart.",
+   "after": "The saved configuration is retained across a system restart. The switch keeps all changes committed since the last save."
+  },
+  {
+   "item": "P1-03",
+   "where": "body[148]",
+   "before": "The Device View is a Java®\\s*app\\s*let that displays the ports on the ",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-04",
+   "where": "body[137]",
+   "before": "Physical ports are Gigabit interfaces,",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-04",
+   "where": "body[141] Table 2, Physical port row",
+   "before": "Physical ports are Gigabit and 10-Gigabit Ethernet interfaces, numbere",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-08",
+   "where": "Table 1, Logout row",
+   "before": "the Log out button",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-08",
+   "where": "Table 1, Apply row",
+   "before": "the configuration change takes effect immediately\\.",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-08",
+   "where": "Table 1, new Save row (button)",
+   "before": "Refresh",
+   "after": "Save"
+  },
+  {
+   "item": "P1-08",
+   "where": "Table 1, new Save row (function)",
+   "before": "Clicking the Refresh button loads the latest information from the device and refreshes the current screen.",
+   "after": "Clicking the Save button writes the current configuration to the startup configuration, so it is retained after the switch restarts."
+  },
+  {
+   "item": "P1-09",
+   "where": "body[653]",
+   "before": "Heading 3 buried inside \"Configuring DNS Settings\"",
+   "after": "Heading 2 -- sibling of the DNS section, so it is navigable and reaches the TOC"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[82]",
+   "before": "10G 8-SFP managed switch",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[68]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[69]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[70]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[71]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[72]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[73]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[74]",
+   "before": "10G 8-SFP(?! Series)\\s+[Mm]anaged",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-06",
+   "where": "body[71] publications list",
+   "before": "10G 8-SFP Series Managed User Manual (this document).",
+   "after": "10G 8-SFP Series Managed Switch User Manual (this document)."
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1702] OUI default list",
+   "before": "00:03:6 B-CISCO1",
+   "after": "00:03:6B-CISCO1"
+  },
+  {
+   "item": "P2-01",
+   "where": "body[1709] OUI default list",
+   "before": "00:04:0 D-AVAYA1",
+   "after": "00:04:0D-AVAYA1"
+  },
+  {
+   "item": "P2-03 (report only)",
+   "where": "body[60] revision history",
+   "before": "looks glued as plain text: \"Release Date2026-1109-01November 2026Remarks\"",
+   "after": "left alone -- it is a three-shape VML text box whose columns are laid out with real tabs, so it reads correctly on the page. The release-number rule (year-monthday-sequence) still needs an author decision."
+  },
+  {
+   "item": "P1-02",
+   "where": "body[85] chapter 1 list",
+   "before": "Understanding the user management interface",
+   "after": "Understanding the User Interface"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[85] chapter 1 list",
+   "before": "the only bullet with no link",
+   "after": "hyperlink to _bookmark1 added"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[84] chapter 1 list",
+   "before": "Registering your product",
+   "after": "bullet deleted -- chapter 1 has no such Heading 2"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[83] chapter 1 list",
+   "before": "Valid documentation manuals and online help",
+   "after": "bullet deleted -- chapter 1 has no such Heading 2"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[182] chapter 2 list",
+   "before": "Timer Schedule",
+   "after": "Scheduled Task Table"
+  },
+  {
+   "item": "P0-05/P1-02",
+   "where": "body[178] chapter 2 list",
+   "before": "Configuring Basic PoE",
+   "after": "bullet deleted -- the switch has no PoE and chapter 2 has no such section"
+  },
+  {
+   "item": "P1-02",
+   "where": "chapter 2 list",
+   "before": "(missing)",
+   "after": "DHCP L2 Relay -> _Toc30887"
+  },
+  {
+   "item": "P1-02",
+   "where": "chapter 2 list",
+   "before": "(missing)",
+   "after": "Configuring DNS Settings -> _Toc23313"
+  },
+  {
+   "item": "P1-02",
+   "where": "chapter 2 list",
+   "before": "(missing)",
+   "after": "Time -> _Toc20093"
+  },
+  {
+   "item": "P1-02",
+   "where": "chapter 2 list",
+   "before": "(missing)",
+   "after": "IPv4 Management VLAN Overview -> _Toc21976"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[1376] chapter-open list",
+   "before": "Auto VoIP",
+   "after": "Auto-VoIP"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[1378] chapter-open list",
+   "before": "Layer 2 Multicast",
+   "after": "Multicast"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[1379] chapter-open list",
+   "before": "Configuring MVR",
+   "after": "MVR"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[1383] chapter-open list",
+   "before": "Multiple Registration Protocol (MRP) Overview",
+   "after": "Multiple Registration Protocol Overview"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[4880] chapter-open list",
+   "before": "Traffic Control",
+   "after": "Flow Control"
+  },
+  {
+   "item": "P1-02",
+   "where": "body[7296] chapter-open list",
+   "before": "Virtual Local Area Networks (VLANs)",
+   "after": "Virtual LANs (VLANs)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2931] caption detached from the lead-in paragraph",
+   "before": "\\s*Table\\s*77\\.\\s*ARP Cache\\s*$",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P1-01",
+   "where": "new caption before body[2932]",
+   "before": "Table 77. ARP Cache (continued)",
+   "after": "Table 0. ARP Cache"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2572]",
+   "before": "Table 124. IP Basic Statistics (continued)",
+   "after": "Table 65. IP Basic Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2621]",
+   "before": "Table 126. IP Statistics (continued)",
+   "after": "Table 67. IP Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2706]",
+   "before": "Table 70.IPv6 Route Table",
+   "after": "Table 70. IPv6 Route Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2749]",
+   "before": "Table 71.IPv6 Advanced Interface Configuration",
+   "after": "Table 71. IPv6 Advanced Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2785]",
+   "before": "Table 72.IPv6 Advanced Interface Statistics",
+   "after": "Table 72. IPv6 Advanced Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2788]",
+   "before": "Table 72.IPv6 Advanced Interface Statistics (continued)",
+   "after": "Table 72. IPv6 Advanced Interface Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2792]",
+   "before": "Table 73.ICMPv6 Statistics",
+   "after": "Table 73. ICMPv6 Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2796]",
+   "before": "Table 73.ICMPv6 Statistics (continued)",
+   "after": "Table 73. ICMPv6 Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2799]",
+   "before": "Table 73.ICMPv6 Statistics (continued)",
+   "after": "Table 73. ICMPv6 Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2812]",
+   "before": "Table 74.IPv6 Advanced Neighbor Table",
+   "after": "Table 74. IPv6 Advanced Neighbor Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2815]",
+   "before": "Table 74.IPv6 Advanced Neighbor Table (continued)",
+   "after": "Table 74. IPv6 Advanced Neighbor Table (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2848]",
+   "before": "Table 75.IPv6 Advanced Route Table",
+   "after": "Table 75. IPv6 Advanced Route Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[2884]",
+   "before": "Table 76.  VLAN Routing Configuration",
+   "after": "Table 76. VLAN Routing Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "new caption before body[2932]",
+   "before": "Table 0. ARP Cache",
+   "after": "Table 77. ARP Cache"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3630]",
+   "before": "Table 98. Advanced OSPFv3 Configuration",
+   "after": "Table 97. Advanced OSPFv3 Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3645]",
+   "before": "Table 99. Advanced OSPFv3 Common Area Configuration",
+   "after": "Table 98. Advanced OSPFv3 Common Area Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3666]",
+   "before": "Table 100. Advanced OSPFv3 Stub Area Configuration",
+   "after": "Table 99. Advanced OSPFv3 Stub Area Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3700]",
+   "before": "Table 101. Advanced OSPFv3 NSSA Area Configuration",
+   "after": "Table 100. Advanced OSPFv3 NSSA Area Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3763]",
+   "before": "Table 102. Advanced OSPFv3 Interface Configuration",
+   "after": "Table 101. Advanced OSPFv3 Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3766]",
+   "before": "Table 103. Advanced OSPFv3 Interface Configuration (continued)",
+   "after": "Table 101. Advanced OSPFv3 Interface Configuration (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3782]",
+   "before": "Table 104. Advanced OSPFv3 Interface Statistics",
+   "after": "Table 102. Advanced OSPFv3 Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3786]",
+   "before": "Table 104. Advanced OSPFv3 Interface Statistics (continued)",
+   "after": "Table 102. Advanced OSPFv3 Interface Statistics (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3798]",
+   "before": "Table 105. Advanced OSPFv3 Neighbor Table",
+   "after": "Table 103. Advanced OSPFv3 Neighbor Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3802]",
+   "before": "Table 105. Advanced OSPFv3 Neighbor Table (continued)",
+   "after": "Table 103. Advanced OSPFv3 Neighbor Table (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3812]",
+   "before": "Table 106. Advanced OSPFv3 Link State Database",
+   "after": "Table 104. Advanced OSPFv3 Link State Database"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3816]",
+   "before": "Table 106. Advanced OSPFv3 Link State Database (continued)",
+   "after": "Table 104. Advanced OSPFv3 Link State Database (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3844]",
+   "before": "Table 107. Advanced OSPFv3 Virtual Link Configuration",
+   "after": "Table 105. Advanced OSPFv3 Virtual Link Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3848]",
+   "before": "Table 107. Advanced OSPFv3 Virtual Link Configuration (continued)",
+   "after": "Table 105. Advanced OSPFv3 Virtual Link Configuration (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3888]",
+   "before": "Table 108. Multicast Mroute Table",
+   "after": "Table 106. Multicast Mroute Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3901]",
+   "before": "Table 109. Multicast Global Configuration",
+   "after": "Table 107. Multicast Global Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3925]",
+   "before": "Table 110. DVMRP Global Configuration",
+   "after": "Table 108. DVMRP Global Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3943]",
+   "before": "Table 111. DVMRP Interface Configuration",
+   "after": "Table 109. DVMRP Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3957]",
+   "before": "Table 112. DVMRP Neighbor",
+   "after": "Table 110. DVMRP Neighbor"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3960]",
+   "before": "Table 112. DVMRP Neighbor (continued)",
+   "after": "Table 110. DVMRP Neighbor (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3970]",
+   "before": "Table 113. DVMRP Next Hop",
+   "after": "Table 111. DVMRP Next Hop"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3973]",
+   "before": "Table 113. DVMRP Next Hop (continued)",
+   "after": "Table 111. DVMRP Next Hop (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3983]",
+   "before": "Table 114. DVMRP Prune",
+   "after": "Table 112. DVMRP Prune"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[3993]",
+   "before": "Table 115. DVMRP Route",
+   "after": "Table 113. DVMRP Route"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4046]",
+   "before": "Table 166. Multicast IGMP Routing Interface Statistics",
+   "after": "Table 114. Multicast IGMP Routing Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4058]",
+   "before": "Table 117. Multicast IGMP Groups",
+   "after": "Table 115. Multicast IGMP Groups"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4062]",
+   "before": "Table 117. Multicast IGMP Groups (continued)",
+   "after": "Table 115. Multicast IGMP Groups (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4075]",
+   "before": "Table 118. Multicast IGMP Membership",
+   "after": "Table 116. Multicast IGMP Membership"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4093]",
+   "before": "Table 119. Multicast IGMP Proxy Interface Configuration",
+   "after": "Table 117. Multicast IGMP Proxy Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4102]",
+   "before": "Table 120. Multicast IGMP Proxy Interface Statistics",
+   "after": "Table 118. Multicast IGMP Proxy Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4112]",
+   "before": "Table 121. Multicast IGMP Proxy Membership",
+   "after": "Table 119. Multicast IGMP Proxy Membership"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4157]",
+   "before": "Table 122. Multicast PIM Interface Configuration",
+   "after": "Table 120. Multicast PIM Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4167]",
+   "before": "Table 123. Multicast PIM Neighbor",
+   "after": "Table 121. Multicast PIM Neighbor"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4176]",
+   "before": "Table 124. Multicast PIM Neighbor",
+   "after": "Table 122. Multicast PIM Neighbor"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4186]",
+   "before": "Table 125. Multicast PIM Neighbor",
+   "after": "Table 123. Multicast PIM Neighbor"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4217]",
+   "before": "Table 126. Multicast BSR Candidate Configuration",
+   "after": "Table 124. Multicast BSR Candidate Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4277]",
+   "before": "Table 127. Multicast Mroute Table",
+   "after": "Table 125. Multicast Mroute Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4325]",
+   "before": "Table 128.IPv6 PIM Interface Configuration",
+   "after": "Table 126. IPv6 PIM Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4334]",
+   "before": "Table 129. IPv6 PIM Neighbor",
+   "after": "Table 127. IPv6 PIM Neighbor"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4364]",
+   "before": "Table 130.IPv6 PIM BSR Candidate Configuration",
+   "after": "Table 128. IPv6 PIM BSR Candidate Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4423]",
+   "before": "Table 131. IPv6 MLD Routing Interface Configuration",
+   "after": "Table 129. IPv6 MLD Routing Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4435]",
+   "before": "Table 132. IPv6 MLD Routing Interface Statistics",
+   "after": "Table 130. IPv6 MLD Routing Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4450]",
+   "before": "Table 133. IPv6 Multicast MLD Groups",
+   "after": "Table 131. IPv6 Multicast MLD Groups"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4460]",
+   "before": "Table 134. IPv6 Multicast MLD Traffic",
+   "after": "Table 132. IPv6 Multicast MLD Traffic"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4464]",
+   "before": "Table 134. IPv6 Multicast MLD Traffic (continued)",
+   "after": "Table 132. IPv6 Multicast MLD Traffic (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4481]",
+   "before": "Table 135.IPv6 Multicast MLD Proxy Interface Configuration",
+   "after": "Table 133. IPv6 Multicast MLD Proxy Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4485]",
+   "before": "Table 135. IPv6 Multicast MLD Proxy Interface Configuration (continued)",
+   "after": "Table 133. IPv6 Multicast MLD Proxy Interface Configuration (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4495]",
+   "before": "Table 136. IPv6 Multicast MLD Proxy Interface Statistics",
+   "after": "Table 134. IPv6 Multicast MLD Proxy Interface Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4505]",
+   "before": "Table 137. IPv6 Multicast MLD Proxy Membership",
+   "after": "Table 135. IPv6 Multicast MLD Proxy Membership"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4627]",
+   "before": "Table 138. CoS Interface Queue Drop Precedence Status",
+   "after": "Table 136. CoS Interface Queue Drop Precedence Status"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4672]",
+   "before": "Table 139. DiffServ Configuration",
+   "after": "Table 137. DiffServ Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4691]",
+   "before": "Table 140. DiffServ Status",
+   "after": "Table 138. DiffServ Status"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4745]",
+   "before": "Table 141. DiffServ Class Configuration-Class Summary",
+   "after": "Table 139. DiffServ Class Configuration-Class Summary"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4784]",
+   "before": "Table 142. DiffServ IPv6 Class Configuration-Class Summary",
+   "after": "Table 140. DiffServ IPv6 Class Configuration-Class Summary"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4838]",
+   "before": "Table 143. DiffServ Policy Configuration-Policy Attribute",
+   "after": "Table 141. DiffServ Policy Configuration-Policy Attribute"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4850]",
+   "before": "Table 144. Service Interface Configuration",
+   "after": "Table 142. Service Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4868]",
+   "before": "Table 145. DiffServ Service Statistics",
+   "after": "Table 143. DiffServ Service Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[4984]",
+   "before": "Table 146. Radius Configuration",
+   "after": "Table 144. Radius Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5011]",
+   "before": "Table 147. RADIUS Statistics",
+   "after": "Table 145. RADIUS Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5030]",
+   "before": "Table 148. RADIUS Accounting Server Statistics",
+   "after": "Table 146. RADIUS Accounting Server Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5167]",
+   "before": "Table 149. Login Sessions",
+   "after": "Table 147. Login Sessions"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5288]",
+   "before": "Table 150. SSH Configuration",
+   "after": "Table 148. SSH Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5313]",
+   "before": "Table 151. RSA Key Management",
+   "after": "Table 149. RSA Key Management"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5392]",
+   "before": "Table 152. Console Port",
+   "after": "Table 150. Console Port"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5428]",
+   "before": "Table 153. Access Statistics",
+   "after": "Table 151. Access Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5572]",
+   "before": "Table 154. Port Summary Table",
+   "after": "Table 152. Port Summary Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5581]",
+   "before": "Table 155. Client Summary",
+   "after": "Table 153. Client Summary"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5620]",
+   "before": "Table 156. MAC Filter Summary",
+   "after": "Table 154. MAC Filter Summary"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5637]",
+   "before": "Table 157. Port Security Violations",
+   "after": "Table 155. Port Security Violations"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5670]",
+   "before": "Table 158. Dynamic MAC Addresses",
+   "after": "Table 156. Dynamic MAC Addresses"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5730]",
+   "before": "Table 159. Private VLAN Association",
+   "after": "Table 157. Private VLAN Association"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5759]",
+   "before": "Table 160. Private VLAN Host Interface Configuration",
+   "after": "Table 158. Private VLAN Host Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5779]",
+   "before": "Table 161. Private VLAN Promiscuous Interface Configuration",
+   "after": "Table 159. Private VLAN Promiscuous Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5808]",
+   "before": "Table 162. Storm Control Interface Configuration",
+   "after": "Table 160. Storm Control Interface Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5889]",
+   "before": "Table 163. DHCP Snooping Statistics",
+   "after": "Table 161. DHCP Snooping Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5925]",
+   "before": "Table 164. IP Source Guard Dynamic Binding Configuration",
+   "after": "Table 162. IP Source Guard Dynamic Binding Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[5989]",
+   "before": "Table 165. DAI ACL Rule Configuration",
+   "after": "Table 163. DAI ACL Rule Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6000]",
+   "before": "Table 166. DAI Statistics",
+   "after": "Table 164. DAI Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6121]",
+   "before": "Table 167. Interface Binding Status",
+   "after": "Table 165. Interface Binding Status"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6134]",
+   "before": "Table 168. MAC Binding Table",
+   "after": "Table 166. MAC Binding Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6308]",
+   "before": "Table 169. IPv6 ACL",
+   "after": "Table 167. IPv6 ACL"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6420]",
+   "before": "Table 170. IP Binding Configuration",
+   "after": "Table 168. IP Binding Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6430]",
+   "before": "Table 171. IP ACL Binding Table",
+   "after": "Table 169. IP ACL Binding Table"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6454]",
+   "before": "Table 172. Port Counter Statistics",
+   "after": "Table 170. Port Counter Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6470]",
+   "before": "Table 173. Port Detailed Statistics",
+   "after": "Table 171. Port Detailed Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6487]",
+   "before": "Table 174. EAP Statistics",
+   "after": "Table 172. EAP Statistics"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6500]",
+   "before": "Table 175. Cable Test",
+   "after": "Table 173. Cable Test"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6516]",
+   "before": "Table 176. Port Transceiver Information",
+   "after": "Table 174. Port Transceiver Information"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6619]",
+   "before": "Table 177. Syslog Configuration",
+   "after": "Table 175. Syslog Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6633]",
+   "before": "Table 178. Trap Messages",
+   "after": "Table 176. Trap Messages"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6646]",
+   "before": "Table 179. Event Log",
+   "after": "Table 177. Event Log"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6784]",
+   "before": "Table 180. sFlowBasicAgentInformation",
+   "after": "Table 178. sFlowBasicAgentInformation"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[6805]",
+   "before": "Table 181. sFlowBasicAgentInformation",
+   "after": "Table 179. sFlowBasicAgentInformation"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7131]",
+   "before": "Table 182. Dual Image Configuration",
+   "after": "Table 180. Dual Image Configuration"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7281]",
+   "before": "Table 183. Default Settings",
+   "after": "Table 181. Default Settings"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7285]",
+   "before": "Table 183. Default Settings",
+   "after": "Table 181. Default Settings (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7288]",
+   "before": "Table 183. Default Settings",
+   "after": "Table 181. Default Settings (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7605]",
+   "before": "Table 184. Abbreviations",
+   "after": "Table 182. Abbreviations"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7609]",
+   "before": "Table 185. Abbreviations",
+   "after": "Table 182. Abbreviations (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7612]",
+   "before": "Table 186. Abbreviations",
+   "after": "Table 182. Abbreviations (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "body[7616]",
+   "before": "Table 187. Abbreviations",
+   "after": "Table 182. Abbreviations (continued)"
+  },
+  {
+   "item": "P1-01",
+   "where": "whole document",
+   "before": "214 hand-typed captions, 25 duplicated numbers, gaps at 97 and 116",
+   "after": "renumbered 1..182 in document order; 33 continuations keep their number"
+  },
+  {
+   "item": "P0-01",
+   "where": "brand residue",
+   "before": "\\bmanaged switch switches\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "brand residue, sentence lost its article",
+   "before": "^managed switches\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "brand residue",
+   "before": "\\bmanaged switch switches\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "brand residue",
+   "before": "\\bmanaged switch switches\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "brand residue, sentence lost its article",
+   "before": "^managed switches\\b",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-01",
+   "where": "whole document",
+   "before": "\"managed switch switches\" (3x)",
+   "after": "\"managed switches\"; two sentences also got their leading \"The\" back"
+  },
+  {
+   "item": "P2-02",
+   "where": "Figure 1. 802.1X Authentication Roles",
+   "before": "no alternative text",
+   "after": "Diagram of the three 802.1X roles: the supplicant on the attached device, the authenticator PAE on the managed switch port, and the authentication server that checks the supplicant credentials on behalf of the authenticator."
+  },
+  {
+   "item": "P2-02",
+   "where": "Figure 2. MSTP sample configuration",
+   "before": "no alternative text",
+   "after": "Diagram of the sample MSTP network: three switches carrying VLANs 300 and 500, with Switch 1 forced to be the root bridge by its bridge priority of 4096."
+  },
+  {
+   "item": "P2-02",
+   "where": "whole document",
+   "before": "376 pictures with no alternative text",
+   "after": "2 topology figures described by hand, 373 screen shots described from their section heading, 1 legacy VML picture"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring DHCP Server Settings",
+   "before": "_bookmark54",
+   "after": "_Toc7615"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring SNMP",
+   "before": "_bookmark78",
+   "after": "_Toc10882"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "LLDP Overview",
+   "before": "_bookmark84",
+   "after": "_Toc2791"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring ISDP",
+   "before": "_bookmark96",
+   "after": "_Toc3785"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Scheduled Task Table",
+   "before": "_bookmark102",
+   "after": "_Toc16161"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring VLANs",
+   "before": "_bookmark138",
+   "after": "_Toc12671"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "MVR",
+   "before": "_bookmark205",
+   "after": "_Toc9478"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Manage Routes",
+   "before": "_bookmark239",
+   "after": "_Toc26296"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure the Router IP",
+   "before": "_bookmark243",
+   "after": "_Toc9625"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure Routing Parameters for the Switch",
+   "before": "_bookmark246",
+   "after": "_Toc30413"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "IPv6",
+   "before": "_bookmark251",
+   "after": "_Toc11416"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "VLAN Overview",
+   "before": "_bookmark262",
+   "after": "_Toc22062"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Address Resolution Protocol Overview",
+   "before": "_bookmark265",
+   "after": "_Toc25333"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure RIP",
+   "before": "_bookmark269",
+   "after": "_Toc8377"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure Router Discovery",
+   "before": "_bookmark274",
+   "after": "_Toc31001"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure Virtual Router Redundancy Protocol",
+   "before": "_bookmark275",
+   "after": "_Toc16678"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "OSPF",
+   "before": "_bookmark282",
+   "after": "_Toc1938"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "OSPFv3",
+   "before": "_bookmark297",
+   "after": "_Toc21680"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Multicast Overview",
+   "before": "_bookmark313",
+   "after": "_Toc28796"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure Multicast IGMP Settings",
+   "before": "_bookmark323",
+   "after": "_Toc4815"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure PIM Settings",
+   "before": "_bookmark332",
+   "after": "_Toc12110"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure Multicast Static Routes",
+   "before": "_bookmark342",
+   "after": "_Toc25501"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure the Multicast Admin Boundary",
+   "before": "_bookmark343",
+   "after": "_Toc11457"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure IPv6 Multicast Settings",
+   "before": "_bookmark344",
+   "after": "_Toc21711"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "QoS Overview",
+   "before": "_bookmark363",
+   "after": "_Toc16857"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Class of Service",
+   "before": "_bookmark364",
+   "after": "_Toc29970"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Differentiated Services Overview",
+   "before": "_bookmark372",
+   "after": "_Toc26640"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "TACACS Overview",
+   "before": "_bookmark396",
+   "after": "_Toc16025"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Port Security",
+   "before": "_bookmark429",
+   "after": "_Toc19222"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "DHCP Snooping",
+   "before": "_bookmark447",
+   "after": "_Toc31194"
+  },
+  {
+   "item": "extra (report only)",
+   "where": "(empty)",
+   "before": "_bookmark482",
+   "after": "anchor does not exist and no heading matches -- left alone"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring RSPAN VLANs",
+   "before": "_bookmark513",
+   "after": "_Toc22628"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configuring sFlow",
+   "before": "_bookmark516",
+   "after": "_Toc16411"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Virtual LANs (VLANs)",
+   "before": "_bookmark549",
+   "after": "_Toc14857"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Access Control Lists (ACLs)",
+   "before": "_bookmark551",
+   "after": "_Toc26331"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Differentiated Services (DiffServ)",
+   "before": "_bookmark554",
+   "after": "_Toc16210"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "802.1X",
+   "before": "_bookmark559",
+   "after": "_Toc13397"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "MSTP",
+   "before": "_bookmark561",
+   "after": "_Toc18563"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "Configure a Basic MAC ACL",
+   "before": "_bookmark477",
+   "after": "Configure_a_Basic_MAC_ACL"
+  },
+  {
+   "item": "extra (dead link)",
+   "where": "whole document",
+   "before": "39 dead internal anchors",
+   "after": "38 re-pointed at the matching heading bookmark, 1 left"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 1",
+   "before": "Contents 3",
+   "after": "bogus \"Contents\" entry removed"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 28",
+   "before": "extra chapter-number column \"5\"",
+   "after": "column removed"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 38",
+   "before": "extra chapter-number column \"6\"",
+   "after": "column removed"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 41",
+   "before": "extra chapter-number column \"7\"",
+   "after": "column removed"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 48",
+   "before": "extra chapter-number column \"8\"",
+   "after": "column removed"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 18",
+   "before": "4\\.\\ Configuring\\ Switching\\ Information",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 28",
+   "before": "5\\.\\ Routing",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 38",
+   "before": "6\\.\\ OSPF\\ and\\ OSPFv3",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 41",
+   "before": "7\\.\\ Multicast\\ Routing",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 48",
+   "before": "8\\.\\ Configure\\ Quality\\ of\\ Service",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 52",
+   "before": "9\\.\\ Device\\ Security\\ Management",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 57",
+   "before": "Traffic\\ Control",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 61",
+   "before": "10\\.\\ System\\ Monitoring",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 67",
+   "before": "11\\.\\ Maintenance",
+   "after": "1 replacement(s)"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC field",
+   "before": "static cached result",
+   "after": "w:dirty=\"true\" -- Word rebuilds every entry and page number"
+  },
+  {
+   "item": "P0-06 (report only)",
+   "where": "TOC entry 1",
+   "before": "",
+   "after": "no cached page number -- filled in when Word updates the field"
+  },
+  {
+   "item": "P0-06 (report only)",
+   "where": "TOC entry 54",
+   "before": "TACACS Overview",
+   "after": "no cached page number -- filled in when Word updates the field"
+  },
+  {
+   "item": "P0-06",
+   "where": "TOC entry 1",
+   "before": "empty paragraph left behind by (a)",
+   "after": "TOC field runs moved into the first entry, empty paragraph removed"
+  },
+  {
+   "item": "P0-06/P0-08",
+   "where": "word/settings.xml",
+   "before": "(absent)",
+   "after": "<w:updateFields w:val=\"true\"/> -- Word refreshes the TOC on open"
+  },
+  {
+   "item": "P0-01",
+   "where": "word/_rels/document.xml.rels",
+   "before": "rId9 -> http://support.netgear.com/ (External)",
+   "after": "relationship removed"
+  },
+  {
+   "item": "P2-03",
+   "where": "docProps/core.xml",
+   "before": "no title, subject or author; created 2021-08-14 by the old template",
+   "after": "title / subject / creator=OLYCOM set, created = release date 2026-11-09"
+  }
+ ],
+ "tables": [
+  {
+   "where": "body[129]",
+   "old": 1,
+   "new": 1,
+   "kind": "new",
+   "title": "Web Interface Command Buttons"
+  },
+  {
+   "where": "body[139]",
+   "old": 2,
+   "new": 2,
+   "kind": "new",
+   "title": "Interface Naming Conventions"
+  },
+  {
+   "where": "body[270]",
+   "old": 3,
+   "new": 3,
+   "kind": "new",
+   "title": "System Information"
+  },
+  {
+   "where": "body[281]",
+   "old": 4,
+   "new": 4,
+   "kind": "new",
+   "title": "Back plane Information"
+  },
+  {
+   "where": "body[295]",
+   "old": 5,
+   "new": 5,
+   "kind": "new",
+   "title": "Hardware Module Information"
+  },
+  {
+   "where": "body[315]",
+   "old": 6,
+   "new": 6,
+   "kind": "new",
+   "title": "CPU Memory Status Information"
+  },
+  {
+   "where": "body[349]",
+   "old": 7,
+   "new": 7,
+   "kind": "new",
+   "title": "Switch Statistics"
+  },
+  {
+   "where": "body[410]",
+   "old": 8,
+   "new": 8,
+   "kind": "new",
+   "title": "IPv4 Management VLAN Configuration"
+  },
+  {
+   "where": "body[434]",
+   "old": 9,
+   "new": 9,
+   "kind": "new",
+   "title": "IPv6 Network Interface Neighbor Table Information"
+  },
+  {
+   "where": "body[505]",
+   "old": 10,
+   "new": 10,
+   "kind": "new",
+   "title": "SNTP Global Operating Status"
+  },
+  {
+   "where": "body[556]",
+   "old": 11,
+   "new": 11,
+   "kind": "new",
+   "title": "SNTP Server Status"
+  },
+  {
+   "where": "body[574]",
+   "old": 12,
+   "new": 12,
+   "kind": "new",
+   "title": "Daylight Saving Time - Recurring"
+  },
+  {
+   "where": "body[578]",
+   "old": 13,
+   "new": 13,
+   "kind": "new",
+   "title": "Daylight Saving Time - Non-Recurring"
+  },
+  {
+   "where": "body[589]",
+   "old": 14,
+   "new": 14,
+   "kind": "new",
+   "title": "Daylight Saving Time Status"
+  },
+  {
+   "where": "body[630]",
+   "old": 15,
+   "new": 15,
+   "kind": "new",
+   "title": "DNS Server Configuration"
+  },
+  {
+   "where": "body[649]",
+   "old": 16,
+   "new": 16,
+   "kind": "new",
+   "title": "DNS Dynamic Host Mapping"
+  },
+  {
+   "where": "body[673]",
+   "old": 17,
+   "new": 17,
+   "kind": "new",
+   "title": "SDM Template Preference Summary"
+  },
+  {
+   "where": "body[716]",
+   "old": 18,
+   "new": 18,
+   "kind": "new",
+   "title": "DHCP Pool Configuration"
+  },
+  {
+   "where": "body[743]",
+   "old": 19,
+   "new": 19,
+   "kind": "new",
+   "title": "DHCP Server Statistics"
+  },
+  {
+   "where": "body[756]",
+   "old": 20,
+   "new": 20,
+   "kind": "new",
+   "title": "DHCP Binding Information"
+  },
+  {
+   "where": "body[772]",
+   "old": 21,
+   "new": 21,
+   "kind": "new",
+   "title": "DHCP Conflict Information"
+  },
+  {
+   "where": "body[824]",
+   "old": 22,
+   "new": 22,
+   "kind": "new",
+   "title": "DHCP L2 Relay Interface Statistics"
+  },
+  {
+   "where": "body[975]",
+   "old": 23,
+   "new": 23,
+   "kind": "new",
+   "title": "DHCPv6 Binding Information"
+  },
+  {
+   "where": "body[991]",
+   "old": 24,
+   "new": 24,
+   "kind": "new",
+   "title": "DHCPv6 Server Statistics"
+  },
+  {
+   "where": "body[1108]",
+   "old": 25,
+   "new": 25,
+   "kind": "new",
+   "title": "SNMP Supported MIBs"
+  },
+  {
+   "where": "body[1165]",
+   "old": 26,
+   "new": 26,
+   "kind": "new",
+   "title": "LLDP Statistics"
+  },
+  {
+   "where": "body[1177]",
+   "old": 27,
+   "new": 27,
+   "kind": "new",
+   "title": "LLDP Local Device Information"
+  },
+  {
+   "where": "body[1190]",
+   "old": 28,
+   "new": 28,
+   "kind": "new",
+   "title": "LLDP Remote Device Information"
+  },
+  {
+   "where": "body[1201]",
+   "old": 29,
+   "new": 29,
+   "kind": "new",
+   "title": "LLDP Remote Device Inventory"
+  },
+  {
+   "where": "body[1243]",
+   "old": 30,
+   "new": 30,
+   "kind": "new",
+   "title": "LLDP-MED Local Device Information"
+  },
+  {
+   "where": "body[1254]",
+   "old": 31,
+   "new": 31,
+   "kind": "new",
+   "title": "LLDP-MED Remote Device Information"
+  },
+  {
+   "where": "body[1266]",
+   "old": 32,
+   "new": 32,
+   "kind": "new",
+   "title": "LLDP-MED Remote Device Inventory"
+  },
+  {
+   "where": "body[1288]",
+   "old": 33,
+   "new": 33,
+   "kind": "new",
+   "title": "Basic ISDP Global Configuration"
+  },
+  {
+   "where": "body[1310]",
+   "old": 34,
+   "new": 34,
+   "kind": "new",
+   "title": "ISDP Neighbors"
+  },
+  {
+   "where": "body[1322]",
+   "old": 35,
+   "new": 35,
+   "kind": "new",
+   "title": "ISDP Statistics"
+  },
+  {
+   "where": "body[1481]",
+   "old": 36,
+   "new": 36,
+   "kind": "new",
+   "title": "Advanced VLAN Members"
+  },
+  {
+   "where": "body[1493]",
+   "old": 37,
+   "new": 37,
+   "kind": "new",
+   "title": "VLAN Status"
+  },
+  {
+   "where": "body[1550]",
+   "old": 38,
+   "new": 38,
+   "kind": "new",
+   "title": "Protocol-Based VLAN Groups"
+  },
+  {
+   "where": "body[1563]",
+   "old": 39,
+   "new": 39,
+   "kind": "new",
+   "title": "Protocol-Based VLAN Group Members"
+  },
+  {
+   "where": "body[1724]",
+   "old": 40,
+   "new": 40,
+   "kind": "new",
+   "title": "Auto-VoIP Status"
+  },
+  {
+   "where": "body[1765]",
+   "old": 41,
+   "new": 41,
+   "kind": "new",
+   "title": "STP Configuration"
+  },
+  {
+   "where": "body[1799]",
+   "old": 42,
+   "new": 42,
+   "kind": "new",
+   "title": "STP Configuration"
+  },
+  {
+   "where": "body[1820]",
+   "old": 43,
+   "new": 43,
+   "kind": "new",
+   "title": "STP Advanced CST Configuration"
+  },
+  {
+   "where": "body[1861]",
+   "old": 44,
+   "new": 44,
+   "kind": "new",
+   "title": "CST Port Configuration"
+  },
+  {
+   "where": "body[1873]",
+   "old": 45,
+   "new": 45,
+   "kind": "new",
+   "title": "CST Port Status"
+  },
+  {
+   "where": "body[1896]",
+   "old": 46,
+   "new": 46,
+   "kind": "new",
+   "title": "MST Configuration"
+  },
+  {
+   "where": "body[1919]",
+   "old": 47,
+   "new": 47,
+   "kind": "new",
+   "title": "MST Port Status"
+  },
+  {
+   "where": "body[1932]",
+   "old": 48,
+   "new": 48,
+   "kind": "new",
+   "title": "STP Statistics"
+  },
+  {
+   "where": "body[1948]",
+   "old": 49,
+   "new": 49,
+   "kind": "new",
+   "title": "MFDB Table"
+  },
+  {
+   "where": "body[1957]",
+   "old": 50,
+   "new": 50,
+   "kind": "new",
+   "title": "MFDB Statistics"
+  },
+  {
+   "where": "body[1983]",
+   "old": 51,
+   "new": 51,
+   "kind": "new",
+   "title": "IGMP Snooping Configuration"
+  },
+  {
+   "where": "body[2089]",
+   "old": 52,
+   "new": 52,
+   "kind": "new",
+   "title": "Querier VLAN Configuration"
+  },
+  {
+   "where": "body[2104]",
+   "old": 53,
+   "new": 53,
+   "kind": "new",
+   "title": "MLD Snooping Configuration"
+  },
+  {
+   "where": "body[2188]",
+   "old": 54,
+   "new": 54,
+   "kind": "new",
+   "title": "Querier VLAN Configuration"
+  },
+  {
+   "where": "body[2213]",
+   "old": 55,
+   "new": 55,
+   "kind": "new",
+   "title": "MVR Configuration"
+  },
+  {
+   "where": "body[2233]",
+   "old": 56,
+   "new": 56,
+   "kind": "new",
+   "title": "MVR Configuration"
+  },
+  {
+   "where": "body[2249]",
+   "old": 57,
+   "new": 57,
+   "kind": "new",
+   "title": "MVR Group Configuration"
+  },
+  {
+   "where": "body[2285]",
+   "old": 58,
+   "new": 58,
+   "kind": "new",
+   "title": "MVR Statistics"
+  },
+  {
+   "where": "body[2300]",
+   "old": 59,
+   "new": 59,
+   "kind": "new",
+   "title": "Basic Address Table"
+  },
+  {
+   "where": "body[2367]",
+   "old": 60,
+   "new": 60,
+   "kind": "new",
+   "title": "Port Configuration"
+  },
+  {
+   "where": "body[2380]",
+   "old": 61,
+   "new": 61,
+   "kind": "new",
+   "title": "Port Description"
+  },
+  {
+   "where": "body[2421]",
+   "old": 62,
+   "new": 62,
+   "kind": "new",
+   "title": "LAG Configuration"
+  },
+  {
+   "where": "body[2515]",
+   "old": 63,
+   "new": 63,
+   "kind": "new",
+   "title": "Route Configuration-Learned Routes"
+  },
+  {
+   "where": "body[2557]",
+   "old": 64,
+   "new": 64,
+   "kind": "new",
+   "title": "Routing IP Configuration"
+  },
+  {
+   "where": "body[2569]",
+   "old": 65,
+   "new": 65,
+   "kind": "new",
+   "title": "IP Basic Statistics"
+  },
+  {
+   "where": "body[2572]",
+   "old": 124,
+   "new": 65,
+   "kind": "continuation",
+   "title": "IP Basic Statistics"
+  },
+  {
+   "where": "body[2576]",
+   "old": 65,
+   "new": 65,
+   "kind": "continuation",
+   "title": "IP Basic Statistics"
+  },
+  {
+   "where": "body[2604]",
+   "old": 66,
+   "new": 66,
+   "kind": "new",
+   "title": "Routing IP Configuration"
+  },
+  {
+   "where": "body[2617]",
+   "old": 67,
+   "new": 67,
+   "kind": "new",
+   "title": "IP Statistics"
+  },
+  {
+   "where": "body[2621]",
+   "old": 126,
+   "new": 67,
+   "kind": "continuation",
+   "title": "IP Statistics"
+  },
+  {
+   "where": "body[2624]",
+   "old": 67,
+   "new": 67,
+   "kind": "continuation",
+   "title": "IP Statistics"
+  },
+  {
+   "where": "body[2628]",
+   "old": 67,
+   "new": 67,
+   "kind": "continuation",
+   "title": "IP Statistics"
+  },
+  {
+   "where": "body[2657]",
+   "old": 68,
+   "new": 68,
+   "kind": "new",
+   "title": "IP Interface Configuration"
+  },
+  {
+   "where": "body[2672]",
+   "old": 69,
+   "new": 69,
+   "kind": "new",
+   "title": "Secondary IP"
+  },
+  {
+   "where": "body[2706]",
+   "old": 70,
+   "new": 70,
+   "kind": "new",
+   "title": "IPv6 Route Table"
+  },
+  {
+   "where": "body[2749]",
+   "old": 71,
+   "new": 71,
+   "kind": "new",
+   "title": "IPv6 Advanced Interface Configuration"
+  },
+  {
+   "where": "body[2785]",
+   "old": 72,
+   "new": 72,
+   "kind": "new",
+   "title": "IPv6 Advanced Interface Statistics"
+  },
+  {
+   "where": "body[2788]",
+   "old": 72,
+   "new": 72,
+   "kind": "continuation",
+   "title": "IPv6 Advanced Interface Statistics"
+  },
+  {
+   "where": "body[2792]",
+   "old": 73,
+   "new": 73,
+   "kind": "new",
+   "title": "ICMPv6 Statistics"
+  },
+  {
+   "where": "body[2796]",
+   "old": 73,
+   "new": 73,
+   "kind": "continuation",
+   "title": "ICMPv6 Statistics"
+  },
+  {
+   "where": "body[2799]",
+   "old": 73,
+   "new": 73,
+   "kind": "continuation",
+   "title": "ICMPv6 Statistics"
+  },
+  {
+   "where": "body[2812]",
+   "old": 74,
+   "new": 74,
+   "kind": "new",
+   "title": "IPv6 Advanced Neighbor Table"
+  },
+  {
+   "where": "body[2815]",
+   "old": 74,
+   "new": 74,
+   "kind": "continuation",
+   "title": "IPv6 Advanced Neighbor Table"
+  },
+  {
+   "where": "body[2848]",
+   "old": 75,
+   "new": 75,
+   "kind": "new",
+   "title": "IPv6 Advanced Route Table"
+  },
+  {
+   "where": "body[2884]",
+   "old": 76,
+   "new": 76,
+   "kind": "new",
+   "title": "VLAN Routing Configuration"
+  },
+  {
+   "where": "new caption before body[2932]",
+   "old": 77,
+   "new": 77,
+   "kind": "new",
+   "title": "ARP Cache"
+  },
+  {
+   "where": "body[2933]",
+   "old": 77,
+   "new": 77,
+   "kind": "continuation",
+   "title": "ARP Cache"
+  },
+  {
+   "where": "body[2961]",
+   "old": 78,
+   "new": 78,
+   "kind": "new",
+   "title": "ARP Table Configuration"
+  },
+  {
+   "where": "body[2994]",
+   "old": 79,
+   "new": 79,
+   "kind": "new",
+   "title": "RIP Advanced Configuration"
+  },
+  {
+   "where": "body[3028]",
+   "old": 80,
+   "new": 80,
+   "kind": "new",
+   "title": "RIP Advanced Interface Configuration"
+  },
+  {
+   "where": "body[3060]",
+   "old": 81,
+   "new": 81,
+   "kind": "new",
+   "title": "RIP Route Redistribution Summary"
+  },
+  {
+   "where": "body[3103]",
+   "old": 82,
+   "new": 82,
+   "kind": "new",
+   "title": "VRRP Global Configuration"
+  },
+  {
+   "where": "body[3142]",
+   "old": 83,
+   "new": 83,
+   "kind": "new",
+   "title": "Advanced VRRP Global Configuration"
+  },
+  {
+   "where": "body[3184]",
+   "old": 84,
+   "new": 84,
+   "kind": "new",
+   "title": "Advanced VRRP Tracking Configuration"
+  },
+  {
+   "where": "body[3194]",
+   "old": 85,
+   "new": 85,
+   "kind": "new",
+   "title": "Advanced VRRP Statistics"
+  },
+  {
+   "where": "body[3270]",
+   "old": 86,
+   "new": 86,
+   "kind": "new",
+   "title": "OSPF Configuration"
+  },
+  {
+   "where": "body[3285]",
+   "old": 87,
+   "new": 87,
+   "kind": "new",
+   "title": "OSPF Common Area Configuration"
+  },
+  {
+   "where": "body[3306]",
+   "old": 88,
+   "new": 88,
+   "kind": "new",
+   "title": "OSPF Stub Area Configuration"
+  },
+  {
+   "where": "body[3309]",
+   "old": 88,
+   "new": 88,
+   "kind": "continuation",
+   "title": "OSPF Stub Area Configuration"
+  },
+  {
+   "where": "body[3342]",
+   "old": 89,
+   "new": 89,
+   "kind": "new",
+   "title": "OSPF NSSA Area Configuration"
+  },
+  {
+   "where": "body[3415]",
+   "old": 90,
+   "new": 90,
+   "kind": "new",
+   "title": "OSPF Interface Configuration"
+  },
+  {
+   "where": "body[3430]",
+   "old": 91,
+   "new": 91,
+   "kind": "new",
+   "title": "OSPF Interface Statistics"
+  },
+  {
+   "where": "body[3433]",
+   "old": 91,
+   "new": 91,
+   "kind": "continuation",
+   "title": "OSPF Interface Statistics"
+  },
+  {
+   "where": "body[3445]",
+   "old": 92,
+   "new": 92,
+   "kind": "new",
+   "title": "OSPF Neighbor Table"
+  },
+  {
+   "where": "body[3448]",
+   "old": 92,
+   "new": 92,
+   "kind": "continuation",
+   "title": "OSPF Neighbor Table"
+  },
+  {
+   "where": "body[3452]",
+   "old": 92,
+   "new": 92,
+   "kind": "continuation",
+   "title": "OSPF Neighbor Table"
+  },
+  {
+   "where": "body[3462]",
+   "old": 93,
+   "new": 93,
+   "kind": "new",
+   "title": "OSPF Link State Database"
+  },
+  {
+   "where": "body[3466]",
+   "old": 93,
+   "new": 93,
+   "kind": "continuation",
+   "title": "OSPF Link State Database"
+  },
+  {
+   "where": "body[3472]",
+   "old": 94,
+   "new": 94,
+   "kind": "new",
+   "title": "OSPF External Link State Database Table"
+  },
+  {
+   "where": "body[3478]",
+   "old": 95,
+   "new": 95,
+   "kind": "new",
+   "title": "OSPF AS Opaque Link State Database Table"
+  },
+  {
+   "where": "body[3482]",
+   "old": 95,
+   "new": 95,
+   "kind": "continuation",
+   "title": "OSPF AS Opaque Link State Database Table"
+  },
+  {
+   "where": "body[3523]",
+   "old": 96,
+   "new": 96,
+   "kind": "new",
+   "title": "OSPF Virtual Link Configuration"
+  },
+  {
+   "where": "body[3526]",
+   "old": 96,
+   "new": 96,
+   "kind": "continuation",
+   "title": "OSPF Virtual Link Configuration"
+  },
+  {
+   "where": "body[3530]",
+   "old": 96,
+   "new": 96,
+   "kind": "continuation",
+   "title": "OSPF Virtual Link Configuration"
+  },
+  {
+   "where": "body[3630]",
+   "old": 98,
+   "new": 97,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Configuration"
+  },
+  {
+   "where": "body[3645]",
+   "old": 99,
+   "new": 98,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Common Area Configuration"
+  },
+  {
+   "where": "body[3666]",
+   "old": 100,
+   "new": 99,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Stub Area Configuration"
+  },
+  {
+   "where": "body[3700]",
+   "old": 101,
+   "new": 100,
+   "kind": "new",
+   "title": "Advanced OSPFv3 NSSA Area Configuration"
+  },
+  {
+   "where": "body[3763]",
+   "old": 102,
+   "new": 101,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Interface Configuration"
+  },
+  {
+   "where": "body[3766]",
+   "old": 103,
+   "new": 101,
+   "kind": "continuation",
+   "title": "Advanced OSPFv3 Interface Configuration"
+  },
+  {
+   "where": "body[3782]",
+   "old": 104,
+   "new": 102,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Interface Statistics"
+  },
+  {
+   "where": "body[3786]",
+   "old": 104,
+   "new": 102,
+   "kind": "continuation",
+   "title": "Advanced OSPFv3 Interface Statistics"
+  },
+  {
+   "where": "body[3798]",
+   "old": 105,
+   "new": 103,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Neighbor Table"
+  },
+  {
+   "where": "body[3802]",
+   "old": 105,
+   "new": 103,
+   "kind": "continuation",
+   "title": "Advanced OSPFv3 Neighbor Table"
+  },
+  {
+   "where": "body[3812]",
+   "old": 106,
+   "new": 104,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Link State Database"
+  },
+  {
+   "where": "body[3816]",
+   "old": 106,
+   "new": 104,
+   "kind": "continuation",
+   "title": "Advanced OSPFv3 Link State Database"
+  },
+  {
+   "where": "body[3844]",
+   "old": 107,
+   "new": 105,
+   "kind": "new",
+   "title": "Advanced OSPFv3 Virtual Link Configuration"
+  },
+  {
+   "where": "body[3848]",
+   "old": 107,
+   "new": 105,
+   "kind": "continuation",
+   "title": "Advanced OSPFv3 Virtual Link Configuration"
+  },
+  {
+   "where": "body[3888]",
+   "old": 108,
+   "new": 106,
+   "kind": "new",
+   "title": "Multicast Mroute Table"
+  },
+  {
+   "where": "body[3901]",
+   "old": 109,
+   "new": 107,
+   "kind": "new",
+   "title": "Multicast Global Configuration"
+  },
+  {
+   "where": "body[3925]",
+   "old": 110,
+   "new": 108,
+   "kind": "new",
+   "title": "DVMRP Global Configuration"
+  },
+  {
+   "where": "body[3943]",
+   "old": 111,
+   "new": 109,
+   "kind": "new",
+   "title": "DVMRP Interface Configuration"
+  },
+  {
+   "where": "body[3957]",
+   "old": 112,
+   "new": 110,
+   "kind": "new",
+   "title": "DVMRP Neighbor"
+  },
+  {
+   "where": "body[3960]",
+   "old": 112,
+   "new": 110,
+   "kind": "continuation",
+   "title": "DVMRP Neighbor"
+  },
+  {
+   "where": "body[3970]",
+   "old": 113,
+   "new": 111,
+   "kind": "new",
+   "title": "DVMRP Next Hop"
+  },
+  {
+   "where": "body[3973]",
+   "old": 113,
+   "new": 111,
+   "kind": "continuation",
+   "title": "DVMRP Next Hop"
+  },
+  {
+   "where": "body[3983]",
+   "old": 114,
+   "new": 112,
+   "kind": "new",
+   "title": "DVMRP Prune"
+  },
+  {
+   "where": "body[3993]",
+   "old": 115,
+   "new": 113,
+   "kind": "new",
+   "title": "DVMRP Route"
+  },
+  {
+   "where": "body[4046]",
+   "old": 166,
+   "new": 114,
+   "kind": "new",
+   "title": "Multicast IGMP Routing Interface Statistics"
+  },
+  {
+   "where": "body[4058]",
+   "old": 117,
+   "new": 115,
+   "kind": "new",
+   "title": "Multicast IGMP Groups"
+  },
+  {
+   "where": "body[4062]",
+   "old": 117,
+   "new": 115,
+   "kind": "continuation",
+   "title": "Multicast IGMP Groups"
+  },
+  {
+   "where": "body[4075]",
+   "old": 118,
+   "new": 116,
+   "kind": "new",
+   "title": "Multicast IGMP Membership"
+  },
+  {
+   "where": "body[4093]",
+   "old": 119,
+   "new": 117,
+   "kind": "new",
+   "title": "Multicast IGMP Proxy Interface Configuration"
+  },
+  {
+   "where": "body[4102]",
+   "old": 120,
+   "new": 118,
+   "kind": "new",
+   "title": "Multicast IGMP Proxy Interface Statistics"
+  },
+  {
+   "where": "body[4112]",
+   "old": 121,
+   "new": 119,
+   "kind": "new",
+   "title": "Multicast IGMP Proxy Membership"
+  },
+  {
+   "where": "body[4157]",
+   "old": 122,
+   "new": 120,
+   "kind": "new",
+   "title": "Multicast PIM Interface Configuration"
+  },
+  {
+   "where": "body[4167]",
+   "old": 123,
+   "new": 121,
+   "kind": "new",
+   "title": "Multicast PIM Neighbor"
+  },
+  {
+   "where": "body[4176]",
+   "old": 124,
+   "new": 122,
+   "kind": "new",
+   "title": "Multicast PIM Neighbor"
+  },
+  {
+   "where": "body[4186]",
+   "old": 125,
+   "new": 123,
+   "kind": "new",
+   "title": "Multicast PIM Neighbor"
+  },
+  {
+   "where": "body[4217]",
+   "old": 126,
+   "new": 124,
+   "kind": "new",
+   "title": "Multicast BSR Candidate Configuration"
+  },
+  {
+   "where": "body[4277]",
+   "old": 127,
+   "new": 125,
+   "kind": "new",
+   "title": "Multicast Mroute Table"
+  },
+  {
+   "where": "body[4325]",
+   "old": 128,
+   "new": 126,
+   "kind": "new",
+   "title": "IPv6 PIM Interface Configuration"
+  },
+  {
+   "where": "body[4334]",
+   "old": 129,
+   "new": 127,
+   "kind": "new",
+   "title": "IPv6 PIM Neighbor"
+  },
+  {
+   "where": "body[4364]",
+   "old": 130,
+   "new": 128,
+   "kind": "new",
+   "title": "IPv6 PIM BSR Candidate Configuration"
+  },
+  {
+   "where": "body[4423]",
+   "old": 131,
+   "new": 129,
+   "kind": "new",
+   "title": "IPv6 MLD Routing Interface Configuration"
+  },
+  {
+   "where": "body[4435]",
+   "old": 132,
+   "new": 130,
+   "kind": "new",
+   "title": "IPv6 MLD Routing Interface Statistics"
+  },
+  {
+   "where": "body[4450]",
+   "old": 133,
+   "new": 131,
+   "kind": "new",
+   "title": "IPv6 Multicast MLD Groups"
+  },
+  {
+   "where": "body[4460]",
+   "old": 134,
+   "new": 132,
+   "kind": "new",
+   "title": "IPv6 Multicast MLD Traffic"
+  },
+  {
+   "where": "body[4464]",
+   "old": 134,
+   "new": 132,
+   "kind": "continuation",
+   "title": "IPv6 Multicast MLD Traffic"
+  },
+  {
+   "where": "body[4481]",
+   "old": 135,
+   "new": 133,
+   "kind": "new",
+   "title": "IPv6 Multicast MLD Proxy Interface Configuration"
+  },
+  {
+   "where": "body[4485]",
+   "old": 135,
+   "new": 133,
+   "kind": "continuation",
+   "title": "IPv6 Multicast MLD Proxy Interface Configuration"
+  },
+  {
+   "where": "body[4495]",
+   "old": 136,
+   "new": 134,
+   "kind": "new",
+   "title": "IPv6 Multicast MLD Proxy Interface Statistics"
+  },
+  {
+   "where": "body[4505]",
+   "old": 137,
+   "new": 135,
+   "kind": "new",
+   "title": "IPv6 Multicast MLD Proxy Membership"
+  },
+  {
+   "where": "body[4627]",
+   "old": 138,
+   "new": 136,
+   "kind": "new",
+   "title": "CoS Interface Queue Drop Precedence Status"
+  },
+  {
+   "where": "body[4672]",
+   "old": 139,
+   "new": 137,
+   "kind": "new",
+   "title": "DiffServ Configuration"
+  },
+  {
+   "where": "body[4691]",
+   "old": 140,
+   "new": 138,
+   "kind": "new",
+   "title": "DiffServ Status"
+  },
+  {
+   "where": "body[4745]",
+   "old": 141,
+   "new": 139,
+   "kind": "new",
+   "title": "DiffServ Class Configuration-Class Summary"
+  },
+  {
+   "where": "body[4784]",
+   "old": 142,
+   "new": 140,
+   "kind": "new",
+   "title": "DiffServ IPv6 Class Configuration-Class Summary"
+  },
+  {
+   "where": "body[4838]",
+   "old": 143,
+   "new": 141,
+   "kind": "new",
+   "title": "DiffServ Policy Configuration-Policy Attribute"
+  },
+  {
+   "where": "body[4850]",
+   "old": 144,
+   "new": 142,
+   "kind": "new",
+   "title": "Service Interface Configuration"
+  },
+  {
+   "where": "body[4868]",
+   "old": 145,
+   "new": 143,
+   "kind": "new",
+   "title": "DiffServ Service Statistics"
+  },
+  {
+   "where": "body[4984]",
+   "old": 146,
+   "new": 144,
+   "kind": "new",
+   "title": "Radius Configuration"
+  },
+  {
+   "where": "body[5011]",
+   "old": 147,
+   "new": 145,
+   "kind": "new",
+   "title": "RADIUS Statistics"
+  },
+  {
+   "where": "body[5030]",
+   "old": 148,
+   "new": 146,
+   "kind": "new",
+   "title": "RADIUS Accounting Server Statistics"
+  },
+  {
+   "where": "body[5167]",
+   "old": 149,
+   "new": 147,
+   "kind": "new",
+   "title": "Login Sessions"
+  },
+  {
+   "where": "body[5288]",
+   "old": 150,
+   "new": 148,
+   "kind": "new",
+   "title": "SSH Configuration"
+  },
+  {
+   "where": "body[5313]",
+   "old": 151,
+   "new": 149,
+   "kind": "new",
+   "title": "RSA Key Management"
+  },
+  {
+   "where": "body[5392]",
+   "old": 152,
+   "new": 150,
+   "kind": "new",
+   "title": "Console Port"
+  },
+  {
+   "where": "body[5428]",
+   "old": 153,
+   "new": 151,
+   "kind": "new",
+   "title": "Access Statistics"
+  },
+  {
+   "where": "body[5572]",
+   "old": 154,
+   "new": 152,
+   "kind": "new",
+   "title": "Port Summary Table"
+  },
+  {
+   "where": "body[5581]",
+   "old": 155,
+   "new": 153,
+   "kind": "new",
+   "title": "Client Summary"
+  },
+  {
+   "where": "body[5620]",
+   "old": 156,
+   "new": 154,
+   "kind": "new",
+   "title": "MAC Filter Summary"
+  },
+  {
+   "where": "body[5637]",
+   "old": 157,
+   "new": 155,
+   "kind": "new",
+   "title": "Port Security Violations"
+  },
+  {
+   "where": "body[5670]",
+   "old": 158,
+   "new": 156,
+   "kind": "new",
+   "title": "Dynamic MAC Addresses"
+  },
+  {
+   "where": "body[5730]",
+   "old": 159,
+   "new": 157,
+   "kind": "new",
+   "title": "Private VLAN Association"
+  },
+  {
+   "where": "body[5759]",
+   "old": 160,
+   "new": 158,
+   "kind": "new",
+   "title": "Private VLAN Host Interface Configuration"
+  },
+  {
+   "where": "body[5779]",
+   "old": 161,
+   "new": 159,
+   "kind": "new",
+   "title": "Private VLAN Promiscuous Interface Configuration"
+  },
+  {
+   "where": "body[5808]",
+   "old": 162,
+   "new": 160,
+   "kind": "new",
+   "title": "Storm Control Interface Configuration"
+  },
+  {
+   "where": "body[5889]",
+   "old": 163,
+   "new": 161,
+   "kind": "new",
+   "title": "DHCP Snooping Statistics"
+  },
+  {
+   "where": "body[5925]",
+   "old": 164,
+   "new": 162,
+   "kind": "new",
+   "title": "IP Source Guard Dynamic Binding Configuration"
+  },
+  {
+   "where": "body[5989]",
+   "old": 165,
+   "new": 163,
+   "kind": "new",
+   "title": "DAI ACL Rule Configuration"
+  },
+  {
+   "where": "body[6000]",
+   "old": 166,
+   "new": 164,
+   "kind": "new",
+   "title": "DAI Statistics"
+  },
+  {
+   "where": "body[6121]",
+   "old": 167,
+   "new": 165,
+   "kind": "new",
+   "title": "Interface Binding Status"
+  },
+  {
+   "where": "body[6134]",
+   "old": 168,
+   "new": 166,
+   "kind": "new",
+   "title": "MAC Binding Table"
+  },
+  {
+   "where": "body[6308]",
+   "old": 169,
+   "new": 167,
+   "kind": "new",
+   "title": "IPv6 ACL"
+  },
+  {
+   "where": "body[6420]",
+   "old": 170,
+   "new": 168,
+   "kind": "new",
+   "title": "IP Binding Configuration"
+  },
+  {
+   "where": "body[6430]",
+   "old": 171,
+   "new": 169,
+   "kind": "new",
+   "title": "IP ACL Binding Table"
+  },
+  {
+   "where": "body[6454]",
+   "old": 172,
+   "new": 170,
+   "kind": "new",
+   "title": "Port Counter Statistics"
+  },
+  {
+   "where": "body[6470]",
+   "old": 173,
+   "new": 171,
+   "kind": "new",
+   "title": "Port Detailed Statistics"
+  },
+  {
+   "where": "body[6487]",
+   "old": 174,
+   "new": 172,
+   "kind": "new",
+   "title": "EAP Statistics"
+  },
+  {
+   "where": "body[6500]",
+   "old": 175,
+   "new": 173,
+   "kind": "new",
+   "title": "Cable Test"
+  },
+  {
+   "where": "body[6516]",
+   "old": 176,
+   "new": 174,
+   "kind": "new",
+   "title": "Port Transceiver Information"
+  },
+  {
+   "where": "body[6619]",
+   "old": 177,
+   "new": 175,
+   "kind": "new",
+   "title": "Syslog Configuration"
+  },
+  {
+   "where": "body[6633]",
+   "old": 178,
+   "new": 176,
+   "kind": "new",
+   "title": "Trap Messages"
+  },
+  {
+   "where": "body[6646]",
+   "old": 179,
+   "new": 177,
+   "kind": "new",
+   "title": "Event Log"
+  },
+  {
+   "where": "body[6784]",
+   "old": 180,
+   "new": 178,
+   "kind": "new",
+   "title": "sFlowBasicAgentInformation"
+  },
+  {
+   "where": "body[6805]",
+   "old": 181,
+   "new": 179,
+   "kind": "new",
+   "title": "sFlowBasicAgentInformation"
+  },
+  {
+   "where": "body[7131]",
+   "old": 182,
+   "new": 180,
+   "kind": "new",
+   "title": "Dual Image Configuration"
+  },
+  {
+   "where": "body[7281]",
+   "old": 183,
+   "new": 181,
+   "kind": "new",
+   "title": "Default Settings"
+  },
+  {
+   "where": "body[7285]",
+   "old": 183,
+   "new": 181,
+   "kind": "continuation",
+   "title": "Default Settings"
+  },
+  {
+   "where": "body[7288]",
+   "old": 183,
+   "new": 181,
+   "kind": "continuation",
+   "title": "Default Settings"
+  },
+  {
+   "where": "body[7605]",
+   "old": 184,
+   "new": 182,
+   "kind": "new",
+   "title": "Abbreviations"
+  },
+  {
+   "where": "body[7609]",
+   "old": 185,
+   "new": 182,
+   "kind": "continuation",
+   "title": "Abbreviations"
+  },
+  {
+   "where": "body[7612]",
+   "old": 186,
+   "new": 182,
+   "kind": "continuation",
+   "title": "Abbreviations"
+  },
+  {
+   "where": "body[7616]",
+   "old": 187,
+   "new": 182,
+   "kind": "continuation",
+   "title": "Abbreviations"
+  }
+ ]
+}
