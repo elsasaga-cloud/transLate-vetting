@@ -169,3 +169,47 @@ Word 打开 → `Ctrl+A` → `F9` → **更新整个目录**：目录条目与�
 | `tools/v1_fix/qa_stage1.py` / `qa_stage2.py` / `qa_welds.py` | 三套校验（结构对照 / 逐条内容 / 残留粘连扫描） |
 | `tools/v1_fix/dump_para.py` | 段落 XML 查看器 |
 | `tools/v1_fix/logs/stage2_log.json` | **523 条改动明细**（审核编号 + 定位 + 改前 + 改后） |
+
+---
+
+# ICOS CLI Command Reference 3.3.2（修正版 A）—— 英文重排交付
+
+> 内容源：`CLI命令参考手册_ICOS CLI Command Reference 3.3.2_修正版A.pdf`（28 页，中文）
+> 版式模板：`RTL软件CLI说明.pdf`（1,321 页，英文 ICOS Software User Manual / CLI Command Reference 3.3.1）
+> **当前交付稿：`RTL9301_ICOS-CLI-Command-Reference-3.3.2-RevA-EN.pdf` ＋ `.docx`**
+> 逐条说明：`CLI_EN_交付说明_ICOS-CLI-Command-Reference-3.3.2-RevA.md`
+
+要求是"内容按精简修正版、**格式保留旧版的样子**、Word 和 PDF 都要"。做法是：先把旧版 1,321 页 PDF **实测**成一份版式规格（`tools/cli_en/model.py`：页面、版心、页眉页脚、字号字色、表格边框、Format/Mode/Default 的 x 坐标、蓝条与字形间距等），再用这份规格分别驱动 reportlab（PDF）与 python-docx（Word）渲染同一份内容模型 —— 所以两种格式的版式、目录、书签、页码是**同源一致**的。
+
+| 文件 | 说明 |
+|---|---|
+| **`RTL9301_ICOS-CLI-Command-Reference-3.3.2-RevA-EN.pdf`** | **✅ 版式件**：55 页、141 条书签、9 张表、117 条命令、18 组字母索引；页面家具（页眉横线 y49、页脚横线 y725.8、无页码）与旧版逐项一致 |
+| **`RTL9301_ICOS-CLI-Command-Reference-3.3.2-RevA-EN.docx`** | **✅ 可编辑件**：14 个 Word 分节、每节独立跑题页眉、264 个 PAGEREF 域（目录 + 命令索引）、`<w:updateFields>` 已置位 |
+| `CLI_EN_交付说明_ICOS-CLI-Command-Reference-3.3.2-RevA.md` | 交付说明：四项已确认决策、版式复刻对照表、**源文档 7 类缺陷报告**、**12 条 `Note:` 待上板确认清单**、35 项校验结果、复现步骤 |
+| `tools/cli_en/` | 全部脚本：版式规格真源 `model.py`、内容 `content_a–f.py`、装配器 `content.py`、`build_pdf.py`、`build_docx.py`、`qa_cli.py`、`logs/`（构建日志 + 校验报告 + 锚点页码表） |
+
+## 结果
+
+| 项目 | 内容源 | 交付稿 |
+|---|---|---|
+| Format / Mode / Default 行 | 334 | **334，0 缺失**（逐字比对，占位符按固定译法归一化） |
+| Example 代码块 | 70 | **70，0 缺失** |
+| 正文汉字 | 大量 | **0**（PDF 与 DOCX 均为 0） |
+| 书签 / 目录条目 | 无 | **141**（PDF 书签、Word 导航窗格、目录三者逐项一致） |
+| 表格 | 无（散在正文） | **9 张**，题注 `Table 1..9` 连续，表头灰底行高 19.0、仅 0.24 pt 横线 |
+| 页面家具 | — | 除封面外每页都有页眉横线 + 左页眉 + 右侧跑题，跑题按节正确 |
+
+**校验：`qa_cli.py` 35 项断言，0 FAIL**（PDF 16 项 + DOCX 19 项），全部由脚本解析生成物完成。
+
+## 处理原则（沿用前几轮）
+
+- **内容以精简修正版为准**，旧版只作格式参考；技术事实（端口号、取值范围、默认值、报错串）**逐字保留**，不做"合理化"改动。
+- **源文档缺陷只报告不静默修复**：`{a|b}` 竖线丢失、标签与值错位、3 个空 Format 值、反引号跨行截断、中文占位符泄漏等 7 类，处理方式逐条写在交付说明第四节。
+- **需研发/测试拍板的一律标 `Note:`**：共 12 条（SNMP 读写权限、`storm-control`/`bandwidth-control` 单位、`dot3bt` 帮助与校验不一致、`no poe manual` 不支持、`username` 参数等），清单见交付说明第五节。
+- 四项决策（纯英文 / 保留 RTL9301 / 沿用旧版页眉字样但版本号改 3.3.2 / 附加内容全部保留并按旧版版式重排）**已事先与需求方确认**。
+
+## ⚠️ 使用提示
+
+- **PDF 是版式基准**；Word 版打开时会提示更新域，选"是"即按 Word 自己的分页重算目录与索引页码（也可 `Ctrl+A` → `F9`）。域结果里已预填 PDF 分页算出的页码，未刷新也可读。
+- 沙箱内无 Arial / Consolas 字体文件：PDF 侧用度量兼容的 Helvetica + DejaVu Sans Mono；**DOCX 侧写的就是 `Arial` / `Consolas`**，在装有 Office 的机器上正常落到真字体。
+- 沙箱内无 Word / LibreOffice，DOCX 的实际分页无法代为刷新。
