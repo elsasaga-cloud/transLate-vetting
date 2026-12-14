@@ -213,3 +213,34 @@ Word 打开 → `Ctrl+A` → `F9` → **更新整个目录**：目录条目与�
 - **PDF 是版式基准**；Word 版打开时会提示更新域，选"是"即按 Word 自己的分页重算目录与索引页码（也可 `Ctrl+A` → `F9`）。域结果里已预填 PDF 分页算出的页码，未刷新也可读。
 - 沙箱内无 Arial / Consolas 字体文件：PDF 侧用度量兼容的 Helvetica + DejaVu Sans Mono；**DOCX 侧写的就是 `Arial` / `Consolas`**，在装有 Office 的机器上正常落到真字体。
 - 沙箱内无 Word / LibreOffice，DOCX 的实际分页无法代为刷新。
+
+# OM5800 DCI-BOX DWDM System —— Product Specification 英译重排（Task 10）
+
+> 内容源：`ISEELINK-DCI5800_Product Specifications A3 261210.pdf`（72 页，实测 A4）
+> 版式模板：`OM5800 DCI-BOX DWDM SYSTEM.docx`（客户模板：页眉/页脚/LOGO/样式真源）
+> **当前交付稿：`OM5800_DCI-BOX_DWDM_Product-Specification_EN.pdf`（79 页）＋ `.docx`**
+> 逐条说明：`DCI_EN_交付说明_OM5800-Product-Specification.md`
+
+做法：`tools/dci/extract.py` 把源 PDF 逐字符重建成内容模型（`model.json`：543 块 / 40 标题 / 79 表 / 83 图 / 141 bullet），修掉源排印的 79 处丢空格与 95 处词间粘连；边框残缺而 `find_tables()` 整体漏检的 3 张表用 `get_drawings()` 自建网格重建（合并单元格记 `(rowspan, colspan)`）。同一份模型再分别驱动 reportlab 与 python-docx，**DOCX 直接以客户模板为底**（封面/Preface/符号表/Catalog 域/页眉页脚/编号定义原样沿用），故两种格式文字逐字一致、版式同源。
+
+| 文件 | 说明 |
+|---|---|
+| **`OM5800_DCI-BOX_DWDM_Product-Specification_EN.pdf`** | **✅ 版式件**：79 页、40 书签、Catalog 点线目录；模板页眉（LOGO＋slogan/公司名）页脚（Web/E-mail/VR Link＋页码）逐页齐全；表头藏青 `1F497D` |
+| **`OM5800_DCI-BOX_DWDM_Product-Specification_EN.docx`** | **✅ 可编辑件**：模板样式/numbering/页眉页脚原样；40 个大纲标题＋_Toc 书签；TOC 域 `\o "1-3"` 预填页码且 `updateFields` 置位；包内 55 个废弃媒体已清 |
+| `DCI_EN_交付说明_OM5800-Product-Specification.md` | 交付说明：四项已确认决策、版式复刻对照表、**源文缺陷报告（6 项已修＋6 类原样保留）**、19 项校验、复现步骤 |
+| `tools/dci/` | `extract.py`（模型提取）、`build_pdf.py`、`build_docx.py`、`qa_dci.py`（19 项断言 **0 FAIL**，含对源 PDF 逐行完整性审计 **0 未覆盖**） |
+
+## 结果
+
+| 项目 | 内容源 | 交付稿 |
+|---|---|---|
+| 标题 / 表 / 图 / bullet | 40 / 79 / 83 / 141 | **40 / 79(+3 并排与符号表) / 83(+4 符号图) / 141，0 缺失** |
+| 源文行覆盖 | 72 页 | **0 条未覆盖**（逐行归一化比对） |
+| 品牌残留 | ISEELINK / DCI5800 / 中文图注 | **0**（PDF 与 DOCX 均无 ISEELINK、DCI5800、CJK） |
+| 源文缺陷 | 编号重复、图注错位、拼写、丢空格 | 6 项修复并说明；`VOA Setprecision`、`Typ` 表头、`±(3.125n-9)`、p66 语序、p72 挤格等 **6 类原样保留仅报告** |
+
+## ⚠️ 使用提示
+
+- Word 打开提示更新域时选"是"，Catalog 页码按 Word 分页重算；未刷新时为预填的 PDF 页码。
+- 四级标题（`1.3.2.1 OP1` 等）按模板 `\o "1-3"` 不进 Catalog，但进书签/导航窗格。
+- 沙箱无 Arial Narrow：PDF 用 DejaVu Sans 替代，**DOCX 写的就是模板实测的 Arial Narrow**，装机环境正常落真字体。
