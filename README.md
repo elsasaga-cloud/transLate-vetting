@@ -228,7 +228,7 @@ Word 打开 → `Ctrl+A` → `F9` → **更新整个目录**：目录条目与�
 | **`OM5800_DCI-BOX_DWDM_Product-Specification_EN.pdf`** | **✅ 版式件**：79 页、40 书签、Catalog 点线目录；模板页眉（LOGO＋slogan/公司名）页脚（Web/E-mail/VR Link＋页码）逐页齐全；表头藏青 `1F497D` |
 | **`OM5800_DCI-BOX_DWDM_Product-Specification_EN.docx`** | **✅ 可编辑件**：模板样式/numbering/页眉页脚原样；40 个大纲标题＋_Toc 书签；TOC 域 `\o "1-3"` 预填页码且 `updateFields` 置位；包内 55 个废弃媒体已清 |
 | `DCI_EN_交付说明_OM5800-Product-Specification.md` | 交付说明：四项已确认决策、版式复刻对照表、**源文缺陷报告（6 项已修＋6 类原样保留）**、19 项校验、复现步骤 |
-| `tools/dci/` | `extract.py`（模型提取）、`build_pdf.py`、`build_docx.py`、`qa_dci.py`（19 项断言 **0 FAIL**，含对源 PDF 逐行完整性审计 **0 未覆盖**） |
+| `tools/dci/` | `extract.py`（模型提取）、`fix_images.py`（位图修复）、`build_pdf.py`、`build_docx.py`、`qa_dci.py`（21 项断言 **0 FAIL**，含对源 PDF 逐行完整性审计 **0 未覆盖** ＋ 位图品牌 2 项） |
 
 ## 结果
 
@@ -236,7 +236,7 @@ Word 打开 → `Ctrl+A` → `F9` → **更新整个目录**：目录条目与�
 |---|---|---|
 | 标题 / 表 / 图 / bullet | 40 / 79 / 83 / 141 | **40 / 79(+3 并排与符号表) / 83(+4 符号图) / 141，0 缺失** |
 | 源文行覆盖 | 72 页 | **0 条未覆盖**（逐行归一化比对） |
-| 品牌残留 | ISEELINK / DCI5800 / 中文图注 | **0**（PDF 与 DOCX 均无 ISEELINK、DCI5800、CJK） |
+| 品牌残留 | ISEELINK / DCI5800 / 中文图注 | **0**（文本层 0 命中；位图层 83 张逐张审计，x141 "Iseelink 光派通信" 标牌抹除、x699 图内中文改英文） |
 | 源文缺陷 | 编号重复、图注错位、拼写、丢空格 | 6 项修复并说明；`VOA Setprecision`、`Typ` 表头、`±(3.125n-9)`、p66 语序、p72 挤格等 **6 类原样保留仅报告** |
 
 ## ⚠️ 使用提示

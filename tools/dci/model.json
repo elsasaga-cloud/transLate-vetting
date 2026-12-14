@@ -1,0 +1,12335 @@
+{
+ "blocks": [
+  {
+   "k": "h",
+   "level": 1,
+   "num": "1",
+   "text": "OM5800 Product Specification",
+   "page": 4
+  },
+  {
+   "k": "h",
+   "level": 2,
+   "num": "1.1",
+   "text": "Product Overview",
+   "page": 4
+  },
+  {
+   "k": "p",
+   "text": "OM5800 is an industry-leading innovative DCI OTN transmission platform launched by Olycom.",
+   "page": 4
+  },
+  {
+   "k": "p",
+   "text": "OM5800 has the characteristics of small size, large capacity service access, long distance transmission, Web GUI simple and convenient operation and management, reliable operation and energy saving and emission reduction, which effectively meets the needs of long-distance and large bandwidth user data center interconnection transmission.",
+   "page": 4
+  },
+  {
+   "k": "p",
+   "text": "The OM5800 features a modular design that enables both optical-electrical decoupling for cost reduction and integrated management within the same chassis. With SDN capabilities, it creates an intelligent and open network architecture. The system supports the YANG model interface based on the NetConf/YANG protocol, while also offering multiple management methods including Web GUI, CLI, NetConf, and SNMP for streamlined operations.",
+   "page": 4
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 4
+  },
+  {
+   "k": "img",
+   "file": "x141.png",
+   "w": 232.8,
+   "h": 77.9,
+   "x": 42,
+   "page": 4
+  },
+  {
+   "k": "cap",
+   "text": "OM5800-1U Front",
+   "x": 103.7,
+   "page": 4
+  },
+  {
+   "k": "img",
+   "file": "x138.png",
+   "w": 218.8,
+   "h": 53.6,
+   "x": 326,
+   "page": 4
+  },
+  {
+   "k": "cap",
+   "text": "OM5800-1U Rear",
+   "x": 375.5,
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Standard 1U, 19\", 4 slots",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Dual power supply AC/DC optional",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Multiple service card hybrid insertion",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Support 10G/100G/200G hybrid transmission",
+   "page": 4
+  },
+  {
+   "k": "img",
+   "file": "x160.png",
+   "w": 228.5,
+   "h": 86.3,
+   "x": 40,
+   "page": 4
+  },
+  {
+   "k": "cap",
+   "text": "OM5800-2U Front",
+   "x": 108.8,
+   "page": 4
+  },
+  {
+   "k": "img",
+   "file": "x139.png",
+   "w": 222.4,
+   "h": 81.5,
+   "x": 323,
+   "page": 4
+  },
+  {
+   "k": "cap",
+   "text": "OM5800-2U Rear",
+   "x": 364.9,
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Standard 2U, 19\", 8 slots",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Dual power supply AC/DC optional",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Multiple service card hybrid insertion",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Support 10G/100G/200G/400G hybrid transmission",
+   "page": 4
+  },
+  {
+   "k": "bul",
+   "text": "Support Dual-Master",
+   "page": 4
+  },
+  {
+   "k": "sub",
+   "text": "Ultra-high integration:",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "1U&2U Chassis,2U supports 4*1.6T service slots, 1U supports 2*1.6T service slots; service card is compatible;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Client side:",
+   "page": 5
+  },
+  {
+   "k": "p",
+   "text": "Supports GE/10GE/10G WAN/STM64/OTU2/100GE/OTU4/400GE etc (see the details of the card for details);",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Line side:",
+   "page": 5
+  },
+  {
+   "k": "p",
+   "text": "Supports 100G/200G/400G/800Gbps per wave;",
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "Ultra large capacity:",
+   "page": 5
+  },
+  {
+   "k": "p",
+   "text": "A single chassis can carry up to 6.4T service capacity, reaching the industry-leading level",
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "Extreme simplicity operations:",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Flexible definition, web GUI intelligent maintenance, improve the operability of remote operation and maintenance;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Supports remote network port and serial port access, and supports remote cold and hot restart;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Extreme simplicity operations:",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Support remote upgrade of chassis and card, remote configuration import, and remote log download;",
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "White box design:",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Support for NetConf protocols based on Yang model, Web GUI/CLI/SNMP;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Wait for the open management interface, support Open API, and realize management decoupling;",
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "Suitable for data center and machine room environment:",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Support hot plugging of service/main controller/Ethernet interface/fan/power card;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "The whole machine has forward air/after air design, with strong heat dissipation capacity;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Master 1+1 backup, support for Gigabit Ethernet management, support for OSPF networking;",
+   "page": 5
+  },
+  {
+   "k": "bul",
+   "text": "Compatible with AC/HVDC/-48V power supply for data center applications.",
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "Frame Partition",
+   "page": 5
+  },
+  {
+   "k": "p",
+   "text": "19-inch 1U chassis",
+   "page": 5
+  },
+  {
+   "k": "img",
+   "file": "x170.png",
+   "w": 276.6,
+   "h": 139.9,
+   "x": 143,
+   "page": 5
+  },
+  {
+   "k": "sub",
+   "text": "Slot Description",
+   "page": 6
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Machine Frame"
+     ],
+     [
+      "Composition"
+     ],
+     [
+      "Slot"
+     ]
+    ],
+    [
+     [
+      "Machine Frame"
+     ],
+     [
+      "4 General-purpose service card slots"
+     ],
+     [
+      "1~4"
+     ]
+    ],
+    [
+     [],
+     [
+      "1 Exclusive Slots For Master control card"
+     ],
+     [
+      "43"
+     ]
+    ],
+    [
+     [],
+     [
+      "2 Dedicated Power supply slots"
+     ],
+     [
+      "44~45"
+     ]
+    ],
+    [
+     [],
+     [
+      "2 Dedicated Fan card slots"
+     ],
+     [
+      "46~47"
+     ]
+    ]
+   ],
+   "page": 6,
+   "grid": [
+    125.5,
+    221.5,
+    125.8
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Frame Partition",
+   "page": 6
+  },
+  {
+   "k": "p",
+   "text": "19-inch 2U chassis",
+   "page": 6
+  },
+  {
+   "k": "img",
+   "file": "x207.png",
+   "w": 286.7,
+   "h": 218.4,
+   "x": 143,
+   "page": 6
+  },
+  {
+   "k": "sub",
+   "text": "Slot Description",
+   "page": 6
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Machine Frame"
+     ],
+     [
+      "Composition"
+     ],
+     [
+      "Slot"
+     ]
+    ],
+    [
+     [
+      "Machine Frame"
+     ],
+     [
+      "8 General-purpose service card slots"
+     ],
+     [
+      "1~8"
+     ]
+    ],
+    [
+     [],
+     [
+      "2 Exclusive Slots For Master control card"
+     ],
+     [
+      "51~52"
+     ]
+    ],
+    [
+     [],
+     [
+      "1 Ethernet Interface card"
+     ],
+     [
+      "53"
+     ]
+    ],
+    [
+     [],
+     [
+      "2 Dedicated Power supply slots"
+     ],
+     [
+      "54~55"
+     ]
+    ],
+    [
+     [],
+     [
+      "3 Dedicated Fan card slots"
+     ],
+     [
+      "56~58"
+     ]
+    ]
+   ],
+   "page": 6,
+   "grid": [
+    125.5,
+    204.3,
+    142.9
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 6
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project Name"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Transmission Capacity"
+     ],
+     [
+      "96*200Gbps /60*400Gbps"
+     ]
+    ],
+    [
+     [
+      "Network Management Unit"
+     ],
+     [
+      "2U Chassis: dual master 1+1 backup protection",
+      "1U Chassis: single master",
+      "Management port: 2* RJ45 Gigabit Ethernet electrical port, 2*SFP",
+      "Gigabit Ethernet optical port,1*Type-C USB Console Port"
+     ]
+    ]
+   ],
+   "page": 6,
+   "grid": [
+    149.2,
+    323.6
+   ]
+  },
+  {
+   "k": "bul",
+   "text": "MUX ports: 2*Mux and Demux Device Management Port",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "Supports NetConf/yang network management",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "Supports CLI/ SNMP/WebGUI network management",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "100G TMUX supports 10*10G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "200G TMUX supports dual 2*100G to 1*200G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "200G TMUX supports 20*10G to 1*200G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "200G TMUX supports 10*10G + 1*100G or 2*100G to 1*200G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "400G TMUX supports 4*100G to 1*400G services (1+1 protection) services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "400G TMUX supports 2*400G to 2*400G services",
+   "page": 7
+  },
+  {
+   "k": "p",
+   "text": "Electrical Layer Card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "400G TMUX supports 1*400G to 1*400G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "400G TMUX supports 4*100G to 2*400G (1+1 protection) services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "800G TMUX supports 2*400G to 1*800G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "800G TMUX supports 8*100G to 1*800G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "800G TMUX supports 4*100G + 1*400G to 1*800G services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "800G TMUX supports dual 2*400G to 2*800G (1+1 protection) services",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "BA card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OP1 card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "LA card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OP1T card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "PA card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OP2 card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "32*32OXC",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OMD08 card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OCM card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OMD48 card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "Optical Layer Card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "PTM card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OMD96 card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OTDR card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "TFF card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "OSC card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "WSS209A card",
+   "page": 7
+  },
+  {
+   "k": "bul",
+   "text": "WSS220B card",
+   "page": 7
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Size"
+     ],
+     [
+      "1U Service Card"
+     ],
+     [
+      "432 mm (W) * 262 mm (D) * 40 mm (H)"
+     ]
+    ],
+    [
+     [],
+     [
+      "1/2 Service Card"
+     ],
+     [
+      "214 mm (W) * 262 mm (D) * 40 mm (H)"
+     ]
+    ],
+    [
+     [],
+     [
+      "1/4 Service Card"
+     ],
+     [
+      "107 mm (W) * 262 mm (D) * 40 mm (H)"
+     ]
+    ],
+    [
+     [],
+     [
+      "2U Chassis"
+     ],
+     [
+      "Supports 8*1/4 slots or 4*1/2 slots 442mm (W) *485mm (D) * 88mm (H)"
+     ]
+    ],
+    [
+     [],
+     [
+      "1U Chassis"
+     ],
+     [
+      "Supports 4*1/4 slots or 2*1/2 slots 442mm (W) * 485mm (D) * 44mm (H)"
+     ]
+    ],
+    [
+     [
+      "Environment"
+     ],
+     [
+      "Working Temperature"
+     ],
+     [
+      "-5℃~ 45℃"
+     ]
+    ],
+    [
+     [],
+     [
+      "Storage Temperature"
+     ],
+     [
+      "-40℃~ 80℃"
+     ]
+    ],
+    [
+     [],
+     [
+      "Humidity"
+     ],
+     [
+      "5% ~ 95% no condensation"
+     ]
+    ],
+    [
+     [
+      "Power Source"
+     ],
+     [],
+     [
+      "Dual power 1+1 backup: AC220V/high voltage DC/-48V optional"
+     ]
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [],
+     [
+      "2U <1300W; 1U <800W (based on full layer power/fan at full speed)"
+     ]
+    ]
+   ],
+   "page": 7,
+   "grid": [
+    58.9,
+    92.2,
+    324.3
+   ],
+   "spans": [
+    [
+     [
+      5,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "rebuilt": true
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.1",
+   "text": "1U Chassis NMU Card",
+   "page": 8
+  },
+  {
+   "k": "img",
+   "file": "x244.png",
+   "w": 266.0,
+   "h": 117.7,
+   "x": 244,
+   "page": 8
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 8
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 8
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 43 slot"
+     ]
+    ],
+    [
+     [
+      "Hot-plug"
+     ],
+     [
+      "Support hot-swapping of primary and primary controller without affecting services"
+     ]
+    ],
+    [
+     [
+      "Alarm and Performance Monitoring"
+     ],
+     [
+      "It provides performance monitoring, single card alarm and performance event reporting."
+     ]
+    ]
+   ],
+   "page": 8,
+   "grid": [
+    124.5,
+    346.2
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 8
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally.",
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "PROG (Single-card Software Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device software is loading normally and software initialization is complete.",
+      "A rapidly flashing green light indicates that the device is loading software into the FLASH or FPGA.",
+      "A slow flashing green light indicates that the device's card software is initializing and is in the BIOS boot phase.",
+      "A solid red light indicates that the software loading in the device's FLASH memory has failed or initialization was unsuccessful."
+     ]
+    ],
+    [
+     [
+      "SYNG (Clock Synchronization Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is synchronized correctly. The clock is operating in tracking mode (tracking an external source) or free oscillation mode (no external source configured).",
+      "A solid red light indicates that the device has lost synchronization or is malfunctioning. An external clock source has been configured, but all external sources have been lost, causing the clock to enter hold mode or oscillate freely."
+     ]
+    ],
+    [
+     [
+      "RUN (Single Disk Operation Indicator light)"
+     ],
+     [
+      "The light flashes, indicating normal single-disk operation; the light goes out, indicating a malfunction."
+     ]
+    ]
+   ],
+   "page": 8,
+   "grid": [
+    124.5,
+    346.2
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "ALM (Single card Fault Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally.",
+      "A solid red light indicates an emergency alarm on the device.",
+      "A solid yellow light indicates a minor alarm in the device.",
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Business Light)"
+     ],
+     [
+      "A solid green light indicates that the device's service configuration is normal and there are no alarms, indicating that it is in good working order.",
+      "A solid red light indicates an urgent alarm in the device's operations (such as signal loss, frame loss, etc.).",
+      "A solid yellow light indicates a minor alarm or a remote alarm in the device's operation."
+     ]
+    ]
+   ],
+   "page": 9,
+   "grid": [
+    125.1,
+    344.4
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Interface Definition",
+   "page": 9
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Interface"
+     ],
+     [
+      "Name"
+     ],
+     [
+      "Type Function"
+     ]
+    ],
+    [
+     [
+      "Type-C Interface"
+     ],
+     [
+      "SRV"
+     ],
+     [
+      "Service card debugging port"
+     ]
+    ],
+    [
+     [],
+     [
+      "NMU"
+     ],
+     [
+      "Main control card debugging port"
+     ]
+    ],
+    [
+     [],
+     [
+      "OTG"
+     ],
+     [
+      "Programming port"
+     ]
+    ],
+    [
+     [
+      "SD Slot"
+     ],
+     [
+      "SD"
+     ],
+     [
+      "Insert SD card"
+     ]
+    ],
+    [
+     [
+      "RST Button"
+     ],
+     [
+      "RST"
+     ],
+     [
+      "Reset button"
+     ]
+    ],
+    [
+     [
+      "SFP Optical Port"
+     ],
+     [
+      "SFP1"
+     ],
+     [
+      "Access to the optical fiber transmission cable enables the aggregation of branch node network management information to the network management center. Dual optical ports enable transmission in two directions and provide 1+1 protection."
+     ]
+    ],
+    [
+     [],
+     [
+      "SFP2"
+     ],
+     []
+    ],
+    [
+     [
+      "Ethernet Port"
+     ],
+     [
+      "ETH1"
+     ],
+     [
+      "Connected to the network management computer via a network cable, the network management system manages two network interfaces, enabling cascaded management of multiple network elements and simultaneous transmission of network management information."
+     ]
+    ],
+    [
+     [],
+     [
+      "ETH2"
+     ],
+     []
+    ],
+    [
+     [
+      "MUX Interface"
+     ],
+     [
+      "MUX1"
+     ],
+     [
+      "The network management information is transmitted by connecting an external AAWG OMD48/OMD96 device via a network cable."
+     ]
+    ],
+    [
+     [],
+     [
+      "MUX2"
+     ],
+     []
+    ]
+   ],
+   "page": 9,
+   "grid": [
+    106.4,
+    72.5,
+    290.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.2",
+   "text": "1U Chassis FAN Card",
+   "page": 9
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 10
+  },
+  {
+   "k": "img",
+   "file": "x260.png",
+   "w": 249.6,
+   "h": 101.0,
+   "x": 163,
+   "page": 10
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 10
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 46/47 slot"
+     ]
+    ],
+    [
+     [
+      "Temperature Monitoring"
+     ],
+     [
+      "Temperature of the air outlet can be collected in real time"
+     ]
+    ],
+    [
+     [
+      "Automatic Speed Regulation"
+     ],
+     [
+      "The fan automatically adjusts its speed based on critical chip temperatures and module temperatures reported by the business card to ensure normal card operation. In case of communication loss, the fan is set to maximum speed."
+     ]
+    ],
+    [
+     [
+      "Manual Speed Adjustment"
+     ],
+     [
+      "Support manual speed adjustment for different gear levels using various duty cycles"
+     ]
+    ],
+    [
+     [
+      "Status Indication"
+     ],
+     [
+      "The fan panel displays a status indicator light. A green light on continuously indicates normal operation, while a red light on continuously indicates a fault."
+     ]
+    ],
+    [
+     [
+      "Electronic Tags"
+     ],
+     [
+      "The host reads and loads the electronic tag of the fan module via the I2C bus. The tag records the production date, PN/SN, and runtime (calculated from the moment the card is powered on)."
+     ]
+    ],
+    [
+     [
+      "Alarm Detection"
+     ],
+     [
+      "Supports alarm reporting for communication loss, fan failure, abnormal speed, and single fan stall."
+     ]
+    ],
+    [
+     [
+      "Fan Redundancy"
+     ],
+     [
+      "The fan card supports N:1 redundancy, enabling the system to operate continuously for up to 96 hours under normal temperature conditions when one fan card fails."
+     ]
+    ],
+    [
+     [
+      "Hot-plug"
+     ],
+     [
+      "Support"
+     ]
+    ]
+   ],
+   "page": 10,
+   "grid": [
+    129.5,
+    343.8
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 10
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Functional Description"
+     ]
+    ],
+    [
+     [
+      "STAT (card Status Indicator)"
+     ],
+     [
+      "The green light stays on, indicating the device is powered on and in normal status."
+     ]
+    ],
+    [
+     [],
+     [
+      "Red always on indicates an emergency alarm"
+     ]
+    ],
+    [
+     [],
+     [
+      "The light is off, indicating the device is not powered on or is not functioning properly."
+     ]
+    ]
+   ],
+   "page": 10,
+   "grid": [
+    100.7,
+    372.5
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.3",
+   "text": "2U Chassis NMU Card",
+   "page": 10
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 11
+  },
+  {
+   "k": "img",
+   "file": "x269.png",
+   "w": 168.0,
+   "h": 125.5,
+   "x": 198,
+   "page": 11
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 11
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 51/52 slot"
+     ]
+    ],
+    [
+     [
+      "1+1 Redundancy"
+     ],
+     [
+      "Dual master control configuration. The device continues to function normally even if the primary master control fails."
+     ]
+    ],
+    [
+     [
+      "Hot-plug"
+     ],
+     [
+      "Support hot-swapping of primary and primary controller without affecting services."
+     ]
+    ],
+    [
+     [
+      "Alarm and Performance Monitoring"
+     ],
+     [
+      "It provides performance monitoring, single card alarm and performance event reporting."
+     ]
+    ]
+   ],
+   "page": 11,
+   "grid": [
+    153.8,
+    320.2
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 11
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally.",
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "PROG (Single-card Software Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device software is loading normally and software initialization is complete.",
+      "A rapidly flashing green light indicates that the device is loading software into the FLASH or FPGA.",
+      "A slow flashing green light indicates that the device's card software is initializing and is in the BIOS boot phase.",
+      "A solid red light indicates that the software loading in the device's FLASH memory has failed or initialization was unsuccessful."
+     ]
+    ],
+    [
+     [
+      "SYNG (Clock Synchronization Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is synchronized correctly. The clock is operating in tracking mode (tracking an external source) or free oscillation mode (no external source configured).",
+      "A solid red light indicates that the device has lost synchronization or is malfunctioning. An external clock source has been configured, but all external sources have been lost, causing the clock to enter hold mode or oscillate freely."
+     ]
+    ]
+   ],
+   "page": 11,
+   "grid": [
+    163.8,
+    310.2
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "ALM (Single card Fault Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally.",
+      "A solid red light indicates an emergency alarm on the device.",
+      "A solid yellow light indicates a minor alarm in the device.",
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "RUN (Single Disk Operation Indicator Light)"
+     ],
+     [
+      "The light flashes, indicating normal single-disk operation; the light goes out, indicating a malfunction."
+     ]
+    ],
+    [
+     [
+      "SRV (Business Light)"
+     ],
+     [
+      "A solid green light indicates that the device's service configuration is normal and there are no alarms, indicating that it is in good working order.",
+      "A solid red light indicates an urgent alarm in the device's operations (such as signal loss, frame loss, etc.).",
+      "A solid yellow light indicates a minor alarm or a remote alarm in the device's operation."
+     ]
+    ],
+    [
+     [
+      "ACT (Main And Backup Card Working Indicator lights)"
+     ],
+     [
+      "When the light is on, the system is operating on the main control card; when the light is off, the system is operating on its backup card."
+     ]
+    ]
+   ],
+   "page": 12,
+   "grid": [
+    163.1,
+    308.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.4",
+   "text": "2U Chassis FAN Card",
+   "page": 12
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 12
+  },
+  {
+   "k": "img",
+   "file": "x277.png",
+   "w": 216.8,
+   "h": 126.5,
+   "x": 187,
+   "page": 12
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 12
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 56/57/58 slot"
+     ]
+    ],
+    [
+     [
+      "Temperature Monitoring"
+     ],
+     [
+      "It can collect the air outlet temperature in real time."
+     ]
+    ],
+    [
+     [
+      "Manual Speed Adjustment"
+     ],
+     [
+      "It supports manual speed adjustment according to different duty cycles."
+     ]
+    ],
+    [
+     [
+      "Status Indicator"
+     ],
+     [
+      "The fan card has a status indicator light. A solid green light indicates the fan is working properly, while a solid red light indicates a fan malfunction."
+     ]
+    ],
+    [
+     [
+      "Electronic Tags"
+     ],
+     [
+      "The host computer reads and loads the electronic tag of the fan module via the I2C bus. The electronic tag records the production date, PN/SN, and running time (calculated from the start of operation after the card is powered on)."
+     ]
+    ]
+   ],
+   "page": 12,
+   "grid": [
+    131.3,
+    340.5
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Alarm Detection"
+     ],
+     [
+      "Supports reporting of alarms for communication loss, fan failure, abnormal fan speed, and single fan stall."
+     ]
+    ],
+    [
+     [
+      "Fan Redundancy"
+     ],
+     [
+      "The fan card supports N:1 backup, meaning that even if one fan card fails, the system can continue to operate continuously for no more than 96 hours at normal temperature."
+     ]
+    ],
+    [
+     [
+      "Hot-swap"
+     ],
+     [
+      "Support"
+     ]
+    ]
+   ],
+   "page": 13,
+   "grid": [
+    131.4,
+    339.5
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 13
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ]
+   ],
+   "page": 13,
+   "grid": [
+    131.4,
+    339.5
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.5",
+   "text": "2U Chassis Ethernet Interface Card",
+   "page": 13
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 13
+  },
+  {
+   "k": "img",
+   "file": "x286.png",
+   "w": 152.5,
+   "h": 151.1,
+   "x": 206,
+   "page": 13
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 13
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 53 slot"
+     ]
+    ],
+    [
+     [
+      "Dual Master Control Automatic Switching"
+     ],
+     [
+      "Intelligent scheduling (automatic switchover from abnormal master controller to normal master controller)"
+     ]
+    ],
+    [
+     [
+      "Manual Switching"
+     ],
+     [
+      "The web version supports manual switching."
+     ]
+    ],
+    [
+     [
+      "Internet Access"
+     ],
+     [
+      "Two optical and two electrical ports, supporting 100Mbps and 1000Mbps speeds."
+     ]
+    ],
+    [
+     [
+      "MUX Features"
+     ],
+     [
+      "Supports dual MUX ports, RJ45 interface (I2C protocol)"
+     ]
+    ]
+   ],
+   "page": 13,
+   "grid": [
+    172.4,
+    298.5
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Interface definition",
+   "page": 14
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Interface"
+     ],
+     [
+      "Name"
+     ],
+     [
+      "Type Function"
+     ]
+    ],
+    [
+     [
+      "SFP Optical Port"
+     ],
+     [
+      "SFP1"
+     ],
+     [
+      "Access to the optical fiber transmission cable enables the aggregation of branch node network management information to the network management center. Dual optical ports enable transmission in two directions and provide 1+1 protection."
+     ]
+    ],
+    [
+     [],
+     [
+      "SFP2"
+     ],
+     []
+    ],
+    [
+     [
+      "DETACH Button"
+     ],
+     [
+      "DETACH"
+     ],
+     [
+      "Long press: Switch working mode (5 seconds or more); short press: Switch primary/backup NMU card (1 second)."
+     ]
+    ],
+    [
+     [
+      "Ethernet Electrical Port"
+     ],
+     [
+      "ETH1"
+     ],
+     [
+      "Connected to the network management computer via a network cable, the network management system manages two network interfaces, enabling cascaded management of multiple network elements and simultaneous transmission of network management information."
+     ]
+    ],
+    [
+     [],
+     [
+      "ETH2"
+     ],
+     []
+    ],
+    [
+     [
+      "MUX Interface"
+     ],
+     [
+      "MUX1"
+     ],
+     [
+      "The network management information is transmitted by connecting an external mux and demux device via a straight-through network cable."
+     ]
+    ],
+    [
+     [],
+     [
+      "MUX2"
+     ],
+     []
+    ]
+   ],
+   "page": 14,
+   "grid": [
+    126.7,
+    85.0,
+    257.2
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 14
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (card Operating status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SFP1 (Optical Port 1 Indicator Light)"
+     ],
+     [
+      "Green light: Data connection is normal; Red light: Data connection is abnormal; Off: No optical module."
+     ]
+    ],
+    [
+     [
+      "SFP2 (Optical Port 2 Indicator Light)"
+     ],
+     [
+      "Green light: Data connection is normal; Red light: Data connection is abnormal; Off: No optical module."
+     ]
+    ],
+    [
+     [
+      "AUTO"
+     ],
+     [
+      "On: In automatic mode; off: In manual mode."
+     ]
+    ]
+   ],
+   "page": 14,
+   "grid": [
+    102.5,
+    366.5
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.1.6",
+   "text": "POWER Card",
+   "page": 15
+  },
+  {
+   "k": "p",
+   "text": "The device employs a standard CRPS (Common Redundant Power Supply) configuration, where a single independent power supply unit suffices for normal operation, with load balancing when dual power supplies are used. The power supply unit (PSU) is available in two models:",
+   "page": 15
+  },
+  {
+   "k": "bul",
+   "text": "PSU-AC/HDC (Supports 220V AC and 240V HDC)",
+   "page": 15
+  },
+  {
+   "k": "bul",
+   "text": "PSU-LDC (Supports -48V DC)",
+   "page": 15
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 15
+  },
+  {
+   "k": "img",
+   "file": "x301.png",
+   "w": 150.0,
+   "h": 113.9,
+   "x": 206,
+   "page": 15
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 15
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "Shown in name 44/45/54/55 slot"
+     ]
+    ],
+    [
+     [
+      "Input Voltage"
+     ],
+     [
+      "PSU-AC/HVDC: Rated AC 220V, voltage range 198-242V (45Hz~65Hz) and rated HVDC 240V, voltage range 192~288V PSU-LDC: Rated DC-48V/-60V, voltage range-40 to-72V"
+     ]
+    ],
+    [
+     [
+      "1+1 Backup"
+     ],
+     [
+      "The device continues to function normally even after a single PSU fails."
+     ]
+    ],
+    [
+     [
+      "Temperature Monitoring"
+     ],
+     [
+      "Can collect the ambient temperature of the power card in real time"
+     ]
+    ],
+    [
+     [
+      "Overheat Protection"
+     ],
+     [
+      "When the power module temperature exceeds the set threshold, it enters protection mode, cuts off power supply, and triggers an overheating alarm to prompt cooling measures. Once the temperature drops, the module automatically resumes normal operation."
+     ]
+    ],
+    [
+     [
+      "Status Indication"
+     ],
+     [
+      "The power card has a status indicator light. A green light on indicates normal operation, while an orange light on indicates a fault."
+     ]
+    ],
+    [
+     [
+      "Power Plug and Power Cord"
+     ],
+     [
+      "AC220V and HVDC240V support optional IEC and China national standard plug power cords, the equipment needs to be equipped with a 10A standard power cord, and DC-48V requires power cables of no less than 10 mm²."
+     ]
+    ],
+    [
+     [
+      "Power Status"
+     ],
+     [
+      "Supports power supply monitoring in on, normal, and abnormal states"
+     ]
+    ],
+    [
+     [
+      "Overvoltage and Undervoltage Protection"
+     ],
+     [
+      "The protected state is characterized by output power shutdown and power supply interruption, with automatic power restoration capability."
+     ]
+    ],
+    [
+     [
+      "Real Time Power Query"
+     ],
+     [
+      "Supports querying real-time data such as current input and output voltage/current, with power accuracy ≤±4%"
+     ]
+    ],
+    [
+     [
+      "Mixed Configuration (optional)"
+     ],
+     [
+      "Supports hybrid configurations of PSU-AC/HDC and PSU-LDC"
+     ]
+    ]
+   ],
+   "page": 15,
+   "grid": [
+    130.8,
+    342.8
+   ]
+  },
+  {
+   "k": "h",
+   "level": 2,
+   "num": "1.2",
+   "text": "Electrical Layer Cards",
+   "page": 16
+  },
+  {
+   "k": "p",
+   "text": "The OM5800 Electrical Layer Service Cards have the following models, as shown in table.",
+   "page": 16
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Card Classification"
+     ],
+     [
+      "Card Type"
+     ],
+     [
+      "Product Description"
+     ]
+    ],
+    [
+     [
+      "Electrical Layer Service Cards"
+     ],
+     [
+      "M10S1"
+     ],
+     [
+      "100G Muxponder Card: 10*10GE SFP+ client to 1*100G QSFP28 line mode 10*GE SFP client to 1*10G SFP+ line mode 10*STM64 SFP+ client to 1*100G QSFP28 line mod 10*FC800 SFP+ client to 1*100G QSFP28 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "M20D1"
+     ],
+     [
+      "200G Muxponder Card: 20*10GE SFP+ client to 1*200G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "M20D1E"
+     ],
+     [
+      "200G Muxponder Card: 20*10GE SFP+ client to 1*200G CFP2 line mode 20*GE SFP client to 1*200G CFP2 line mode 20*STM64 SFP+ client to 1*200G CFP2 line mode 8*25GE SFP28 client to 1*200G CFP2 line mode 4*FC32 SFP28 client to 1*200G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "M2H10D1"
+     ],
+     [
+      "200G Muxponder Card: 1*100G QSFP28 + 10*10G SFP client to 1*200G CFP2 line mode 2*40G QSFP + 10*10G SFP client to 1*200G CFP2 line mode 2*100G QSFP28 client to 1*200G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4Q1"
+     ],
+     [
+      "400G Muxponder Card: 4*100GE client to 1*400Gbps line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4Q1E"
+     ],
+     [
+      "400G Muxponder Card: 4*100GE QSFP28 client to 1*400G CFP2 line mode 4*100G QSFP28 client to 1*400G CFP2 line mode 4*OTU4 QSFP28 client to 1*400G CFP2 line mode 1*400GE QSFP-DD client to 1*400G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4Q1ED"
+     ],
+     [
+      "400G Muxponder Card: 4*100GE QSFP28 client to 1*400G QSFP-DD line mode 4*100G QSFP28 client to 1*400G QSFP-DD line mode"
+     ]
+    ]
+   ],
+   "page": 16,
+   "grid": [
+    81.7,
+    98.4,
+    313.7
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [],
+     [],
+     [
+      "4*OTU4 QSFP28 client to 1*400G QSFP-DD line mode 1*400G QSFP-DD client to 1*400G QSFP-DD line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4D2"
+     ],
+     [
+      "200G Transponder Card: Dual 2*100GE QSFP28 client to 1*200G CFP2 line mode Dual 2*OTU4 QSFP28 client to 1*200G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4Q2"
+     ],
+     [
+      "400G Transponder Card: 4*100GE QSFP28 client to 1*400G CFP2 line mode 4*OTU4 QSFP28 client to 1*400G CFP2r line mode Dual 1*400GE QSFP-DD client to 1*400G CFP2 line mode 1*200G CFP2 client to 1*200G CFP2 OEO repeater mode 1*100G CFP2 client to 1*100G CFP2 OEO repeater mode 1*400G CFP2 client to 1*400G CFP2 OEO repeater mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4Q4"
+     ],
+     [
+      "400G Transponder Card: Quad 1*400G QSFP-DD client to 1*400G QSFP-DD DCO line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T4E1"
+     ],
+     [
+      "4*100G QSFP28 client to 1*400G CFP2 line mode 3*100G QSFP28 +1*400G QSFP-QDD client to 1*800G CFP2 line mode 2*400G QSFP-DD client to 1*800G CFP2 line mode 1*400G QSFP-DD client to 1*400G CFP2 line mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "T8E2"
+     ],
+     [
+      "800G Transponder Card: 8*100G QSFP28 client to 1*800G CFP2 line mode 8*OTU4 QSFP28 client to 1*800G CFP2 line mode 4*100G QSFP28+1*400G QSFP112 1*800G CFP2 line mode Dual 2*400G QSFP112 client to 1*800 CFP2 line mode Dual 4*100G QSFP28 client to 1*400 CFP2 line mode 1*800G CFP2 client to 1*800G CFP2 repeater mode 1*400G CFP2 client to 1*400G CFP2 repeater mode 1*200G CFP2 client to 1*200G CFP2 repeater mode 1*100G CFP2 client to 1*100G CFP2 repeater mode"
+     ]
+    ],
+    [
+     [],
+     [
+      "M8X2 (Under development)"
+     ],
+     [
+      "10G Muxponder Card: 10G Muxponder board, 8*Anyrate to 2*10G"
+     ]
+    ]
+   ],
+   "page": 17,
+   "grid": [
+    81.7,
+    98.4,
+    313.6
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.1",
+   "text": "M10S1",
+   "page": 18
+  },
+  {
+   "k": "p",
+   "text": "The 100G Muxponder service board provides one independent 100G transmission channel and supports a line rate of 100 Gbit/s. On the client side, it supports up to 10GE/GE/STM64/FC800, while on the line side it adopts standard 100G QSFP28 pluggable optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 18
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 18
+  },
+  {
+   "k": "img",
+   "file": "x324.png",
+   "w": 265.9,
+   "h": 103.8,
+   "x": 59,
+   "page": 18
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 355.0,
+   "page": 18
+  },
+  {
+   "k": "img",
+   "file": "x323.png",
+   "w": 133.0,
+   "h": 128.4,
+   "x": 356,
+   "page": 18
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 18
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 10 pluggable SFP+ 10GE modules Supports 10 pluggable SFP+ STM64 modules Supports 10 pluggable SFP+ FC800 modules Supports 10 pluggable SFP GE modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable QSFP28 OTU4 modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "10GE /GE / STM64/FC800"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "STM64 <-> ODU2 (AMP) <-> ODU4 (GMP) STM64 <-> ODU2 (BMP) <-> ODU4 (GMP) 10GE <-> ODU2e (BMP) <-> ODU4 (GMP) FC800<-> ODU2 (GMP) <-> ODU4 (GMP) GE <-> ODU2 (GMP) <-> ODU4 (GMP)"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "100G:QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "RMON Monitoring function"
+     ],
+     [
+      "Client-side Ethernet Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports support inner-ring and outer-ring configurations."
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 18,
+   "grid": [
+    175.1,
+    298.8
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.2",
+   "text": "M20D1",
+   "page": 19
+  },
+  {
+   "k": "p",
+   "text": "The 200G TMUX service board supports 20*10G services access, while on the line side adopts standard 200G CFP2 pluggable coherent optical modules thus overcoming the challenges of high-speed transmission system on OSNR requirements, CD tolerance, PMD tolerance and nonlinear transmission physical effects.",
+   "page": 19
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 19
+  },
+  {
+   "k": "img",
+   "file": "x332.png",
+   "w": 471.7,
+   "h": 93.7,
+   "x": 62,
+   "page": 19
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 19
+  },
+  {
+   "k": "img",
+   "file": "x333.png",
+   "w": 220.6,
+   "h": 194.0,
+   "x": 62,
+   "page": 19
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 19
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2,000 km",
+   "page": 19
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM transmission over 640–2,000 km",
+   "page": 19
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 19
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/2 slots, shown in name 2/4/6/8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 20 pluggable SFP+ 10G"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 200G CFP2 DCO coherent module"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "10GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "20*10G client to 1*200G line mode: 10G<->ODU2<->ODUC2<->OTUC2"
+     ]
+    ]
+   ],
+   "page": 19,
+   "grid": [
+    179.7,
+    291.0
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "200G:16QAM / QPSK"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Support"
+     ]
+    ]
+   ],
+   "page": 20,
+   "grid": [
+    179.6,
+    291.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.3",
+   "text": "M20D1E",
+   "page": 21
+  },
+  {
+   "k": "p",
+   "text": "The 200G Muxponder service board provides one independent 200G transmission channel and supports a line rate of 200 Gbit/s. On the client side, it supports up to 20 25GE/10GE/GE/, STM64/16/4/1, OTU2/OTU1, FC32/16/8/4, while on the line side adopts standard 200G CFP2 pluggable coherent optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 21
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 21
+  },
+  {
+   "k": "img",
+   "file": "x352.png",
+   "w": 471.4,
+   "h": 93.6,
+   "x": 62,
+   "page": 21
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 21
+  },
+  {
+   "k": "img",
+   "file": "x361.png",
+   "w": 208.6,
+   "h": 187.0,
+   "x": 76,
+   "page": 21
+  },
+  {
+   "k": "img",
+   "file": "x360.png",
+   "w": 199.4,
+   "h": 177.4,
+   "x": 323,
+   "page": 21
+  },
+  {
+   "k": "p",
+   "text": "Mode 1 Mode 2",
+   "page": 21
+  },
+  {
+   "k": "img",
+   "file": "x359.png",
+   "w": 212.2,
+   "h": 167.4,
+   "x": 74,
+   "page": 21
+  },
+  {
+   "k": "p",
+   "text": "Mode 3",
+   "page": 21
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 22
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2,000 km",
+   "page": 22
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN transmission over 640–2,000 km",
+   "page": 22
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 22
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/2 slots, shown in name 2/4/6/8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 20 pluggable SFP+ 10G/STM64/OTU2 with rate-downgraded modules Supports 8 pluggable SFP28 25GE modules Supports 4 pluggable SFP28 FC32 with rate-downgraded modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 200G CFP2 DCO coherent module"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "200G: 16QAM / QPSK"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "10GE/GE, STM64/16/4/1, OTU2/OTU1, FC32/16/8/4, 25GE"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "20*10G client to 1*200G line mode: 10GE->ODU2-> ODU4->ODUC2->OTUC2 STM64->ODU2-> ODU4->ODUC2->OTUC2 OTU2-> ODU2->ODU4->ODUC2->OTUC2 8*25GE client to 1*200G line mode: 25GE -> OD Uflex -> ODU4 -> ODUC2 -> OTUC2 4*FC32 client to 1*200G line mode: FC32-> ODU Flex->ODU4->ODUC2->OTUC2"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Link Fault Pass-Through (LFP)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports support inner-ring and outer-ring configurations."
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 22,
+   "grid": [
+    139.4,
+    331.3
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.4",
+   "text": "M2H10D1",
+   "page": 23
+  },
+  {
+   "k": "p",
+   "text": "The 200G Muxponder service board provides one independent 200G transmission channel and supports a line rate of 200 Gbit/s. On the client side, it supports 100GE,100GE FlexE, OTU4,40GE,10GE, OTU2, and STM-64,10GE WAN , while on the line side it adopts standard 200G CFP2 DCO pluggable optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 23
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 23
+  },
+  {
+   "k": "img",
+   "file": "x380.png",
+   "w": 471.6,
+   "h": 93.4,
+   "x": 62,
+   "page": 23
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 23
+  },
+  {
+   "k": "img",
+   "file": "x381.png",
+   "w": 442.1,
+   "h": 211.3,
+   "x": 62,
+   "page": 23
+  },
+  {
+   "k": "img",
+   "file": "x382.png",
+   "w": 209.2,
+   "h": 197.6,
+   "x": 77,
+   "page": 23
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 23
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2,000 km",
+   "page": 23
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN/DCI transmission over 640–2,000 km",
+   "page": 23
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 24
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/2 slots, shown in name 2/4/6/8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 2 pluggable QSFP28 100G modules Supports 2 pluggable QSFP+ 40G modules Supports 10 pluggable SFP+ 10G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 200G CFP2 DCO coherent module"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "200G: 16QAM / QPSK"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE,100GE FlexE, OTU4,40GE,10GE, OTU2, and STM-64,10GE WAN"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring Function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Support"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "2*100G client to 1*200G line mode: 100G<-> ODU4<-> ODUC2<-> OTUC2 OTU4<-> ODU4<-> ODUC2<-> OTUC2 1*100G + 10*10G client to 1*200G line mode: 100G<-> ODU4<-> ODUC2<-> OTUC2 OTU4<-> ODU4<-> ODUC2<-> OTUC2 10G <->ODU2<->ODU4<-> ODUC2<-> OTUC2 STM64 <-> ODU2 <-> ODU4<-> ODUC2<-> OTUC2 OTU2 <-> ODU2<-> ODU4<-> ODUC2<-> OTUC2 2*40G + 10*10G client to 1*200G line mode: 40G<-> ODU3<-> ODU4<->ODUC2<-> OTUC2 10G <->ODU2<->ODU4<-> ODUC2<-> OTUC2 STM64 <-> ODU2 <-> ODU4<-> ODUC2<-> OTUC2 OTU2 <-> ODU2<-> ODU4<-> ODUC2<-> OTUC2"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 24,
+   "grid": [
+    139.4,
+    331.3
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.5",
+   "text": "T4Q1",
+   "page": 25
+  },
+  {
+   "k": "p",
+   "text": "The 400G Muxponder service board provides one independent 400G transmission channel and supports a line rate of 400 Gbit/s. On the client side, it supports 4 × 100GE, while on the line side it adopts standard 400G CFP2 DCO pluggable optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 25
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 25
+  },
+  {
+   "k": "img",
+   "file": "x396.png",
+   "w": 271.4,
+   "h": 106.1,
+   "x": 62,
+   "page": 25
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 360.4,
+   "page": 25
+  },
+  {
+   "k": "img",
+   "file": "x397.png",
+   "w": 170.2,
+   "h": 136.2,
+   "x": 362,
+   "page": 25
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 25
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 400G CFP2 DCO coherent module"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "4*100G client to 1*400G line mode: 100G<->ODU4<->ODUC4<->OTUC4"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G: 16QAM/QPSK"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring Function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Support"
+     ]
+    ]
+   ],
+   "page": 25,
+   "grid": [
+    181.0,
+    289.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.6",
+   "text": "T4Q1E",
+   "page": 26
+  },
+  {
+   "k": "p",
+   "text": "The 400G Muxponder service board provides one independent 400G transmission channel and supports a line rate of 400 Gbit/s. On the client side, it supports 4 × 100GE, 100GE FlexE, and OTU4, with C1 additionally supporting 400GE, while on the line side it adopts standard 400G CFP2 DCO pluggable optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 26
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 26
+  },
+  {
+   "k": "img",
+   "file": "x405.png",
+   "w": 257.3,
+   "h": 100.8,
+   "x": 169,
+   "page": 26
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 26
+  },
+  {
+   "k": "img",
+   "file": "x412.png",
+   "w": 195.7,
+   "h": 141.5,
+   "x": 59,
+   "page": 26
+  },
+  {
+   "k": "img",
+   "file": "x413.png",
+   "w": 124.9,
+   "h": 136.7,
+   "x": 380,
+   "page": 26
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 26
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 400G metro and long-haul transmission up to 640 km",
+   "page": 26
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 26
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km Mode 1 Mode 2",
+   "page": 26
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN /DCI transmission over 640–2,000 km",
+   "page": 26
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 26
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules Supports 1 pluggable QSFP-DD 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 200G/400G CFP2 DCO coherent modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE /100GE FlexE / OTU4/400GE"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G:16QAM/QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ]
+   ],
+   "page": 26,
+   "grid": [
+    179.7,
+    291.0
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "100GE->ODU4 (GMP)->ODUC4->OTUC4 100GE->ODU4 (GMP)->ODUC2->OTUC2 100GE->ODU4 (GMP)->ODUC1->OTUC1 OTU4->ODU4->ODUC4->OTUC4 OTU4->ODU4->ODUC2->OTUC2 OTU4->ODU4->ODUC1->OTUC1 400GE->ODUC4->OTUC4"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 27,
+   "grid": [
+    179.6,
+    291.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.7",
+   "text": "T4Q1ED",
+   "page": 28
+  },
+  {
+   "k": "p",
+   "text": "The 400G Muxponder service board provides one independent 400G transmission channel and supports a line rate of 400 Gbit/s. On the client side, it supports 4 × 100GE, 100GE FlexE, and OTU4, with C1 additionally supporting 400GE, while on the line side it adopts standard 400G QSFP DD DCO pluggable optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 28
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 28
+  },
+  {
+   "k": "img",
+   "file": "x427.png",
+   "w": 256.7,
+   "h": 100.0,
+   "x": 169,
+   "page": 28
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 28
+  },
+  {
+   "k": "img",
+   "file": "x434.png",
+   "w": 194.0,
+   "h": 149.2,
+   "x": 71,
+   "page": 28
+  },
+  {
+   "k": "img",
+   "file": "x435.png",
+   "w": 149.5,
+   "h": 146.4,
+   "x": 333,
+   "page": 28
+  },
+  {
+   "k": "p",
+   "text": "Mode 1 Mode 2",
+   "page": 28
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 28
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 400G metro and long-haul transmission up to 640 km",
+   "page": 28
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 28
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km",
+   "page": 28
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN /DCI transmission over 640–2,000 km",
+   "page": 28
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 28
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules Supports 1 pluggable QSFP DD 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 400G QSFP DD DCO modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE /100GE FlexE / OTU4/400GE"
+     ]
+    ]
+   ],
+   "page": 28,
+   "grid": [
+    179.7,
+    291.0
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "100GE->ODU4 (GMP)->ODUC4->OTUC4 100GE->ODU4 (GMP)->ODUC2->OTUC2 100GE->ODU4 (GMP)->ODUC1->OTUC1 OTU4->ODU4->ODUC4->OTUC4 OTU4->ODU4->ODUC2->OTUC2 OTU4->ODU4->ODUC1->OTUC1 400GE->ODUC4->OTUC4"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G:16QAM/QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ]
+   ],
+   "page": 29,
+   "grid": [
+    179.6,
+    291.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.8",
+   "text": "T4E1",
+   "page": 30
+  },
+  {
+   "k": "p",
+   "text": "The 800G Muxponder service board provides one independent 800G transmission channel and supports a line rate of 800 Gbit/s. On the client side, it supports 4 × 100GE, 100GE FlexE, and OTU4, with C1 and C2 additionally supporting 400GE, while on the line side it adopts standard 800G CFP2 DCO pluggable coherent optical modules, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 30
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 30
+  },
+  {
+   "k": "img",
+   "file": "x449.png",
+   "w": 256.0,
+   "h": 99.7,
+   "x": 170,
+   "page": 30
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 30
+  },
+  {
+   "k": "img",
+   "file": "x412.png",
+   "w": 204.1,
+   "h": 147.5,
+   "x": 69,
+   "page": 30
+  },
+  {
+   "k": "img",
+   "file": "x456.png",
+   "w": 168.6,
+   "h": 145.3,
+   "x": 331,
+   "page": 30
+  },
+  {
+   "k": "p",
+   "text": "Mode 1 Mode 2",
+   "page": 30
+  },
+  {
+   "k": "img",
+   "file": "x457.png",
+   "w": 197.2,
+   "h": 143.8,
+   "x": 74,
+   "page": 30
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 30
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 800G metro and long-haul transmission over 200km to 500 km",
+   "page": 30
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 400G metro and long-haul transmission up to 640 km",
+   "page": 30
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 30
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km",
+   "page": 30
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN/DCI transmission over 640km to 2,000 km",
+   "page": 30
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 31
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules Supports 2 pluggable QSFP-DD 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 1 pluggable 400G/800G CFP2 DCO coherent modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE, 100GE FlexE (Unaware mode), OTU4,400GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "Dual 2*400G client to 1*800G line mode: 400GE->ODUC4->ODUC8->OTUC8 4*100G client to 1*400G line mode: 100GE->ODU4 (GMP)->ODUC4->OTUC4 1*400G + 3*100G client to 1*800G Line mode: 100GE->ODU4 (GMP)->ODUC4->OTUC4 400GE->ODUC4->OTUC8 1*400G line to 1*400G line mode: OTUC4<->ODUC4<->OTUC4"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G: QPSK 800G: 16QAM"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 31,
+   "grid": [
+    155.0,
+    315.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.9",
+   "text": "T4D2",
+   "page": 32
+  },
+  {
+   "k": "p",
+   "text": "The 200G TMUX service board supports two 2×100G service access groups. Each pair of QSFP28 cli ent ports is aggregated into a single 200G CFP2-DCO coherent line module, providing a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 32
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 32
+  },
+  {
+   "k": "img",
+   "file": "x471.png",
+   "w": 241.4,
+   "h": 97.1,
+   "x": 62,
+   "page": 32
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 342.2,
+   "page": 32
+  },
+  {
+   "k": "img",
+   "file": "x472.png",
+   "w": 134.2,
+   "h": 103.2,
+   "x": 340,
+   "page": 32
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 32
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 32
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km",
+   "page": 32
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN/DCI transmission over 640km to 2,000 km",
+   "page": 32
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 32
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 2 pluggable 200G CFP2 DCO coherent module"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE /OTU4"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "Dual 2*100G client to 1*200G line mode: 100G<->ODU4<->ODUC2<->OTUC2 OTU4<->ODU4<->ODUC2<->OTUC2"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "200G: 16QAM / QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 32,
+   "grid": [
+    175.7,
+    295.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.10",
+   "text": "T4Q2",
+   "page": 33
+  },
+  {
+   "k": "p",
+   "text": "The 400G TMUX service board aggregates 4 × QSFP28 channels into one 400G CFP2-DCO coherent line module with 1:1 protection. When working with the optical protection board, switchover is completed within 50 ms. The line side supports 100G/200G/400G repeater mode, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 33
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 33
+  },
+  {
+   "k": "img",
+   "file": "x480.png",
+   "w": 265.3,
+   "h": 106.8,
+   "x": 62,
+   "page": 33
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 361.9,
+   "page": 33
+  },
+  {
+   "k": "img",
+   "file": "x488.png",
+   "w": 161.5,
+   "h": 130.4,
+   "x": 361,
+   "page": 33
+  },
+  {
+   "k": "p",
+   "text": "Mode 1",
+   "page": 33
+  },
+  {
+   "k": "img",
+   "file": "x481.png",
+   "w": 378.0,
+   "h": 176.8,
+   "x": 62,
+   "page": 33
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 33
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 400G metro and long-haul transmission up to 640 km",
+   "page": 33
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 33
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km",
+   "page": 33
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN/DCI transmission over 640km to 2,000 km",
+   "page": 33
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 33
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP28 100G modules"
+     ]
+    ]
+   ],
+   "page": 33,
+   "grid": [
+    170.2,
+    192.0
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [],
+     [
+      "Supports 2 pluggable QSFP-DD 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 2 pluggable 100G/200G/400G CFP2 DCO coherent modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE / OTU4/400GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "4*100G client to 1*400G line mode: 100G<->ODU4<->ODUC2<->OTUC2 OTU4<->ODU4<->ODUC2<->OTUC2 Dual 1*400G client to 1*400G line mode: 400G<->ODUC4<->OTUC4 1*400G line to 1*400G line repeater mode: OTUC4<->ODUC4<->OTUC4 1*200G line to 1*200G line repeater mode: OTUC2<->ODUC2<->OTUC2"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G:16QAM/QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Line-side Protection Function"
+     ],
+     [
+      "When switching over with the optical protection card, the switchover must be completed within 50ms."
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 34,
+   "grid": [
+    179.6,
+    291.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.11",
+   "text": "T8E2",
+   "page": 35
+  },
+  {
+   "k": "p",
+   "text": "The 800G TMUX service board aggregates 8 × QSFP28 channels into one 800G CFP2-DCO coherent line module with 1:1 protection. When working with the optical protection board, switchover is completed within 50 ms. The line side supports 100G/200G/400G/800G repeater mode, delivering a high-capacity, high-performance, and cost-effective optical transmission solution.",
+   "page": 35
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 35
+  },
+  {
+   "k": "img",
+   "file": "x502.png",
+   "w": 471.0,
+   "h": 93.6,
+   "x": 62,
+   "page": 35
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.7,
+   "page": 35
+  },
+  {
+   "k": "img",
+   "file": "x503.png",
+   "w": 198.6,
+   "h": 161.9,
+   "x": 62,
+   "page": 35
+  },
+  {
+   "k": "img",
+   "file": "x504.png",
+   "w": 345.5,
+   "h": 168.4,
+   "x": 62,
+   "page": 35
+  },
+  {
+   "k": "sub",
+   "text": "Application Scenarios",
+   "page": 35
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 800G metro and long-haul transmission over 200km to 500 km",
+   "page": 35
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 400G metro and long-haul transmission up to 640 km",
+   "page": 35
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 200G metro and long-haul transmission up to 2000 km",
+   "page": 35
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to single-wavelength 100G metro and long-haul transmission up to 3000 km",
+   "page": 35
+  },
+  {
+   "k": "bul",
+   "text": "Applicable to long-haul DWDM /OTN/DCI transmission over 640km to 2,000 km",
+   "page": 35
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 36
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/2 slots, shown in name 2/4/6/8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 8 pluggable QSFP28 100G modules Supports 4 pluggable QSFP112 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 2 pluggable 100/200/400G/800G CFP2 DCO coherent modules"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "100GE/100GE FlexE (Unaware mode)/OTU4/400GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "8*100G client to 1*800G line mode: 100G<->ODU4<->ODUC8<->OTUC8 Dual 2*400G client to 1*800G line mode: 400G<->ODUC4<->ODUC8<->OTUC8 Dual 4*100G client to 1*400G line mode: 100G<->ODU4<->ODUC4<->OTUC4 1*800G line to 1*800G line repeater mode: OTUC8<->ODUC8<->OTUC8 1*400G line to 1*400G line repeater mode: OTUC4<->ODUC4<->OTUC4 1*200G line to 1*200G line repeater mode: OTUC2<->ODUC2<->OTUC2"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G: 16QAM/QPSK 800G: 16QAM"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Ethernet RMON Monitoring function"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "LLDP"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Loop"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Time Delay Measurement"
+     ],
+     [
+      "Both line-side and client-side ports Support"
+     ]
+    ],
+    [
+     [
+      "Line-side Protection Function"
+     ],
+     [
+      "When switching over with the optical protection card, the switchover must be completed within 50ms."
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 36,
+   "grid": [
+    155.0,
+    315.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.2.12",
+   "text": "T4Q4",
+   "page": 37
+  },
+  {
+   "k": "p",
+   "text": "The 4×400G OEO is a high-performance optical-electrical-optical conversion device that supports transparent transmission of 4 × 400G service signals. Employing advanced DSP and coherent optical communication technologies, the product features long-distance transmission, low latency, high reliability, and easy deployment, and is widely used in data center interconnection, metro network transmission, and long-haul backbone transmission scenarios.",
+   "page": 37
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 61.7,
+   "page": 37
+  },
+  {
+   "k": "img",
+   "file": "x518.png",
+   "w": 284.4,
+   "h": 109.8,
+   "x": 62,
+   "page": 37
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 360.0,
+   "page": 37
+  },
+  {
+   "k": "img",
+   "file": "x525.png",
+   "w": 186.8,
+   "h": 129.4,
+   "x": 349,
+   "page": 37
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 37
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Technical Specifications"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Client-side Interface"
+     ],
+     [
+      "Supports 4 pluggable QSFP-DD 400G modules"
+     ]
+    ],
+    [
+     [
+      "Line-side Interface"
+     ],
+     [
+      "Supports 4 pluggable 400G QSFP-DD DCO module"
+     ]
+    ],
+    [
+     [
+      "Service Type"
+     ],
+     [
+      "400GE"
+     ]
+    ],
+    [
+     [
+      "Service Mapping Path"
+     ],
+     [
+      "4*400G client to 4*400G line"
+     ]
+    ],
+    [
+     [
+      "Line-side Modulation Format"
+     ],
+     [
+      "400G: 16QAM/QPSK"
+     ]
+    ],
+    [
+     [
+      "WDM Technology"
+     ],
+     [
+      "Support DWDM: C-band 50GHz 96 waves tunable"
+     ]
+    ],
+    [
+     [
+      "FEC Technology"
+     ],
+     [
+      "Support oFEC"
+     ]
+    ],
+    [
+     [
+      "Automatic Laser Shutdown (ALS)"
+     ],
+     [
+      "Client-side Support"
+     ]
+    ],
+    [
+     [
+      "Telemetry"
+     ],
+     [
+      "Both line-side and client-side ports support"
+     ]
+    ],
+    [
+     [
+      "Local Fault"
+     ],
+     [
+      "Supports downstream insertion of Local Fault from the client side in case of Ethernet input loss or WDM side failure. Supports transparent transmission of Local Fault and Remote Fault."
+     ]
+    ]
+   ],
+   "page": 37,
+   "grid": [
+    181.0,
+    289.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 2,
+   "num": "1.3",
+   "text": "Optical Layer Cards",
+   "page": 38
+  },
+  {
+   "k": "p",
+   "text": "The OM5800 Optical Layer Service Cards have the following models, as shown in table.",
+   "page": 38
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Card Classification"
+     ],
+     [
+      "Card Type"
+     ],
+     [
+      "Hardware Description"
+     ]
+    ],
+    [
+     [
+      "Optical Layer Service Cards"
+     ],
+     [
+      "OBA Card"
+     ],
+     [
+      "Booster amplifier card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OLA Card"
+     ],
+     [
+      "Line amplifier card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OPA Card"
+     ],
+     [
+      "Pre amplifier card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OP1 Card"
+     ],
+     [
+      "OLP1+1 Optical line protection card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OP1T Card"
+     ],
+     [
+      "OLP1+1 Optical line protection card + 4 channel OTDR"
+     ]
+    ],
+    [
+     [],
+     [
+      "OP2 Card"
+     ],
+     [
+      "OLP1+1 Dual optical line protection card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OTDR Card"
+     ],
+     [
+      "Optical time-domain reflectometry monitoring card, supports 8 ports"
+     ]
+    ],
+    [
+     [],
+     [
+      "WSS209A Card"
+     ],
+     [
+      "Nine channels ROADM card"
+     ]
+    ],
+    [
+     [],
+     [
+      "WSS220B Card"
+     ],
+     [
+      "Twenty channels ROADM card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OCM Card"
+     ],
+     [
+      "Optical channel monitor (frequency and optical power monitoring) card, supports 8 ports"
+     ]
+    ],
+    [
+     [],
+     [
+      "PTM Card"
+     ],
+     [
+      "Time synchronization module card"
+     ]
+    ],
+    [
+     [],
+     [
+      "TFF Card"
+     ],
+     [
+      "Fixed 4-wavelength mux/demux OADM card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OSC Card"
+     ],
+     [
+      "Optical Supervisory Channel card"
+     ]
+    ],
+    [
+     [],
+     [
+      "32*32 OXC Card"
+     ],
+     [
+      "32×32 Optical Cross-Connect Matrix Switch card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OMD08 Card"
+     ],
+     [
+      "8-channel DWDM Mux/Demux card"
+     ]
+    ],
+    [
+     [],
+     [
+      "OMD48"
+     ],
+     [
+      "48-channel DWDM Mux/Demux equipment"
+     ]
+    ],
+    [
+     [],
+     [
+      "OMD96"
+     ],
+     [
+      "96-channel DWDM Mux/Demux equipment"
+     ]
+    ]
+   ],
+   "page": 38,
+   "grid": [
+    126.0,
+    91.2,
+    256.9
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.1",
+   "text": "EDFA Card",
+   "page": 39
+  },
+  {
+   "k": "p",
+   "text": "The EDFA optical amplifier module provides a versatile, low-noise solution for erbium-doped fiber amplifiers (EDFA). This compact module supports three operating modes—constant gain (Automatic Gain Control, AGC), constant output power (Automatic Power Control, APC), and constant current (Automatic Current Control, ACC)—featuring a highly integrated design. The large-format module supports dual amplifiers with two independent gain units, and the card occupies two sizes: 1/2 and 1/4 standard slot capacity.",
+   "page": 39
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 39
+  },
+  {
+   "k": "img",
+   "file": "x540.png",
+   "w": 486.8,
+   "h": 87.1,
+   "x": 54,
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Working wavelength range: 1528nm~1567nm",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Support for 1-2 amplification channels: BA/PA/LA, BA+PA or 2LA",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Low noise coefficient: typical value 5dB",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Excellent gain flatness",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "The gain supports VOA adjustment ±3dB;",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Three working modes are available:",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "AGC gain adjustable",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "APC output adjustable",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "ACC voltage adjustable",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "OSC function is optional to realize remote network management and monitoring",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Support OTDR 1625 interface",
+   "page": 39
+  },
+  {
+   "k": "bul",
+   "text": "Support MON port optical power monitoring",
+   "page": 39
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 39
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "EDFA Specifications"
+     ],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Parameters"
+     ],
+     [
+      "OBA20/G12"
+     ],
+     [
+      "OLA20/G30"
+     ],
+     [
+      "OPA16/G25"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Wavelength range (nm)"
+     ],
+     [
+      "1528~1567"
+     ],
+     [
+      "1528 ~1567"
+     ],
+     [
+      "1528 ~1567"
+     ],
+     []
+    ],
+    [
+     [
+      "Gain adjustable range (dB)"
+     ],
+     [
+      "9~ 15"
+     ],
+     [
+      "27 ~ 33"
+     ],
+     [
+      "22 ~ 28"
+     ],
+     []
+    ],
+    [
+     [
+      "Gain control accuracy (dB)"
+     ],
+     [
+      "-±0.5"
+     ],
+     [
+      "-±0.5"
+     ],
+     [
+      "-±0.5"
+     ],
+     []
+    ]
+   ],
+   "page": 39,
+   "grid": [
+    174.7,
+    69.1,
+    70.8,
+    66.9,
+    104.0
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Gain flatness (dB)"
+     ],
+     [],
+     [
+      "≤1.5"
+     ],
+     [
+      "≤1.5"
+     ],
+     [
+      "≤1.5"
+     ],
+     [
+      "@ Tested at typical value"
+     ]
+    ],
+    [
+     [
+      "Noise figure (dB)"
+     ],
+     [],
+     [
+      "≤6"
+     ],
+     [
+      "≤6"
+     ],
+     [
+      "≤5.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization-dependent gain (dB)"
+     ],
+     [],
+     [
+      "≤0.3"
+     ],
+     [
+      "≤0.3"
+     ],
+     [
+      "≤0.3"
+     ],
+     []
+    ],
+    [
+     [
+      "Input optical power detection range (dBm)"
+     ],
+     [],
+     [
+      "-21 ~ 11"
+     ],
+     [
+      "-29 ~3"
+     ],
+     [
+      "-38 ~ -6"
+     ],
+     []
+    ],
+    [
+     [
+      "Output optical power detection range (dBm)"
+     ],
+     [],
+     [
+      "-9 ~ 20.5"
+     ],
+     [
+      "-9 ~ 20.5"
+     ],
+     [
+      "-13 ~ 16.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Output power control accuracy (dB)"
+     ],
+     [],
+     [
+      "±0.5"
+     ],
+     [
+      "±0.5"
+     ],
+     [
+      "±0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Output power stability (dB)"
+     ],
+     [],
+     [
+      "±0.1"
+     ],
+     [
+      "±0.1"
+     ],
+     [
+      "±0.1"
+     ],
+     []
+    ],
+    [
+     [
+      "Return loss (dB)"
+     ],
+     [],
+     [
+      "≥45"
+     ],
+     [
+      "≥45"
+     ],
+     [
+      "≥45"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Dissipation (W)"
+     ],
+     [],
+     [
+      "≤50"
+     ],
+     [
+      "≤50"
+     ],
+     [
+      "≤50"
+     ],
+     []
+    ],
+    [
+     [
+      "Environment"
+     ],
+     [
+      "Working Temperature (℃)"
+     ],
+     [
+      "-5 ~ 55"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [
+      "Storage Temperature (℃)"
+     ],
+     [
+      "-40 ~ 75"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [],
+     [
+      "Relative Humidity"
+     ],
+     [
+      "5% ~ 95% no condensation"
+     ],
+     [],
+     [],
+     []
+    ]
+   ],
+   "page": 40,
+   "grid": [
+    58.5,
+    116.3,
+    69.1,
+    70.8,
+    66.9,
+    104.1
+   ]
+  },
+  {
+   "k": "h",
+   "level": 4,
+   "num": "1.3.1.1",
+   "text": "OBA",
+   "page": 40
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 40
+  },
+  {
+   "k": "img",
+   "file": "x549.png",
+   "w": 280.2,
+   "h": 107.3,
+   "x": 54,
+   "page": 40
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 373.9,
+   "page": 40
+  },
+  {
+   "k": "img",
+   "file": "x551.png",
+   "w": 228.8,
+   "h": 141.1,
+   "x": 338,
+   "page": 40
+  },
+  {
+   "k": "h",
+   "level": 4,
+   "num": "1.3.1.2",
+   "text": "OLA",
+   "page": 40
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 40
+  },
+  {
+   "k": "img",
+   "file": "x550.png",
+   "w": 282.0,
+   "h": 108.8,
+   "x": 54,
+   "page": 40
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 373.9,
+   "page": 40
+  },
+  {
+   "k": "img",
+   "file": "x548.png",
+   "w": 230.2,
+   "h": 101.6,
+   "x": 348,
+   "page": 40
+  },
+  {
+   "k": "h",
+   "level": 4,
+   "num": "1.3.1.3",
+   "text": "OPA",
+   "page": 40
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 41
+  },
+  {
+   "k": "img",
+   "file": "x558.png",
+   "w": 285.6,
+   "h": 110.5,
+   "x": 54,
+   "page": 41
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 373.9,
+   "page": 41
+  },
+  {
+   "k": "img",
+   "file": "x559.png",
+   "w": 205.3,
+   "h": 121.7,
+   "x": 340,
+   "page": 41
+  },
+  {
+   "k": "sub",
+   "text": "Interface Definition",
+   "page": 41
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Interface"
+     ],
+     [
+      "Name"
+     ],
+     [
+      "Function"
+     ]
+    ],
+    [
+     [
+      "LINE IN"
+     ],
+     [
+      "PA/LA/BA Input Interface"
+     ],
+     [
+      "Small signal optical power input port."
+     ]
+    ],
+    [
+     [
+      "SIG OUT"
+     ],
+     [
+      "PA/LA/BA Output interface"
+     ],
+     [
+      "EDFA amplified output optical port."
+     ]
+    ],
+    [
+     [
+      "OTDR IN1"
+     ],
+     [
+      "OTDR Input Interface"
+     ],
+     [
+      "OTDR signal input optical port"
+     ]
+    ],
+    [
+     [
+      "MON OUT"
+     ],
+     [
+      "Monitoring port"
+     ],
+     [
+      "EDFA performance monitoring interface, connect to OPM or spectrometer."
+     ]
+    ],
+    [
+     [
+      "WDM COM"
+     ],
+     [
+      "COM port"
+     ],
+     [
+      "WDM COM optical port"
+     ]
+    ],
+    [
+     [
+      "WDM 1510"
+     ],
+     [
+      "1510 Signal"
+     ],
+     [
+      "1510 Signal optical Port"
+     ]
+    ],
+    [
+     [
+      "WDM 1550"
+     ],
+     [
+      "1550 Signal"
+     ],
+     [
+      "1550 Signal optical Port"
+     ]
+    ],
+    [
+     [
+      "OSC IN"
+     ],
+     [
+      "Monitoring Channel Input Port"
+     ],
+     [
+      "Connect to SFP TX for transmitting network management information"
+     ]
+    ],
+    [
+     [
+      "OSC OUT"
+     ],
+     [
+      "Monitoring channel output port"
+     ],
+     [
+      "Connect to SFP RX for transmitting network management information."
+     ]
+    ],
+    [
+     [
+      "RX"
+     ],
+     [
+      "Optical module input port"
+     ],
+     [
+      "Transmit network management information"
+     ]
+    ],
+    [
+     [
+      "TX"
+     ],
+     [
+      "Optical module output port"
+     ],
+     [
+      "Transmit network management information"
+     ]
+    ]
+   ],
+   "page": 41,
+   "grid": [
+    80.2,
+    126.4,
+    275.6
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 41
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (Card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A red flashing light at a frequency of 1Hz indicates a major alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A yellow flashing light at a frequency of 1Hz indicates a software malfunction in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ]
+   ],
+   "page": 41,
+   "grid": [
+    109.6,
+    372.6
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "ALM (Alarm Indicator Light)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Indicator Light)"
+     ],
+     [
+      "none"
+     ]
+    ]
+   ],
+   "page": 42,
+   "grid": [
+    109.9,
+    372.9
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.2",
+   "text": "OLP Card",
+   "page": 43
+  },
+  {
+   "k": "p",
+   "text": "The Optical Line Protection (OLP) system is an innovative optical line protection subsystem developed using advanced dynamic synchronous optical switching technology. When unexpected fiber breakage or severe signal attenuation on an optical transmission line causes communication quality degradation or equipment failure, the OLP system can rapidly switch to the backup line within 50 milliseconds. This ensures uninterrupted service delivery while effectively preventing fiber or equipment malfunctions and reducing recovery time from hours to milliseconds. The OLP card includes the OP1 card and the OP2 card, and occupies only 1/4 standard slot capacity.",
+   "page": 43
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 43
+  },
+  {
+   "k": "img",
+   "file": "x572.png",
+   "w": 274.2,
+   "h": 105.4,
+   "x": 52,
+   "page": 43
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 354.5,
+   "page": 43
+  },
+  {
+   "k": "img",
+   "file": "x573.png",
+   "w": 200.2,
+   "h": 130.8,
+   "x": 338,
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Supports automatic switching between primary and secondary routes",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Support manual and automatic mode switching",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Low switching time <15ms",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Low insertion loss: <5.5dB",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Support automatic return to home",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Support manual and automatic mode setting",
+   "page": 43
+  },
+  {
+   "k": "bul",
+   "text": "Supports switching threshold setting The optical line protection switch provides two switching modes, manual and automatic. In manual mode, the system switches the optical path only according to the user's command.",
+   "page": 43
+  },
+  {
+   "k": "p",
+   "text": "In automatic mode, the system switches based on the detected power level and preset threshold. In automatic mode, the system can be set to recovery mode or non-recovery mode.",
+   "page": 43
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 43
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Performance Parameter"
+     ],
+     [
+      "Specifications"
+     ],
+     [
+      "Unit"
+     ]
+    ],
+    [
+     [
+      "Operating Wavelength"
+     ],
+     [
+      "1310±50, 1550±50"
+     ],
+     [
+      "nm"
+     ]
+    ]
+   ],
+   "page": 43,
+   "grid": [
+    203.8,
+    248.9,
+    36.8
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Range of Optical Power"
+     ],
+     [],
+     [
+      "+23~-50"
+     ],
+     [
+      "dBm"
+     ]
+    ],
+    [
+     [
+      "Accuracy of Optical Power"
+     ],
+     [],
+     [
+      "±0.25"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Measure Optical Power Resolution"
+     ],
+     [],
+     [
+      "±0.01"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [],
+     [
+      "≥55"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Polarization-related Loss"
+     ],
+     [],
+     [
+      "≤0.05"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Wavelength Dependent Loss"
+     ],
+     [],
+     [
+      "≤0.1"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [],
+     [
+      "Tx≤4, RX≤1.2"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Switching Speed"
+     ],
+     [],
+     [
+      "<15"
+     ],
+     [
+      "ms"
+     ]
+    ],
+    [
+     [
+      "Size"
+     ],
+     [],
+     [
+      "107 (W) *262 (D) * 40 (H)"
+     ],
+     [
+      "mm"
+     ]
+    ],
+    [
+     [
+      "Environment"
+     ],
+     [
+      "Working Temperature"
+     ],
+     [
+      "-10~+60"
+     ],
+     [
+      "℃"
+     ]
+    ],
+    [
+     [],
+     [
+      "Storage Temperature"
+     ],
+     [
+      "-40~+85"
+     ],
+     [
+      "℃"
+     ]
+    ],
+    [
+     [],
+     [
+      "Related Humidity"
+     ],
+     [
+      "5%~95% no condensation"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [],
+     [
+      "≤20"
+     ],
+     [
+      "W"
+     ]
+    ]
+   ],
+   "page": 44,
+   "grid": [
+    69.4,
+    133.8,
+    248.9,
+    37.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 4,
+   "num": "1.3.2.1",
+   "text": "OP1",
+   "page": 44
+  },
+  {
+   "k": "p",
+   "text": "The OP1 optical line protection card is designed for optical communication lines with significant loss redundancy and supports one OLP 1+1 protection.",
+   "page": 44
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 44
+  },
+  {
+   "k": "img",
+   "file": "x587.png",
+   "w": 271.1,
+   "h": 103.8,
+   "x": 54,
+   "page": 44
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 359.5,
+   "page": 44
+  },
+  {
+   "k": "img",
+   "file": "x588.png",
+   "w": 242.0,
+   "h": 97.6,
+   "x": 334,
+   "page": 44
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 44
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Basic Function"
+     ],
+     [
+      "The 1+1 protection of two independent optical signals is realized. The system supports the protection switching recovery mode, threshold, waiting time and control command through the network management."
+     ]
+    ]
+   ],
+   "page": 44,
+   "grid": [
+    180.3,
+    308.8
+   ]
+  },
+  {
+   "k": "p",
+   "text": "According to the position of the disk, the wavelength protection, channel protection, multiplexing section protection and optical line protection are realized.",
+   "page": 45
+  },
+  {
+   "k": "p",
+   "text": "Guard Mode The system supports optical input detection for OTDR under optical line protection.",
+   "page": 45
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 45
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (Card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Service Light)"
+     ],
+     [
+      "None"
+     ]
+    ],
+    [
+     [
+      "ALM (Alarm Indicator Light)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "Auto (Working Mode Indicator Light)"
+     ],
+     [
+      "On: In automatic mode; off: In manual mode."
+     ]
+    ],
+    [
+     [
+      "MODE"
+     ],
+     [
+      "The working mode switch button can be pressed and held to switch between manual and automatic modes."
+     ]
+    ],
+    [
+     [
+      "DETACH"
+     ],
+     [
+      "Optical switch Switching, main/backup circuit switch button"
+     ]
+    ]
+   ],
+   "page": 45,
+   "grid": [
+    179.4,
+    309.3
+   ]
+  },
+  {
+   "k": "img",
+   "file": "x595.png",
+   "w": 19.7,
+   "h": 16.1,
+   "x": 54,
+   "page": 45
+  },
+  {
+   "k": "p",
+   "text": "Note: When multiple levels of alarms are present on a port, the port LED indicates only the highest-level alarm.",
+   "page": 45
+  },
+  {
+   "k": "h",
+   "level": 4,
+   "num": "1.3.2.2",
+   "text": "OP2",
+   "page": 45
+  },
+  {
+   "k": "p",
+   "text": "The OP1 optical line protection card is designed for optical communication lines with significant loss redundancy and supports 2 × OLP 1+1 protection.",
+   "page": 45
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 45
+  },
+  {
+   "k": "img",
+   "file": "x596.png",
+   "w": 269.3,
+   "h": 103.8,
+   "x": 54,
+   "page": 45
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 388.3,
+   "page": 45
+  },
+  {
+   "k": "img",
+   "file": "x597.png",
+   "w": 214.9,
+   "h": 131.8,
+   "x": 338,
+   "page": 45
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 46
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "Basic Function"
+     ],
+     [
+      "The 1+1 protection of two independent optical signals is realized. The system supports the protection switching recovery mode, threshold, waiting time and control command through the network management."
+     ]
+    ],
+    [
+     [
+      "Guard Mode"
+     ],
+     [
+      "According to the position of the disk, the wavelength protection, channel protection, multiplexing section protection and optical line protection are realized. The system supports optical input detection for OTDR under optical line protection."
+     ]
+    ]
+   ],
+   "page": 46,
+   "grid": [
+    197.5,
+    291.6
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 46
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (Card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Service Light)"
+     ],
+     [
+      "A solid green light indicates that the device's service configuration is normal and there are no alarms, indicating that it is in good working order."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an urgent alarm in the device's operations (such as signal loss, frame loss, etc.)."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm or a remote alarm in the device's operation."
+     ]
+    ],
+    [
+     [
+      "ALM (Alarm Indicator Light)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ]
+   ],
+   "page": 46,
+   "grid": [
+    185.2,
+    299.8
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Auto 1 (Working Mode Indicator Light)"
+     ],
+     [
+      "On: In automatic mode; off: In manual mode."
+     ]
+    ],
+    [
+     [
+      "Auto 2 (Working Mode Indicator Light)"
+     ],
+     [
+      "On: In automatic mode; off: In manual mode."
+     ]
+    ],
+    [
+     [
+      "MODE1"
+     ],
+     [
+      "The working mode switch button can be pressed and held to switch between manual and automatic modes."
+     ]
+    ],
+    [
+     [
+      "MODE2"
+     ],
+     [
+      "The working mode switch button can be pressed and held to switch between manual and automatic modes."
+     ]
+    ],
+    [
+     [
+      "DETACH1"
+     ],
+     [
+      "Optical switch switch, main/backup circuit switch button"
+     ]
+    ],
+    [
+     [
+      "DETACH2"
+     ],
+     [
+      "Optical switch switch, main/backup circuit switch button"
+     ]
+    ]
+   ],
+   "page": 47,
+   "grid": [
+    185.8,
+    299.9
+   ]
+  },
+  {
+   "k": "img",
+   "file": "x595.png",
+   "w": 22.6,
+   "h": 18.4,
+   "x": 54,
+   "page": 47
+  },
+  {
+   "k": "p",
+   "text": "Note: When multiple levels of alarms are present on a port, the port LED indicates only the highest-level alarm.",
+   "page": 47
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.3",
+   "text": "OTDR Card",
+   "page": 48
+  },
+  {
+   "k": "p",
+   "text": "The 8-channel OTDR is a board used in optical fiber communication systems for optical cable fault detection, alarm detection, fault analysis, fault location, and parameter testing. Together with the optical cable monitoring system, it provides 24/7 automated monitoring and automatic fiber switching protection to ensure secure and efficient operation of optical fiber networks. It can promptly identify sudden faults, significantly reduce downtime, and detect potential issues that may cause communication disruptions through early warnings, enabling proactive maintenance and preventing risks before they materialize. The board occupies only 1/4 standard slot capacity.",
+   "page": 48
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 48
+  },
+  {
+   "k": "bul",
+   "text": "Optical time domain reflection monitoring card,",
+   "page": 48
+  },
+  {
+   "k": "img",
+   "file": "x616.png",
+   "w": 285.6,
+   "h": 109.4,
+   "x": 54,
+   "page": 48
+  },
+  {
+   "k": "p",
+   "text": "occupies 1/4 slot",
+   "page": 48
+  },
+  {
+   "k": "bul",
+   "text": "Support working wavelength: 1625nm±10nm",
+   "page": 48
+  },
+  {
+   "k": "bul",
+   "text": "Support pulse width: 5ns~20us",
+   "page": 48
+  },
+  {
+   "k": "bul",
+   "text": "Supports optical fiber polling monitoring in 8 directions",
+   "page": 48
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 48
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Performance Parameter"
+     ],
+     [
+      "Specifications"
+     ],
+     [
+      "Unit"
+     ]
+    ],
+    [
+     [
+      "Operating Wavelength"
+     ],
+     [
+      "1625±10"
+     ],
+     [
+      "nm"
+     ]
+    ],
+    [
+     [
+      "OTDR Dynamic Range"
+     ],
+     [
+      "≥30"
+     ],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "OTDR Pulse Width Range"
+     ],
+     [
+      "0. 005~20"
+     ],
+     [
+      "us"
+     ]
+    ],
+    [
+     [
+      "Maximum Detection Distance"
+     ],
+     [
+      "≥80"
+     ],
+     [
+      "km"
+     ]
+    ],
+    [
+     [
+      "OTDR Distance Detection Accuracy"
+     ],
+     [
+      "<20"
+     ],
+     [
+      "m"
+     ]
+    ],
+    [
+     [
+      "Sampling Precision Pulse Width Range"
+     ],
+     [
+      "0.05~8"
+     ],
+     [
+      "m"
+     ]
+    ],
+    [
+     [
+      "OTDR Event Blind Spots"
+     ],
+     [
+      "<10"
+     ],
+     [
+      "m"
+     ]
+    ],
+    [
+     [
+      "OTDR Attenuation Blind Zone"
+     ],
+     [
+      "<20"
+     ],
+     [
+      "m"
+     ]
+    ],
+    [
+     [
+      "Maximum Output Optical Power"
+     ],
+     [
+      "<17"
+     ],
+     [
+      "dBm"
+     ]
+    ],
+    [
+     [
+      "Monitoring Port"
+     ],
+     [
+      "8"
+     ],
+     []
+    ],
+    [
+     [
+      "Size"
+     ],
+     [
+      "107 (W) * 262 (D) *40 (H)"
+     ],
+     [
+      "mm"
+     ]
+    ],
+    [
+     [
+      "Working Temperature"
+     ],
+     [
+      "-5~+55"
+     ],
+     [
+      "℃"
+     ]
+    ],
+    [
+     [
+      "Storage Temperature"
+     ],
+     [
+      "-40~+85"
+     ],
+     [
+      "℃"
+     ]
+    ],
+    [
+     [
+      "Related Humidity"
+     ],
+     [
+      "5%~85% no condensation"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [
+      "≤35"
+     ],
+     [
+      "w"
+     ]
+    ]
+   ],
+   "page": 48,
+   "grid": [
+    204.2,
+    240.8,
+    43.7
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.4",
+   "text": "WSS209A Card",
+   "page": 49
+  },
+  {
+   "k": "p",
+   "text": "The WSS209A ROADM is a compact solution designed for all network types, enabling dynamic traffic design and seamless wavelength routing changes. As a building block for reconfigurable 9D splitters, the 2x9 ROADM features nine independent ports. Port addition utilizes wavelength selection switches (WSS) to dynamically select from 96 DWDM channels on the ITU-T 50 GHz C-band grid for each port's input signal.The card occupies only 1/2 standard slot capacity.",
+   "page": 49
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 49
+  },
+  {
+   "k": "img",
+   "file": "x630.png",
+   "w": 486.4,
+   "h": 90.7,
+   "x": 54,
+   "page": 49
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 54.0,
+   "page": 49
+  },
+  {
+   "k": "img",
+   "file": "x631.png",
+   "w": 425.4,
+   "h": 203.2,
+   "x": 85,
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "50/100GHz optional channel spacing",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "Colorless, odorless",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "The user can configure the highly flexible control",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "High resolution integrated VOA",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "Quick channel change",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "Integrated optical channel monitoring",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "hot plug",
+   "page": 49
+  },
+  {
+   "k": "bul",
+   "text": "Supports integrated BA+PA amplifiers",
+   "page": 49
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 50
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Performance Parameter"
+     ],
+     [],
+     [
+      "Specifications"
+     ],
+     [],
+     [],
+     [],
+     [
+      "Unit"
+     ]
+    ],
+    [
+     [
+      "Channel Wavelength"
+     ],
+     [],
+     [
+      "1528 ~ 1568"
+     ],
+     [],
+     [],
+     [],
+     [
+      "nm"
+     ]
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [],
+     [
+      "50/100"
+     ],
+     [],
+     [],
+     [],
+     [
+      "Ghz"
+     ]
+    ],
+    [
+     [
+      "Channel Spectrum Width"
+     ],
+     [],
+     [
+      "N*12.5"
+     ],
+     [
+      "4≤N≤12"
+     ],
+     [],
+     [],
+     [
+      "Ghz"
+     ]
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "(Add 1~9 to BA input)"
+     ],
+     [
+      "6.3"
+     ],
+     [],
+     [
+      "7.5"
+     ],
+     [
+      "8.1"
+     ],
+     [
+      "(dB)"
+     ]
+    ],
+    [
+     [],
+     [
+      "(PA output to Drop 1~9)"
+     ],
+     [
+      "6.3"
+     ],
+     [],
+     [
+      "7.5"
+     ],
+     [
+      "8.1"
+     ],
+     [
+      "(dB)"
+     ]
+    ],
+    [
+     [
+      "Channel Separation"
+     ],
+     [
+      "Nearest values"
+     ],
+     [
+      "25"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Polarization-related Loss"
+     ],
+     [],
+     [
+      "<1"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "VOA Dynamic Range"
+     ],
+     [],
+     [
+      "0~15"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "VOA Sets Resolution"
+     ],
+     [],
+     [
+      "0.1"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "VOA Setprecision"
+     ],
+     [
+      "@0~10dB damping"
+     ],
+     [
+      "±1"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [],
+     [
+      "@>10dB damping"
+     ],
+     [
+      "±1.5"
+     ],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Directivity"
+     ],
+     [],
+     [
+      ">20"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Return loss"
+     ],
+     [],
+     [
+      ">30"
+     ],
+     [],
+     [],
+     [],
+     [
+      "dB"
+     ]
+    ],
+    [
+     [
+      "Response Time"
+     ],
+     [],
+     [
+      "< 0.5dB step"
+     ],
+     [],
+     [
+      "<750"
+     ],
+     [],
+     [
+      "ms"
+     ]
+    ],
+    [
+     [],
+     [],
+     [
+      "< 2dB step"
+     ],
+     [],
+     [
+      "<750"
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "< 15dB step"
+     ],
+     [],
+     [
+      "<1100"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Size"
+     ],
+     [
+      "213 (W) *262 (D) * 40 (H)"
+     ],
+     [],
+     [],
+     [],
+     [],
+     [
+      "mm"
+     ]
+    ],
+    [
+     [
+      "Working Temperature"
+     ],
+     [
+      "-10℃~+60℃"
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Storage Temperature"
+     ],
+     [
+      "-40℃~+85℃"
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Relative Humidity"
+     ],
+     [
+      "5%~95% Non-condensing"
+     ],
+     [],
+     [],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [
+      "≤80"
+     ],
+     [],
+     [],
+     [],
+     [],
+     [
+      "w"
+     ]
+    ]
+   ],
+   "page": 50,
+   "grid": [
+    98.6,
+    122.6,
+    113.8,
+    8.7,
+    47.4,
+    48.1,
+    41.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.5",
+   "text": "WSS220B Card",
+   "page": 51
+  },
+  {
+   "k": "p",
+   "text": "The WSS220B ROADM is a compact solution suitable for all network types, supporting dynamic traffic design and seamless wavelength routing changes. As a building block for reconfigurable 20-degree splitters, the 2 × 20 ROADM features 20 independent ports. Port expansion is realized through wavelength selective switches (WSS), which can dynamically select from 96 DWDM channels on the ITU-T 50 GHz C-band grid for each port's input signal. It can also detect input and output optical power. The card occupies only 1/2 standard slot capacity.",
+   "page": 51
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 51
+  },
+  {
+   "k": "img",
+   "file": "x659.png",
+   "w": 487.2,
+   "h": 90.7,
+   "x": 55,
+   "page": 51
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 54.0,
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "50/75/100/150GHz optional channel spacing",
+   "page": 51
+  },
+  {
+   "k": "img",
+   "file": "x657.png",
+   "w": 247.0,
+   "h": 166.9,
+   "x": 57,
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Colorless, odorless",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "The user can configure the highly flexible control",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Quick channel change",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Integrated optical channel monitoring",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "hot plug",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Supports output optical power detection",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Supports input/output optical power detection",
+   "page": 51
+  },
+  {
+   "k": "bul",
+   "text": "Supports Drop ports optical power detection",
+   "page": 51
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 51
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Min"
+     ],
+     [
+      "Typ"
+     ],
+     [
+      "Max"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Operating frequency range"
+     ],
+     [
+      "THz"
+     ],
+     [
+      "191.5"
+     ],
+     [],
+     [
+      "196.25"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion loss (A1 to 20 to LINE OUT)"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [
+      "6"
+     ],
+     [
+      "8.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion loss (LINE IN to Drop 1 ~ 20)"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [
+      "6"
+     ],
+     [
+      "8.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion loss uniformity"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "2.0"
+     ],
+     [
+      "channel uniformity"
+     ]
+    ],
+    [
+     [],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "4.0"
+     ],
+     [
+      "Port Consistency"
+     ]
+    ],
+    [
+     [
+      "Return loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "30"
+     ],
+     [],
+     [],
+     []
+    ]
+   ],
+   "page": 51,
+   "grid": [
+    125.5,
+    45.6,
+    110.6,
+    32.5,
+    48.1,
+    120.5
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "0.5dB net half bandwidth"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "±(3.125n-9)(where n is the 6.25GHz frequency gap)"
+     ],
+     [],
+     [],
+     [
+      "50GHz channel"
+     ]
+    ],
+    [
+     [
+      "3dB net half bandwidth"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "±(3.125n-5)(where n is the 6.25GHz frequency gap)"
+     ],
+     [],
+     [],
+     [
+      "50GHz channel"
+     ]
+    ],
+    [
+     [
+      "Dynamic crosstalk"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "± 0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Extinction ratio"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "35"
+     ],
+     []
+    ],
+    [
+     [
+      "Attenuation setting resolution"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "0.1"
+     ],
+     [
+      "Minimum step size supported Firmware"
+     ]
+    ],
+    [
+     [
+      "Dynamic attenuation range"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "0"
+     ],
+     [],
+     [
+      "15"
+     ],
+     []
+    ],
+    [
+     [
+      "Attenuation accuracy per wavelength"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "1"
+     ],
+     [
+      "0 ~ 10dB"
+     ]
+    ],
+    [
+     [],
+     [],
+     [],
+     [],
+     [
+      "1.5"
+     ],
+     [
+      "> 10dB"
+     ]
+    ],
+    [
+     [
+      "Port isolation"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "25"
+     ],
+     [],
+     [
+      "33"
+     ],
+     []
+    ],
+    [
+     [
+      "Optical power range"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "-40"
+     ],
+     [],
+     [
+      "23"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss (PDL)"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "1.5"
+     ],
+     [
+      "Worst Case"
+     ]
+    ],
+    [
+     [],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "0.6"
+     ],
+     [
+      "50% data points"
+     ]
+    ],
+    [
+     [
+      "Switching response time"
+     ],
+     [
+      "ms"
+     ],
+     [],
+     [],
+     [
+      "1100"
+     ],
+     [
+      "Single channel non-disruptive switching"
+     ]
+    ],
+    [
+     [],
+     [
+      "ms"
+     ],
+     [],
+     [],
+     [
+      "3000"
+     ],
+     [
+      "Full channel non-disruptive switching"
+     ]
+    ],
+    [
+     [
+      "Interface Type"
+     ],
+     [],
+     [],
+     [],
+     [
+      "LC/UPC"
+     ],
+     []
+    ],
+    [
+     [
+      "Working temperature"
+     ],
+     [
+      "℃"
+     ],
+     [
+      "-5"
+     ],
+     [],
+     [
+      "65"
+     ],
+     []
+    ],
+    [
+     [
+      "Working humidity"
+     ],
+     [
+      "%RH"
+     ],
+     [
+      "5"
+     ],
+     [],
+     [
+      "95"
+     ],
+     []
+    ],
+    [
+     [
+      "Storage temperature"
+     ],
+     [
+      "℃"
+     ],
+     [
+      "-40"
+     ],
+     [],
+     [
+      "+85"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [
+      "W"
+     ],
+     [],
+     [],
+     [
+      "70"
+     ],
+     []
+    ]
+   ],
+   "page": 52,
+   "grid": [
+    125.6,
+    45.6,
+    110.6,
+    32.5,
+    48.1,
+    120.6
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.6",
+   "text": "OCM Card",
+   "page": 53
+  },
+  {
+   "k": "p",
+   "text": "The Optical Channel Monitoring (OCM) module serves as a critical component in optical transmission s as a critical component in optical transmission systems, measurement of DWDM wavelengths at strategic points within optical communication nodes. This module identifies discrete DWDM wavelengths and delivers detailed optical power data, while supporting 8-core fiber power monitoring capabilities.",
+   "page": 53
+  },
+  {
+   "k": "p",
+   "text": "Strategically placing modules in different locations within the optical network, combined with the flexibility and quality of information obtained through remote access management, provides a powerful tool for troubleshooting and advanced alert purposes.The card occupies only 1/4 standard slot capacity.",
+   "page": 53
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 53
+  },
+  {
+   "k": "img",
+   "file": "x673.png",
+   "w": 265.4,
+   "h": 102.4,
+   "x": 54,
+   "page": 53
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 368.3,
+   "page": 53
+  },
+  {
+   "k": "img",
+   "file": "x680.png",
+   "w": 170.4,
+   "h": 98.9,
+   "x": 367,
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "Hot plug",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "50GHz channel interval monitoring",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "The card provides 8 ports,",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "Real-time monitoring channel wavelength occupancy status",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "Supports the selection of any port for optical power detection",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "Supports 8-way timed polling detection",
+   "page": 53
+  },
+  {
+   "k": "bul",
+   "text": "Support real-time online monitoring",
+   "page": 53
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 53
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Parameters"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Min"
+     ],
+     [
+      "Typ"
+     ],
+     [
+      "Max"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Operating wavelength range"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528 ~ 1568nm"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Monitoring Channel Count"
+     ],
+     [
+      "channel"
+     ],
+     [
+      "8"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Center wavelength detection accuracy"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "- 0.1"
+     ],
+     [],
+     [
+      "+0.1"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel interval"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "50"
+     ],
+     [],
+     [
+      "150"
+     ],
+     []
+    ],
+    [
+     [
+      "Wavelength accuracy"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "-12.5"
+     ],
+     [],
+     [
+      "+12.5"
+     ],
+     []
+    ],
+    [
+     [
+      "OSNR measurement"
+     ],
+     [],
+     [
+      "No"
+     ],
+     [],
+     [],
+     []
+    ]
+   ],
+   "page": 53,
+   "grid": [
+    151.7,
+    54.2,
+    45.6,
+    43.9,
+    43.3,
+    144.8
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Channel power range"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "-38"
+     ],
+     [],
+     [
+      "-10"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent channel power poor"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "6"
+     ],
+     [
+      "For 40 G/100 G, or mixed (10G /40G /100G/400G)"
+     ]
+    ],
+    [
+     [
+      "Non-adjacent channel power poor"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "10"
+     ],
+     [
+      "For 40 G/100G, or mixed (10 G/40G /100G /400G)"
+     ]
+    ],
+    [
+     [
+      "Power detection accuracy"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "-1.2"
+     ],
+     [],
+     [
+      "+1.2"
+     ],
+     [
+      "2.5G, 5G, 10G, or 40 G, 100 G, 400 G or mixed 10 G and 40 Gand 100 G and 400 G"
+     ]
+    ],
+    [
+     [
+      "Relative power accuracy"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "1.2"
+     ],
+     [
+      "2.5G, 5G, 10G, or 40 G, 100 G, 400 G or mixed 10 G& 40G & 100G & 400G"
+     ]
+    ],
+    [
+     [
+      "Noise substrate"
+     ],
+     [
+      "dBm"
+     ],
+     [],
+     [
+      "-50"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Repeatability"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "-0.3"
+     ],
+     [],
+     [
+      "+0.3"
+     ],
+     [
+      "Differences in multiple tests for the same scenario (signal channel only)"
+     ]
+    ],
+    [
+     [
+      "Scan Time-All Channels"
+     ],
+     [
+      "ms"
+     ],
+     [],
+     [],
+     [
+      "10"
+     ],
+     []
+    ],
+    [
+     [
+      "Number of scans"
+     ],
+     [
+      "Million"
+     ],
+     [
+      "6.5"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Return loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "30"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Working temperature"
+     ],
+     [
+      "℃"
+     ],
+     [
+      "- 5"
+     ],
+     [],
+     [
+      "65"
+     ],
+     []
+    ],
+    [
+     [
+      "Working relative humidity"
+     ],
+     [
+      "% RH"
+     ],
+     [
+      "- 5"
+     ],
+     [],
+     [
+      "85"
+     ],
+     []
+    ],
+    [
+     [
+      "Storage temperature"
+     ],
+     [
+      "°C"
+     ],
+     [
+      "-40"
+     ],
+     [],
+     [
+      "85"
+     ],
+     []
+    ],
+    [
+     [
+      "Storage Relative Humidity"
+     ],
+     [
+      "% RH"
+     ],
+     [
+      "-5"
+     ],
+     [],
+     [
+      "85"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [
+      "W"
+     ],
+     [],
+     [],
+     [
+      "≤30"
+     ],
+     []
+    ]
+   ],
+   "page": 54,
+   "grid": [
+    151.8,
+    54.2,
+    45.6,
+    43.9,
+    43.2,
+    144.9
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.7",
+   "text": "32×32 OXC Card",
+   "page": 55
+  },
+  {
+   "k": "p",
+   "text": "The 32×32 OXC optical switch is an optical path control device used to control and switch optical paths, playing an important role in optical communication. It is mainly used for multi-channel optical monitoring in optical transmission systems, automatic switching between multiple light sources/detectors in LANs, and multi-point dynamic monitoring in optical sensing systems. In optical test systems, it is used for testing optical fibers, optical components, networks, and field engineering optical cables.",
+   "page": 55
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 55
+  },
+  {
+   "k": "img",
+   "file": "x706.png",
+   "w": 486.6,
+   "h": 45.6,
+   "x": 54,
+   "page": 55
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 61.2,
+   "page": 55
+  },
+  {
+   "k": "img",
+   "file": "x699.png",
+   "w": 234.8,
+   "h": 203.5,
+   "x": 30,
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "Low insertion loss",
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "Fast switching speed",
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "High stability",
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "Hot plug",
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "Supports 32 optical signal inputs/outputs",
+   "page": 55
+  },
+  {
+   "k": "bul",
+   "text": "Real-time detection of optical power at input and output ports",
+   "page": 55
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 55
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Parameters"
+     ],
+     [],
+     [
+      "Unit"
+     ],
+     [
+      "Specifications"
+     ],
+     [],
+     []
+    ],
+    [
+     [],
+     [],
+     [],
+     [
+      "Min"
+     ],
+     [
+      "Typ"
+     ],
+     [
+      "Max"
+     ]
+    ],
+    [
+     [
+      "Wavelength Range"
+     ],
+     [],
+     [
+      "nm"
+     ],
+     [
+      "1525 ~ 1568"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Test Wavelength"
+     ],
+     [],
+     [
+      "nm"
+     ],
+     [
+      "1550"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "16×16"
+     ],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "2.0"
+     ]
+    ],
+    [
+     [],
+     [
+      "32×32"
+     ],
+     [],
+     [],
+     [],
+     [
+      "2.4"
+     ]
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      "45"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Crosstalk 1"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      "50"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "PDL"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "0.4"
+     ]
+    ],
+    [
+     [
+      "WDL"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "0.6"
+     ]
+    ],
+    [
+     [
+      "Repeatability"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [],
+     [],
+     [
+      "≤0.1"
+     ]
+    ],
+    [
+     [
+      "Durability"
+     ],
+     [],
+     [
+      "Cycles"
+     ],
+     [
+      "1x109"
+     ],
+     [],
+     []
+    ]
+   ],
+   "page": 55,
+   "grid": [
+    51.4,
+    56.7,
+    45.0,
+    107.7,
+    114.3,
+    112.1
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Switching Time"
+     ],
+     [
+      "ms"
+     ],
+     [],
+     [],
+     [
+      "7"
+     ]
+    ],
+    [
+     [
+      "Optical Power"
+     ],
+     [
+      "mW"
+     ],
+     [],
+     [],
+     [
+      "500"
+     ]
+    ],
+    [
+     [
+      "Operating Temperature"
+     ],
+     [
+      "℃"
+     ],
+     [
+      "-5"
+     ],
+     [],
+     [
+      "65"
+     ]
+    ],
+    [
+     [
+      "Storage Temperature"
+     ],
+     [
+      "℃"
+     ],
+     [
+      "-40"
+     ],
+     [],
+     [
+      "85"
+     ]
+    ],
+    [
+     [
+      "Relative Humidity"
+     ],
+     [
+      "%"
+     ],
+     [
+      "5"
+     ],
+     [],
+     [
+      "95"
+     ]
+    ],
+    [
+     [
+      "Dimension"
+     ],
+     [
+      "mm"
+     ],
+     [
+      "432 (W) * 262 (D) * 40 (H)"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Power Consumption"
+     ],
+     [
+      "W"
+     ],
+     [
+      "≤60"
+     ],
+     [],
+     []
+    ]
+   ],
+   "page": 56,
+   "grid": [
+    108.2,
+    45.0,
+    107.7,
+    114.2,
+    113.2
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.8",
+   "text": "TFF Card",
+   "page": 57
+  },
+  {
+   "k": "p",
+   "text": "The TFF card is a passive optical-layer device card based on TFF technology, supporting 4 fixed wavelengths and cascaded expansion via EXP ports. The optical splitter/multiplexer provides fixed-wavelength DWDM channel add/drop service functionality.It can detect optical power at the signal input and A/Dxx (IN). The card occupies only 1/4 standard slot capacity.",
+   "page": 57
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 57
+  },
+  {
+   "k": "img",
+   "file": "x720.png",
+   "w": 267.4,
+   "h": 102.6,
+   "x": 54,
+   "page": 57
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 366.7,
+   "page": 57
+  },
+  {
+   "k": "img",
+   "file": "x726.png",
+   "w": 220.9,
+   "h": 114.5,
+   "x": 328,
+   "page": 57
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 57
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Performance Parameter"
+     ],
+     [
+      "Specifications"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [
+      "100"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "Flat-topped spectrum"
+     ]
+    ],
+    [
+     [
+      "Insertion Loss (Exp In to Sig Out)"
+     ],
+     [
+      "≤3"
+     ],
+     [
+      "dB"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss (Sig In to Exp Out)"
+     ],
+     [
+      "≤2"
+     ],
+     [
+      "dB"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss (Add to Sig Out)"
+     ],
+     [
+      "≤2"
+     ],
+     [
+      "dB"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss (Sig In to Drop)"
+     ],
+     [
+      "≤2"
+     ],
+     [
+      "dB"
+     ],
+     []
+    ],
+    [
+     [
+      "3 dB Spectral Width"
+     ],
+     [
+      ">75"
+     ],
+     [
+      "GHz"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent Channel Isolation"
+     ],
+     [
+      ">25"
+     ],
+     [
+      "dB"
+     ],
+     []
+    ],
+    [
+     [
+      "Intra-channel Isolation"
+     ],
+     [
+      ">30"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "Drop direction"
+     ]
+    ],
+    [
+     [
+      "Monitoring Port"
+     ],
+     [
+      "4"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Size"
+     ],
+     [
+      "107 (W) * 262 (D) *40 (H)"
+     ],
+     [
+      "mm"
+     ],
+     []
+    ],
+    [
+     [
+      "Working Temperature"
+     ],
+     [
+      "-5~+55"
+     ],
+     [
+      "℃"
+     ],
+     []
+    ],
+    [
+     [
+      "Storage Temperature"
+     ],
+     [
+      "-40~+85"
+     ],
+     [
+      "℃"
+     ],
+     []
+    ],
+    [
+     [
+      "Related Humidity"
+     ],
+     [
+      "5%~95% no condensation"
+     ],
+     [],
+     []
+    ],
+    [
+     [
+      "Power Dissipation"
+     ],
+     [
+      "≤35"
+     ],
+     [
+      "w"
+     ],
+     []
+    ]
+   ],
+   "page": 57,
+   "grid": [
+    164.8,
+    111.3,
+    105.7,
+    105.8
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Occupied Slots"
+     ],
+     [
+      "1/4 slots, shown in name 1~8 slot"
+     ]
+    ],
+    [
+     [
+      "4 Fixed Wavelengths"
+     ],
+     [
+      "Implementing up and down wave services for four 100GHz interval channels at 191.9/191.8/191.7/191.6THz"
+     ]
+    ],
+    [
+     [
+      "Port Traversal And Extension Cascade"
+     ],
+     [
+      "The EXP IN/OUT port enables cascading of TFF cards supporting 191.6-191.9THz wavelength services (excluding those defined by TFF1619), along with wavelength service traversal."
+     ]
+    ]
+   ],
+   "page": 58,
+   "grid": [
+    187.2,
+    302.5
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "VOA Accuracy Indicators",
+   "page": 58
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Operating Wavelength"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528~1568"
+     ],
+     []
+    ],
+    [
+     [
+      "Type"
+     ],
+     [],
+     [
+      "Bright/ Latching"
+     ],
+     [
+      "The power-off state is characterized by inherent insertion loss or minimum insertion loss."
+     ]
+    ],
+    [
+     [
+      "Scope and Accuracy"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "0~15 @ 0.1dB"
+     ],
+     [
+      "The maximum value must be at least 15dB"
+     ]
+    ],
+    [
+     [
+      "Inherent Insertion Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<1"
+     ],
+     [
+      "Typical value: 0.5dB"
+     ]
+    ],
+    [
+     [
+      "Wavelength Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.3 @0~8dB"
+     ],
+     []
+    ],
+    [
+     [],
+     [],
+     [
+      "<0.6 @8~15dB"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      ">40"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Response Time"
+     ],
+     [
+      "ms"
+     ],
+     [
+      "<200"
+     ],
+     [
+      "No business shall be impaired during the adjustment period"
+     ]
+    ]
+   ],
+   "page": 58,
+   "grid": [
+    137.9,
+    35.0,
+    82.5,
+    234.3
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 58
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (Card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Service Light)"
+     ],
+     [
+      "A solid green light indicates that the device's service configuration is normal and there are no alarms, indicating that it is in good working order."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an urgent alarm in the device's operations (such as signal loss, frame loss, etc.)."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm or a remote alarm in the device's operation."
+     ]
+    ]
+   ],
+   "page": 58,
+   "grid": [
+    131.5,
+    358.2
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "ALM (Alarm Indicator Light)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ]
+   ],
+   "page": 59,
+   "grid": [
+    131.7,
+    357.3
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "TFF Card Wavelength Assignment",
+   "page": 59
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Card"
+     ],
+     [
+      "Port"
+     ],
+     [
+      "Center Frequency"
+     ],
+     [
+      "Center Wavelength"
+     ]
+    ],
+    [
+     [],
+     [],
+     [
+      "THz"
+     ],
+     [
+      "nm"
+     ]
+    ],
+    [
+     [
+      "TFF5659"
+     ],
+     [
+      "A/D59"
+     ],
+     [
+      "195.90"
+     ],
+     [
+      "1530.33"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D58"
+     ],
+     [
+      "195.80"
+     ],
+     [
+      "1531.12"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D57"
+     ],
+     [
+      "195.70"
+     ],
+     [
+      "1531.90"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D56"
+     ],
+     [
+      "195.60"
+     ],
+     [
+      "1532.68"
+     ]
+    ],
+    [
+     [
+      "TFF5255"
+     ],
+     [
+      "A/D55"
+     ],
+     [
+      "195.50"
+     ],
+     [
+      "1533.47"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D54"
+     ],
+     [
+      "195.40"
+     ],
+     [
+      "1534.25"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D53"
+     ],
+     [
+      "195.30"
+     ],
+     [
+      "1535.04"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D52"
+     ],
+     [
+      "195.20"
+     ],
+     [
+      "1535.82"
+     ]
+    ],
+    [
+     [
+      "TFF4750"
+     ],
+     [
+      "A/D50"
+     ],
+     [
+      "195.00"
+     ],
+     [
+      "1537.40"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D49"
+     ],
+     [
+      "194.90"
+     ],
+     [
+      "1538.19"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D48"
+     ],
+     [
+      "194.80"
+     ],
+     [
+      "1538.98"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D47"
+     ],
+     [
+      "194.70"
+     ],
+     [
+      "1539.77"
+     ]
+    ],
+    [
+     [
+      "TFF4346"
+     ],
+     [
+      "A/D46"
+     ],
+     [
+      "194.60"
+     ],
+     [
+      "1540.56"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D45"
+     ],
+     [
+      "194.50"
+     ],
+     [
+      "1541.35"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D44"
+     ],
+     [
+      "194.40"
+     ],
+     [
+      "1542.14"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D43"
+     ],
+     [
+      "194.30"
+     ],
+     [
+      "1542.94"
+     ]
+    ],
+    [
+     [
+      "TFF3841"
+     ],
+     [
+      "A/D41"
+     ],
+     [
+      "194.10"
+     ],
+     [
+      "1544.53"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D40"
+     ],
+     [
+      "194.00"
+     ],
+     [
+      "1545.32"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D39"
+     ],
+     [
+      "193.90"
+     ],
+     [
+      "1546.12"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D38"
+     ],
+     [
+      "193.80"
+     ],
+     [
+      "1546.92"
+     ]
+    ],
+    [
+     [
+      "TFF3437"
+     ],
+     [
+      "A/D37"
+     ],
+     [
+      "193.70"
+     ],
+     [
+      "1547.72"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D36"
+     ],
+     [
+      "193.60"
+     ],
+     [
+      "1548.51"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D35"
+     ],
+     [
+      "193.50"
+     ],
+     [
+      "1549.32"
+     ]
+    ]
+   ],
+   "page": 59,
+   "grid": [
+    127.2,
+    115.9,
+    122.8,
+    123.1
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [],
+     [
+      "A/D34"
+     ],
+     [
+      "193.40"
+     ],
+     [
+      "1550.12"
+     ]
+    ],
+    [
+     [
+      "TFF2932"
+     ],
+     [
+      "A/D32"
+     ],
+     [
+      "193.20"
+     ],
+     [
+      "1551.72"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D31"
+     ],
+     [
+      "193.10"
+     ],
+     [
+      "1552.52"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D30"
+     ],
+     [
+      "193.00"
+     ],
+     [
+      "1553.33"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D29"
+     ],
+     [
+      "192.90"
+     ],
+     [
+      "1554.13"
+     ]
+    ],
+    [
+     [
+      "TFF2528"
+     ],
+     [
+      "A/D28"
+     ],
+     [
+      "192.80"
+     ],
+     [
+      "1551.94"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D27"
+     ],
+     [
+      "192.70"
+     ],
+     [
+      "1555.75"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D26"
+     ],
+     [
+      "192.60"
+     ],
+     [
+      "1556.55"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D25"
+     ],
+     [
+      "192.50"
+     ],
+     [
+      "1557.36"
+     ]
+    ],
+    [
+     [
+      "TFF2023"
+     ],
+     [
+      "A/D23"
+     ],
+     [
+      "192.30"
+     ],
+     [
+      "1558.98"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D22"
+     ],
+     [
+      "192.20"
+     ],
+     [
+      "1559.79"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D21"
+     ],
+     [
+      "192.10"
+     ],
+     [
+      "1560.61"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D20"
+     ],
+     [
+      "192.00"
+     ],
+     [
+      "1561.42"
+     ]
+    ],
+    [
+     [
+      "TFF1619"
+     ],
+     [
+      "A/D19"
+     ],
+     [
+      "191.90"
+     ],
+     [
+      "1562.23"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D18"
+     ],
+     [
+      "191.80"
+     ],
+     [
+      "1563.05"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D17"
+     ],
+     [
+      "191.70"
+     ],
+     [
+      "1563.86"
+     ]
+    ],
+    [
+     [],
+     [
+      "A/D16"
+     ],
+     [
+      "191.60"
+     ],
+     [
+      "1564.68"
+     ]
+    ]
+   ],
+   "page": 60,
+   "grid": [
+    127.2,
+    115.9,
+    122.8,
+    123.1
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.9",
+   "text": "PTM Card",
+   "page": 61
+  },
+  {
+   "k": "p",
+   "text": "The time synchronization PTM cards, including PTM-W and PTM-E cards, each card occupies only 1/4 standard slot capacity.",
+   "page": 61
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 61
+  },
+  {
+   "k": "p",
+   "text": "PTM-E Card Internal Structure Diagram",
+   "page": 61
+  },
+  {
+   "k": "cap",
+   "text": "Working Principle Diagram of PTM-E Card",
+   "x": 339.8,
+   "page": 61
+  },
+  {
+   "k": "img",
+   "file": "x754.png",
+   "w": 210.4,
+   "h": 130.0,
+   "x": 330,
+   "page": 61
+  },
+  {
+   "k": "img",
+   "file": "x752.png",
+   "w": 267.4,
+   "h": 102.6,
+   "x": 54,
+   "page": 61
+  },
+  {
+   "k": "p",
+   "text": "Internal Structure Diagram of the PTM-W Card",
+   "page": 61
+  },
+  {
+   "k": "cap",
+   "text": "Working Principle Diagramof PTM-W Card",
+   "x": 335.0,
+   "page": 61
+  },
+  {
+   "k": "img",
+   "file": "x755.png",
+   "w": 220.1,
+   "h": 131.2,
+   "x": 327,
+   "page": 61
+  },
+  {
+   "k": "img",
+   "file": "x753.png",
+   "w": 268.7,
+   "h": 103.2,
+   "x": 54,
+   "page": 61
+  },
+  {
+   "k": "p",
+   "text": "The SFP module adopts a GE-rate colored optical module, with wavelengths of 196.0 THz (C60) and 196.1 THz (C61).",
+   "page": 61
+  },
+  {
+   "k": "p",
+   "text": "Note: For eastbound and westbound applications, the S60 and S61 filter positions inside the PTM card are reversed.",
+   "page": 61
+  },
+  {
+   "k": "cap",
+   "text": "Technical Specifications of PTM-E/PTM-W Card",
+   "x": 54.0,
+   "page": 61
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "LINE In to C61/60 Out/In"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤1.3"
+     ],
+     []
+    ],
+    [
+     [
+      "LINE In to SIG Out"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤1.3"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss (SIG In to LINE Out)"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤0.3"
+     ],
+     []
+    ],
+    [
+     [
+      "Line Delay Difference (LINE In to PTPC61Out/In)"
+     ],
+     [
+      "ns"
+     ],
+     [
+      "≤±1"
+     ],
+     []
+    ],
+    [
+     [
+      "Line Delay Difference (LINE Out to PTPC60Out/In)"
+     ],
+     [
+      "ns"
+     ],
+     [
+      "≤±1"
+     ],
+     []
+    ]
+   ],
+   "page": 61,
+   "grid": [
+    255.5,
+    53.8,
+    76.9,
+    103.9
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Indicator Light Description",
+   "page": 62
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Name"
+     ],
+     [
+      "Function Description"
+     ]
+    ],
+    [
+     [
+      "STAT (Card Operating Status Indicator)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ],
+    [
+     [
+      "SRV (Service Light)"
+     ],
+     [
+      "A solid green light indicates that the device's service configuration is normal and there are no alarms, indicating that it is in good working order."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an urgent alarm in the device's operations (such as signal loss, frame loss, etc.)."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm or a remote alarm in the device's operation."
+     ]
+    ],
+    [
+     [
+      "ALM (Alarm Indicator Light)"
+     ],
+     [
+      "A solid green light indicates that the device is powered on and functioning normally."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid red light indicates an emergency alarm on the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "A solid yellow light indicates a minor alarm in the device."
+     ]
+    ],
+    [
+     [],
+     [
+      "If the light is off, it means the device is not powered on or is not working properly."
+     ]
+    ]
+   ],
+   "page": 62,
+   "grid": [
+    105.8,
+    383.9
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.10",
+   "text": "OSC Card",
+   "page": 63,
+   "src_num": "1.3.9",
+   "renumbered": true
+  },
+  {
+   "k": "p",
+   "text": "The OSC card is an important card for WDM transmission system management and enables unified network management of equipment across multiple sites. It can be deployed at OA, OADM, OTM, and other sites. By transmitting management information at 1510/1550 nm, it connects the entire network to a unified management platform.",
+   "page": 63
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 63
+  },
+  {
+   "k": "img",
+   "file": "x769.png",
+   "w": 275.6,
+   "h": 106.3,
+   "x": 160,
+   "page": 63
+  },
+  {
+   "k": "cap",
+   "text": "Function Illustration",
+   "x": 54.0,
+   "page": 63
+  },
+  {
+   "k": "img",
+   "file": "x770.png",
+   "w": 373.1,
+   "h": 271.4,
+   "x": 111,
+   "page": 63
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 63
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Gigabit-speed OSC"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Operating wavelength"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1510/1550"
+     ],
+     []
+    ],
+    [
+     [
+      "Rate"
+     ],
+     [
+      "Gb/s"
+     ],
+     [
+      "≥1.25"
+     ],
+     []
+    ]
+   ],
+   "page": 63,
+   "grid": [
+    162.7,
+    52.5,
+    84.4,
+    184.4
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Transmit power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      ">-3"
+     ],
+     []
+    ],
+    [
+     [
+      "Transmission distance"
+     ],
+     [
+      "Km"
+     ],
+     [
+      "80"
+     ],
+     []
+    ],
+    [
+     [
+      "Transmission loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "30"
+     ],
+     [
+      "Transmit optical power − Receiver sensitivity"
+     ]
+    ],
+    [
+     [
+      "Receiver sensitivity"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≤-28"
+     ],
+     []
+    ],
+    [
+     [
+      "Maximum input optical power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≥-3"
+     ],
+     []
+    ],
+    [
+     [
+      "Absolute maximum input optical power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≥10"
+     ],
+     [
+      "@ Optical module failure"
+     ]
+    ],
+    [
+     [
+      "-20 dB spectral width"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "≤1"
+     ],
+     []
+    ],
+    [
+     [
+      "100 Mbps-rate OSC"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Operating wavelength"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1510/1550"
+     ],
+     []
+    ],
+    [
+     [
+      "Rate"
+     ],
+     [
+      "Mb/s"
+     ],
+     [
+      "≥100"
+     ],
+     []
+    ],
+    [
+     [
+      "Transmit power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      ">-3"
+     ],
+     []
+    ],
+    [
+     [
+      "Transmission distance"
+     ],
+     [
+      "Km"
+     ],
+     [
+      ">100"
+     ],
+     []
+    ],
+    [
+     [
+      "Transmission loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≥38"
+     ],
+     [
+      "Transmit optical power − Receiver sensitivity"
+     ]
+    ],
+    [
+     [
+      "Receiver sensitivity"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≤-40"
+     ],
+     []
+    ],
+    [
+     [
+      "Maximum input optical power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≥-8"
+     ],
+     []
+    ],
+    [
+     [
+      "Absolute maximum input optical power"
+     ],
+     [
+      "dBm"
+     ],
+     [
+      "≥-4"
+     ],
+     [
+      "@ Optical module failure"
+     ]
+    ],
+    [
+     [
+      "-20 dB spectral width"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "≤1"
+     ],
+     []
+    ],
+    [
+     [
+      "Application Notes for Gigabit OSC and 100M OSC:"
+     ],
+     [],
+     [],
+     []
+    ]
+   ],
+   "page": 64,
+   "grid": [
+    164.2,
+    52.5,
+    84.4,
+    185.1
+   ]
+  },
+  {
+   "k": "p",
+   "text": "If the maximum gain of the EDFA modules (PA, LA, etc.) on the optical amplifier board does not exceed 25 dB, use Gigabit OSC.",
+   "page": 64
+  },
+  {
+   "k": "p",
+   "text": "If the maximum gain of the EDFA modules (PA, LA, etc.) on the optical amplifier board exceeds 25 dB, use 100M OSC.",
+   "page": 64
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.11",
+   "text": "MUX/DeMUX Card",
+   "page": 65
+  },
+  {
+   "k": "sub",
+   "text": "OMD 08 Card",
+   "page": 65
+  },
+  {
+   "k": "p",
+   "text": "The ODM08 is a MUX/DEMUX card based on WDM technology. The MUX card multiplexes multiple standard DWDM or CWDM wavelengths onto a single fiber for transmission, while the DEMUX card separates the multiple standard DWDM or CWDM wavelengths carried over a single fiber.",
+   "page": 65
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 65
+  },
+  {
+   "k": "img",
+   "file": "x789.png",
+   "w": 262.8,
+   "h": 101.2,
+   "x": 54,
+   "page": 65
+  },
+  {
+   "k": "cap",
+   "text": "Working Principle and Signal Flow",
+   "x": 328.4,
+   "page": 65
+  },
+  {
+   "k": "img",
+   "file": "x790.png",
+   "w": 219.7,
+   "h": 115.3,
+   "x": 322,
+   "page": 65
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 65
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "Channel Count"
+     ],
+     [],
+     [
+      "Ch"
+     ],
+     [
+      "8"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel Count"
+     ],
+     [],
+     [
+      "nm"
+     ],
+     [
+      "C21~C28"
+     ],
+     [
+      "Optional C-band wavelengths"
+     ]
+    ],
+    [
+     [
+      "Channel Passband"
+     ],
+     [],
+     [
+      "nm"
+     ],
+     [
+      "±0.11"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      "<2.8"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      ">50"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      "<0.1"
+     ],
+     []
+    ],
+    [
+     [
+      "Isolation"
+     ],
+     [
+      "Adjacent Channel"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≥35"
+     ],
+     []
+    ],
+    [
+     [],
+     [
+      "Non-Adjacent"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≥40"
+     ],
+     []
+    ],
+    [
+     [
+      "Passband Ripple"
+     ],
+     [],
+     [
+      "dB"
+     ],
+     [
+      "<0.3"
+     ],
+     []
+    ],
+    [
+     [
+      "Directivity"
+     ],
+     [],
+     [
+      "nm"
+     ],
+     [
+      ">55"
+     ],
+     []
+    ],
+    [
+     [
+      "-Polarization Mode Dispersion"
+     ],
+     [],
+     [
+      "ps"
+     ],
+     [
+      "<0.1"
+     ],
+     []
+    ],
+    [
+     [
+      "Power Handling"
+     ],
+     [],
+     [
+      "mW"
+     ],
+     [
+      "<500"
+     ],
+     []
+    ],
+    [
+     [
+      "Size"
+     ],
+     [],
+     [
+      "mm"
+     ],
+     [
+      "107 (W) * 262 (D) *40 (H)"
+     ],
+     []
+    ],
+    [
+     [
+      "Working Temperature"
+     ],
+     [],
+     [
+      "℃"
+     ],
+     [
+      "-5~+55"
+     ],
+     []
+    ],
+    [
+     [
+      "Storage Temperature"
+     ],
+     [],
+     [
+      "℃"
+     ],
+     [
+      "-40~+85"
+     ],
+     []
+    ],
+    [
+     [
+      "Related Humidity"
+     ],
+     [],
+     [],
+     [
+      "5%~95% no condensation"
+     ],
+     []
+    ]
+   ],
+   "page": 65,
+   "grid": [
+    81.3,
+    81.4,
+    76.1,
+    116.3,
+    129.0
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "Interface Definition",
+   "page": 66
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Interface Silkscreen"
+     ],
+     [
+      "Name"
+     ],
+     [
+      "Function / Connection"
+     ]
+    ],
+    [
+     [
+      "OD/OM"
+     ],
+     [
+      "Multiplexing Port"
+     ],
+     [
+      "Multiplexing Output Port / Demultiplexing Input Port"
+     ]
+    ],
+    [
+     [
+      "T C21 R~T C28 R"
+     ],
+     [
+      "Wavelength Channel Interface"
+     ],
+     [
+      "Channel Input/Output Interface"
+     ]
+    ],
+    [
+     [
+      "T EXP R"
+     ],
+     [
+      "Add/Drop Port"
+     ],
+     [
+      "Channel Add/Drop Port"
+     ]
+    ]
+   ],
+   "page": 66,
+   "grid": [
+    196.5,
+    117.4,
+    173.6
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "OMD 48 Card",
+   "page": 66
+  },
+  {
+   "k": "p",
+   "text": "The passive MUX device for signal splitting operates independently of the sub-frame chassis and can be installed in a standard 19-inch data cabinet, with a height of 1U.",
+   "page": 66
+  },
+  {
+   "k": "cap",
+   "text": "Product Diagram",
+   "x": 54.0,
+   "page": 66
+  },
+  {
+   "k": "img",
+   "file": "x798.png",
+   "w": 487.0,
+   "h": 48.4,
+   "x": 51,
+   "page": 66
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 66
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Function"
+     ],
+     [
+      "Description"
+     ]
+    ],
+    [
+     [
+      "Basic Function"
+     ],
+     [
+      "The 48-channel DWDM100GHz interval signal combining and splitting function is realized. The wavelength range of the 48th odd-numbered wave is 1528.773nm~1566.314nm in C-band. The odd-numbered wavelength range of 48 is C-band 1529.163nm~1566.723nm."
+     ]
+    ],
+    [
+     [
+      "Split Wave Function"
+     ],
+     [
+      "The combined wave direction: The even-numbered wave 48-channel single-wavelength optical signal is multiplexed into a single optical fiber, amplified by an amplifier disk, and then transmitted via the line. The splitting direction: 1 multi-wavelength optical signal is divided into 48 even-numbered wavelengths."
+     ]
+    ],
+    [
+     [
+      "Online Monitoring Feature"
+     ],
+     [
+      "The system provides an online monitoring port, which can be connected to a spectrometer to monitor the spectral performance of the optical signals input and output by the line without interrupting the service."
+     ]
+    ]
+   ],
+   "page": 66,
+   "grid": [
+    108.7,
+    365.6
+   ]
+  },
+  {
+   "k": "cap",
+   "text": "Working Principle and Signal Flow",
+   "x": 54.0,
+   "page": 67
+  },
+  {
+   "k": "img",
+   "file": "x805.png",
+   "w": 227.0,
+   "h": 143.6,
+   "x": 183,
+   "page": 67
+  },
+  {
+   "k": "p",
+   "text": "The IN optical port receives the composite signal transmitted from the upstream station, splits it into 48/96 wavelengths, and outputs them through the D14 to D61 optical ports respectively.",
+   "page": 67
+  },
+  {
+   "k": "p",
+   "text": "The A14 to A61 optical ports are used to combine 48 wavelengths, and the combined signal is output through the OUT optical port.",
+   "page": 67
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 67
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "MUX"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Channel Count"
+     ],
+     [
+      "Ch"
+     ],
+     [
+      "48"
+     ],
+     [
+      "Optional 96 channels @ 50 GHz"
+     ]
+    ],
+    [
+     [
+      "Wavelength Coverage"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528.773~1566.314"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "100"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<5.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      ">45"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-22"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Non-adjacent Channel Isolation degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-30"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Maximum Difference in Insertion Loss Per Channel"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<1.2"
+     ],
+     []
+    ],
+    [
+     [
+      "Central Frequency Deviation"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "±0.05"
+     ],
+     []
+    ],
+    [
+     [
+      "-0.5 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.2"
+     ],
+     []
+    ],
+    [
+     [
+      "-1 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.4"
+     ],
+     []
+    ],
+    [
+     [
+      "-3 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.6"
+     ],
+     []
+    ],
+    [
+     [
+      "DeMUX"
+     ],
+     [],
+     [],
+     []
+    ]
+   ],
+   "page": 67,
+   "grid": [
+    214.3,
+    50.0,
+    90.8,
+    131.9
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Channel Count"
+     ],
+     [
+      "Ch"
+     ],
+     [
+      "48"
+     ],
+     [
+      "Optional 96 channels @ 50 GHz"
+     ]
+    ],
+    [
+     [
+      "Wavelength Coverage"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528.773~1566.314"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "100"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<5.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      ">45"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-22"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Non-adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-30"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Maximum Difference in Insertion Loss Per Channel"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<2"
+     ],
+     []
+    ],
+    [
+     [
+      "Central Frequency Deviation"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "±0.05"
+     ],
+     []
+    ],
+    [
+     [
+      "-0.5 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.2"
+     ],
+     []
+    ],
+    [
+     [
+      "-1 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.4"
+     ],
+     []
+    ],
+    [
+     [
+      "-3 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.6"
+     ],
+     []
+    ]
+   ],
+   "page": 68,
+   "grid": [
+    214.4,
+    50.0,
+    90.8,
+    132.0
+   ]
+  },
+  {
+   "k": "h",
+   "level": 3,
+   "num": "1.3.12",
+   "text": "VMUX48",
+   "page": 69
+  },
+  {
+   "k": "p",
+   "text": "VMUX48 (VOA + MUX): Multiplexes 48 wavelengths into one fiber, with per-channel optical power independently adjustable via built-in VOAs before multiplexing.The passive VMUX48 device for signal splitting operates independently of the sub-frame chassis and can be installed in a standard 19-inch data cabinet, with a height of 1U.",
+   "page": 69
+  },
+  {
+   "k": "img",
+   "file": "x818.png",
+   "w": 486.8,
+   "h": 46.6,
+   "x": 54,
+   "page": 69
+  },
+  {
+   "k": "cap",
+   "text": "Working Principle and Signal Flow",
+   "x": 54.0,
+   "page": 69
+  },
+  {
+   "k": "img",
+   "file": "x819.png",
+   "w": 440.4,
+   "h": 180.1,
+   "x": 77,
+   "page": 69
+  },
+  {
+   "k": "sub",
+   "text": "Product Specification",
+   "page": 69
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Project"
+     ],
+     [
+      "Unit"
+     ],
+     [
+      "Metric"
+     ],
+     [
+      "Remarks"
+     ]
+    ],
+    [
+     [
+      "MUX"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Channel Count"
+     ],
+     [
+      "Ch"
+     ],
+     [
+      "48"
+     ],
+     [
+      "Optional 96 channels @ 50 GHz"
+     ]
+    ],
+    [
+     [
+      "Wavelength Coverage"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528.773~1566.314"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "100"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<5.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      ">45"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-22"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Non-adjacent Channel Isolation degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-30"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Maximum Difference in Insertion Loss Per Channel"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<1.2"
+     ],
+     []
+    ]
+   ],
+   "page": 69,
+   "grid": [
+    215.5,
+    50.0,
+    85.6,
+    131.8
+   ]
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Central Frequency Deviation"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "±0.05"
+     ],
+     []
+    ],
+    [
+     [
+      "-0.5 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.2"
+     ],
+     []
+    ],
+    [
+     [
+      "-1 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.4"
+     ],
+     []
+    ],
+    [
+     [
+      "-3 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.6"
+     ],
+     []
+    ],
+    [
+     [
+      "DeMUX"
+     ],
+     [],
+     [],
+     []
+    ],
+    [
+     [
+      "Channel Count"
+     ],
+     [
+      "Ch"
+     ],
+     [
+      "48"
+     ],
+     [
+      "Optional 96 channels @ 50 GHz"
+     ]
+    ],
+    [
+     [
+      "Wavelength Coverage"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "1528.773~1566.314"
+     ],
+     []
+    ],
+    [
+     [
+      "Channel Spacing"
+     ],
+     [
+      "GHz"
+     ],
+     [
+      "100"
+     ],
+     []
+    ],
+    [
+     [
+      "Insertion Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<5.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Return Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      ">45"
+     ],
+     []
+    ],
+    [
+     [
+      "Polarization Dependent Loss"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<0.5"
+     ],
+     []
+    ],
+    [
+     [
+      "Adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-22"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Non-adjacent Channel Isolation Degree"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "≤-30"
+     ],
+     [
+      "Within the reference passband"
+     ]
+    ],
+    [
+     [
+      "Maximum Difference in Insertion Loss Per Channel"
+     ],
+     [
+      "dB"
+     ],
+     [
+      "<2"
+     ],
+     []
+    ],
+    [
+     [
+      "Central Frequency Deviation"
+     ],
+     [
+      "nm"
+     ],
+     [
+      "±0.05"
+     ],
+     []
+    ],
+    [
+     [
+      "-0.5 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.2"
+     ],
+     []
+    ],
+    [
+     [
+      "-1 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.4"
+     ],
+     []
+    ],
+    [
+     [
+      "-3 dB Bandwidth"
+     ],
+     [
+      "nm"
+     ],
+     [
+      ">0.6"
+     ],
+     []
+    ]
+   ],
+   "page": 70,
+   "grid": [
+    214.4,
+    50.0,
+    85.6,
+    132.0
+   ]
+  },
+  {
+   "k": "sub",
+   "text": "C-Band 48-Channel Assignment Table",
+   "page": 71
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Channel"
+     ],
+     [
+      "(GHZ)"
+     ],
+     [
+      "λ(nm)"
+     ],
+     [
+      "Channel"
+     ],
+     [
+      "(GHZ)"
+     ],
+     [
+      "λ(nm)"
+     ]
+    ],
+    [
+     [
+      "C14"
+     ],
+     [
+      "196100"
+     ],
+     [
+      "1528.77"
+     ],
+     [
+      "C38"
+     ],
+     [
+      "193700"
+     ],
+     [
+      "1547.72"
+     ]
+    ],
+    [
+     [
+      "C15"
+     ],
+     [
+      "196000"
+     ],
+     [
+      "1529.55"
+     ],
+     [
+      "C39"
+     ],
+     [
+      "193600"
+     ],
+     [
+      "1548.51"
+     ]
+    ],
+    [
+     [
+      "C16"
+     ],
+     [
+      "195900"
+     ],
+     [
+      "1530.33"
+     ],
+     [
+      "C40"
+     ],
+     [
+      "193500"
+     ],
+     [
+      "1549.32"
+     ]
+    ],
+    [
+     [
+      "C17"
+     ],
+     [
+      "195800"
+     ],
+     [
+      "1531.12"
+     ],
+     [
+      "C41"
+     ],
+     [
+      "193400"
+     ],
+     [
+      "1550.12"
+     ]
+    ],
+    [
+     [
+      "C18"
+     ],
+     [
+      "195700"
+     ],
+     [
+      "1531.90"
+     ],
+     [
+      "C42"
+     ],
+     [
+      "193300"
+     ],
+     [
+      "1550.92"
+     ]
+    ],
+    [
+     [
+      "C19"
+     ],
+     [
+      "195600"
+     ],
+     [
+      "1532.68"
+     ],
+     [
+      "C43"
+     ],
+     [
+      "193200"
+     ],
+     [
+      "1551.72"
+     ]
+    ],
+    [
+     [
+      "C20"
+     ],
+     [
+      "195500"
+     ],
+     [
+      "1533.47"
+     ],
+     [
+      "C44"
+     ],
+     [
+      "193100"
+     ],
+     [
+      "1552.52"
+     ]
+    ],
+    [
+     [
+      "C21"
+     ],
+     [
+      "195400"
+     ],
+     [
+      "1534.25"
+     ],
+     [
+      "C45"
+     ],
+     [
+      "193000"
+     ],
+     [
+      "1553.33"
+     ]
+    ],
+    [
+     [
+      "C22"
+     ],
+     [
+      "195300"
+     ],
+     [
+      "1535.04"
+     ],
+     [
+      "C46"
+     ],
+     [
+      "192900"
+     ],
+     [
+      "1554.13"
+     ]
+    ],
+    [
+     [
+      "C23"
+     ],
+     [
+      "195200"
+     ],
+     [
+      "1535.82"
+     ],
+     [
+      "C47"
+     ],
+     [
+      "192800"
+     ],
+     [
+      "1554.94"
+     ]
+    ],
+    [
+     [
+      "C24"
+     ],
+     [
+      "195100"
+     ],
+     [
+      "1536.61"
+     ],
+     [
+      "C48"
+     ],
+     [
+      "192700"
+     ],
+     [
+      "1555.75"
+     ]
+    ],
+    [
+     [
+      "C25"
+     ],
+     [
+      "195000"
+     ],
+     [
+      "1537.40"
+     ],
+     [
+      "C49"
+     ],
+     [
+      "192600"
+     ],
+     [
+      "1556.55"
+     ]
+    ],
+    [
+     [
+      "C26"
+     ],
+     [
+      "194900"
+     ],
+     [
+      "1538.19"
+     ],
+     [
+      "C50"
+     ],
+     [
+      "192500"
+     ],
+     [
+      "1557.36"
+     ]
+    ],
+    [
+     [
+      "C27"
+     ],
+     [
+      "194800"
+     ],
+     [
+      "1538.98"
+     ],
+     [
+      "C51"
+     ],
+     [
+      "192400"
+     ],
+     [
+      "1558.17"
+     ]
+    ],
+    [
+     [
+      "C28"
+     ],
+     [
+      "194700"
+     ],
+     [
+      "1539.77"
+     ],
+     [
+      "C52"
+     ],
+     [
+      "192300"
+     ],
+     [
+      "1558.98"
+     ]
+    ],
+    [
+     [
+      "C29"
+     ],
+     [
+      "194600"
+     ],
+     [
+      "1540.56"
+     ],
+     [
+      "C53"
+     ],
+     [
+      "192200"
+     ],
+     [
+      "1559.79"
+     ]
+    ],
+    [
+     [
+      "C30"
+     ],
+     [
+      "194500"
+     ],
+     [
+      "1541.35"
+     ],
+     [
+      "C54"
+     ],
+     [
+      "192100"
+     ],
+     [
+      "1560.61"
+     ]
+    ],
+    [
+     [
+      "C31"
+     ],
+     [
+      "194400"
+     ],
+     [
+      "1542.14"
+     ],
+     [
+      "C55"
+     ],
+     [
+      "192000"
+     ],
+     [
+      "1561.42"
+     ]
+    ],
+    [
+     [
+      "C32"
+     ],
+     [
+      "194300"
+     ],
+     [
+      "1542.94"
+     ],
+     [
+      "C56"
+     ],
+     [
+      "191900"
+     ],
+     [
+      "1562.23"
+     ]
+    ],
+    [
+     [
+      "C33"
+     ],
+     [
+      "194200"
+     ],
+     [
+      "1543.73"
+     ],
+     [
+      "C57"
+     ],
+     [
+      "191800"
+     ],
+     [
+      "1563.05"
+     ]
+    ],
+    [
+     [
+      "C34"
+     ],
+     [
+      "194100"
+     ],
+     [
+      "1544.53"
+     ],
+     [
+      "C58"
+     ],
+     [
+      "191700"
+     ],
+     [
+      "1563.86"
+     ]
+    ],
+    [
+     [
+      "C35"
+     ],
+     [
+      "194000"
+     ],
+     [
+      "1545.32"
+     ],
+     [
+      "C59"
+     ],
+     [
+      "191600"
+     ],
+     [
+      "1564.68"
+     ]
+    ],
+    [
+     [
+      "C36"
+     ],
+     [
+      "193900"
+     ],
+     [
+      "1546.12"
+     ],
+     [
+      "C60"
+     ],
+     [
+      "191500"
+     ],
+     [
+      "1565.50"
+     ]
+    ],
+    [
+     [
+      "C37"
+     ],
+     [
+      "193800"
+     ],
+     [
+      "1546.92"
+     ],
+     [
+      "C61"
+     ],
+     [
+      "191400"
+     ],
+     [
+      "1566.31"
+     ]
+    ]
+   ],
+   "page": 71,
+   "grid": [
+    78.6,
+    78.9,
+    78.9,
+    78.6,
+    78.9,
+    78.9
+   ]
+  },
+  {
+   "k": "h",
+   "level": 1,
+   "num": "2",
+   "text": "Optical Modules",
+   "page": 72
+  },
+  {
+   "k": "table",
+   "rows": [
+    [
+     [
+      "Optical Module Type"
+     ],
+     [
+      "Specifications"
+     ],
+     [
+      "Applicable Cards"
+     ]
+    ],
+    [
+     [
+      "SFP"
+     ],
+     [
+      "GE SFP 1310nm 10km"
+     ],
+     [
+      "PTM-E, PTM-W, M20D1, M8X2, M10S1"
+     ]
+    ],
+    [
+     [],
+     [
+      "GE SFP CH60 80km"
+     ],
+     [
+      "PTM-E, PTM-W PTM-E, PTM-W"
+     ]
+    ],
+    [
+     [],
+     [
+      "GE SFP CH61 80km"
+     ],
+     []
+    ],
+    [
+     [
+      "SFP+"
+     ],
+     [
+      "10G SFP+ 1310nm 10km"
+     ],
+     [
+      "M20D1, M2H10D1, M10S1"
+     ]
+    ],
+    [
+     [],
+     [
+      "8G SFP+ 1310nm 10km 8G SFP+ 850nm 100m"
+     ],
+     [
+      "M2H10D1"
+     ]
+    ],
+    [
+     [],
+     [
+      "16G SFP+ 1310nm 10km 16G SFP+ 850nm 100m"
+     ],
+     [
+      "M2H10D1"
+     ]
+    ],
+    [
+     [],
+     [
+      "32G SFP+ 1310nm 10km 32G SFP+ 850nm 100m"
+     ],
+     [
+      "M2H10D1"
+     ]
+    ],
+    [
+     [
+      "QSFP+"
+     ],
+     [
+      "40G QSFP+ LR4 1310nm 10km"
+     ],
+     [
+      "M2H10D1"
+     ]
+    ],
+    [
+     [],
+     [
+      "40G QSFP+ SR4 850nm"
+     ],
+     []
+    ],
+    [
+     [
+      "QSFP28"
+     ],
+     [
+      "100G QSFP28 LR4 1310nm 10km"
+     ],
+     [
+      "T4Q1, T4D2, M2H10D1, T8E2.M10S1, T4Q2"
+     ]
+    ],
+    [
+     [],
+     [
+      "100G QSFP28 CWDM4 2km"
+     ],
+     []
+    ],
+    [
+     [],
+     [
+      "100G QSFP28 SR4 850nm"
+     ],
+     []
+    ],
+    [
+     [
+      "QSFP-DD"
+     ],
+     [
+      "400G QSFP-DD LR4 1310nm 10km"
+     ],
+     [
+      "T4Q2, T4Q4"
+     ]
+    ],
+    [
+     [],
+     [
+      "400G QSFP-DD DCO"
+     ],
+     [
+      "T4Q4, T4E1, T4Q2"
+     ]
+    ],
+    [
+     [
+      "QSFP112"
+     ],
+     [
+      "400G QSFP112 LR4 1310nm 10km"
+     ],
+     [
+      "T8E2"
+     ]
+    ],
+    [
+     [
+      "CFP2"
+     ],
+     [
+      "200G CFP2 coherent DCO"
+     ],
+     [
+      "T4D2, M20D1, M2H10D1"
+     ]
+    ],
+    [
+     [],
+     [
+      "400G CFP2 coherent DCO"
+     ],
+     [
+      "T4Q1, T4Q2, T4Q1E"
+     ]
+    ],
+    [
+     [],
+     [
+      "800G CFP2 coherent DCO"
+     ],
+     [
+      "T8E2, T4E1"
+     ]
+    ]
+   ],
+   "page": 72,
+   "grid": [
+    122.6,
+    168.4,
+    191.7
+   ]
+  }
+ ],
+ "images": {
+  "138": {
+   "file": "x138.png",
+   "w": 1280,
+   "h": 314
+  },
+  "139": {
+   "file": "x139.png",
+   "w": 1854,
+   "h": 680
+  },
+  "141": {
+   "file": "x141.png",
+   "w": 1941,
+   "h": 649
+  },
+  "160": {
+   "file": "x160.png",
+   "w": 1904,
+   "h": 719
+  },
+  "170": {
+   "file": "x170.png",
+   "w": 736,
+   "h": 372
+  },
+  "207": {
+   "file": "x207.png",
+   "w": 844,
+   "h": 643
+  },
+  "244": {
+   "file": "x244.png",
+   "w": 1280,
+   "h": 566
+  },
+  "260": {
+   "file": "x260.png",
+   "w": 2080,
+   "h": 842
+  },
+  "269": {
+   "file": "x269.png",
+   "w": 356,
+   "h": 266
+  },
+  "277": {
+   "file": "x277.png",
+   "w": 281,
+   "h": 164
+  },
+  "286": {
+   "file": "x286.png",
+   "w": 1271,
+   "h": 1259
+  },
+  "301": {
+   "file": "x301.png",
+   "w": 152,
+   "h": 200
+  },
+  "323": {
+   "file": "x323.png",
+   "w": 653,
+   "h": 630
+  },
+  "324": {
+   "file": "x324.png",
+   "w": 953,
+   "h": 372
+  },
+  "332": {
+   "file": "x332.png",
+   "w": 1787,
+   "h": 355
+  },
+  "333": {
+   "file": "x333.png",
+   "w": 896,
+   "h": 788
+  },
+  "352": {
+   "file": "x352.png",
+   "w": 1843,
+   "h": 366
+  },
+  "359": {
+   "file": "x359.png",
+   "w": 1034,
+   "h": 815
+  },
+  "360": {
+   "file": "x360.png",
+   "w": 921,
+   "h": 819
+  },
+  "361": {
+   "file": "x361.png",
+   "w": 917,
+   "h": 822
+  },
+  "380": {
+   "file": "x380.png",
+   "w": 1844,
+   "h": 365
+  },
+  "381": {
+   "file": "x381.png",
+   "w": 1596,
+   "h": 763
+  },
+  "382": {
+   "file": "x382.png",
+   "w": 782,
+   "h": 739
+  },
+  "396": {
+   "file": "x396.png",
+   "w": 1587,
+   "h": 620
+  },
+  "397": {
+   "file": "x397.png",
+   "w": 814,
+   "h": 651
+  },
+  "405": {
+   "file": "x405.png",
+   "w": 1255,
+   "h": 492
+  },
+  "412": {
+   "file": "x412.png",
+   "w": 1097,
+   "h": 792
+  },
+  "413": {
+   "file": "x413.png",
+   "w": 671,
+   "h": 734
+  },
+  "427": {
+   "file": "x427.png",
+   "w": 1870,
+   "h": 728
+  },
+  "434": {
+   "file": "x434.png",
+   "w": 1015,
+   "h": 780
+  },
+  "435": {
+   "file": "x435.png",
+   "w": 751,
+   "h": 735
+  },
+  "449": {
+   "file": "x449.png",
+   "w": 1122,
+   "h": 437
+  },
+  "456": {
+   "file": "x456.png",
+   "w": 966,
+   "h": 788
+  },
+  "457": {
+   "file": "x457.png",
+   "w": 790,
+   "h": 575
+  },
+  "471": {
+   "file": "x471.png",
+   "w": 1144,
+   "h": 460
+  },
+  "472": {
+   "file": "x472.png",
+   "w": 1039,
+   "h": 799
+  },
+  "480": {
+   "file": "x480.png",
+   "w": 1141,
+   "h": 459
+  },
+  "481": {
+   "file": "x481.png",
+   "w": 1198,
+   "h": 560
+  },
+  "488": {
+   "file": "x488.png",
+   "w": 754,
+   "h": 609
+  },
+  "502": {
+   "file": "x502.png",
+   "w": 1858,
+   "h": 369
+  },
+  "503": {
+   "file": "x503.png",
+   "w": 923,
+   "h": 752
+  },
+  "504": {
+   "file": "x504.png",
+   "w": 1055,
+   "h": 514
+  },
+  "518": {
+   "file": "x518.png",
+   "w": 1147,
+   "h": 443
+  },
+  "525": {
+   "file": "x525.png",
+   "w": 1003,
+   "h": 694
+  },
+  "540": {
+   "file": "x540.png",
+   "w": 1202,
+   "h": 215
+  },
+  "548": {
+   "file": "x548.png",
+   "w": 836,
+   "h": 369
+  },
+  "549": {
+   "file": "x549.png",
+   "w": 1199,
+   "h": 459
+  },
+  "550": {
+   "file": "x550.png",
+   "w": 1207,
+   "h": 466
+  },
+  "551": {
+   "file": "x551.png",
+   "w": 772,
+   "h": 476
+  },
+  "558": {
+   "file": "x558.png",
+   "w": 1199,
+   "h": 464
+  },
+  "559": {
+   "file": "x559.png",
+   "w": 773,
+   "h": 458
+  },
+  "572": {
+   "file": "x572.png",
+   "w": 1202,
+   "h": 462
+  },
+  "573": {
+   "file": "x573.png",
+   "w": 605,
+   "h": 395
+  },
+  "587": {
+   "file": "x587.png",
+   "w": 1201,
+   "h": 460
+  },
+  "588": {
+   "file": "x588.png",
+   "w": 1147,
+   "h": 462
+  },
+  "595": {
+   "file": "x595.png",
+   "w": 62,
+   "h": 50
+  },
+  "596": {
+   "file": "x596.png",
+   "w": 1204,
+   "h": 464
+  },
+  "597": {
+   "file": "x597.png",
+   "w": 1187,
+   "h": 727
+  },
+  "616": {
+   "file": "x616.png",
+   "w": 1201,
+   "h": 460
+  },
+  "630": {
+   "file": "x630.png",
+   "w": 1201,
+   "h": 224
+  },
+  "631": {
+   "file": "x631.png",
+   "w": 1150,
+   "h": 549
+  },
+  "657": {
+   "file": "x657.png",
+   "w": 1212,
+   "h": 818
+  },
+  "659": {
+   "file": "x659.png",
+   "w": 1203,
+   "h": 224
+  },
+  "673": {
+   "file": "x673.png",
+   "w": 1201,
+   "h": 463
+  },
+  "680": {
+   "file": "x680.png",
+   "w": 521,
+   "h": 302
+  },
+  "699": {
+   "file": "x699.png",
+   "w": 621,
+   "h": 538
+  },
+  "706": {
+   "file": "x706.png",
+   "w": 1197,
+   "h": 112
+  },
+  "720": {
+   "file": "x720.png",
+   "w": 1197,
+   "h": 459
+  },
+  "726": {
+   "file": "x726.png",
+   "w": 695,
+   "h": 360
+  },
+  "752": {
+   "file": "x752.png",
+   "w": 1199,
+   "h": 460
+  },
+  "753": {
+   "file": "x753.png",
+   "w": 1203,
+   "h": 462
+  },
+  "754": {
+   "file": "x754.png",
+   "w": 848,
+   "h": 524
+  },
+  "755": {
+   "file": "x755.png",
+   "w": 821,
+   "h": 489
+  },
+  "769": {
+   "file": "x769.png",
+   "w": 1198,
+   "h": 462
+  },
+  "770": {
+   "file": "x770.png",
+   "w": 1060,
+   "h": 771
+  },
+  "789": {
+   "file": "x789.png",
+   "w": 1201,
+   "h": 462
+  },
+  "790": {
+   "file": "x790.png",
+   "w": 503,
+   "h": 264
+  },
+  "798": {
+   "file": "x798.png",
+   "w": 1871,
+   "h": 186
+  },
+  "805": {
+   "file": "x805.png",
+   "w": 1280,
+   "h": 810
+  },
+  "818": {
+   "file": "x818.png",
+   "w": 1202,
+   "h": 115
+  },
+  "819": {
+   "file": "x819.png",
+   "w": 1154,
+   "h": 472
+  }
+ }
+}

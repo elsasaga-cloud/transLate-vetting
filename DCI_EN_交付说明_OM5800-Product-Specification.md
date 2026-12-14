@@ -17,6 +17,7 @@
 ```bash
 pip install --break-system-packages pymupdf reportlab python-docx lxml wordfreq pillow
 python3 tools/dci/extract.py     # 源 PDF → model.json + img/x*.png + defects.json
+python3 tools/dci/fix_images.py  # 位图级修复：x141 抹标牌、x699 图内中文改英文（幂等）
 python3 tools/dci/build_pdf.py   # model.json → PDF（同时写 toc.json 供 DOCX 目录预填）
 python3 tools/dci/build_docx.py  # 模板 + model.json → DOCX
 python3 tools/dci/qa_dci.py      # 19 项校验（含对源 PDF 的完整性审计）
@@ -51,6 +52,10 @@ python3 tools/dci/qa_dci.py      # 19 项校验（含对源 PDF 的完整性审�
 | — | `Netconf` ×2 | `NetConf` | 拼写（与全文其余写法统一） |
 | — | `OTU2with` / `Occupied Sots` / `Unware mode` ×2 | `OTU2 with` / `Occupied Slots` / `Unaware mode` | 拼写/丢空格 |
 | 全文 | 79 处"有字距无空格字符" + 95 处词间粘连 | 补空格 | 排印缺陷，规则见第二节 |
+| p4 图 | `x141.png` 机箱左耳丝印标牌 **"Iseelink ＋ 光派通信"** | 墨水（深色字形＋红色 swoosh）按行中位色回填为**素银面板**，几何不动（`fix_images.py`） | 位图品牌残留；文本层查不到 |
+| p65 图 | `x699.png` 图内中文："说明：不能同时有两路输入选择同一输出！这样的命令是非法命令。"/"32×32 光开关内部光路示意图" | 清除后按原框线版式**英文重排**：`Note: Two inputs cannot select the same output at the same time; such a command is invalid.` / `32×32 Optical Switch Internal Optical Path Diagram` | 位图内嵌中文 |
+
+**位图级品牌审计（83 张逐张目视）**：6 张联络表全览 + x141/x160/x138/x139 全尺寸复核；除 x141 外**其余 82 张均无 ISEELINK/光派/中文标牌**（卡照片与面板图仅型号丝印）。源文本层 "光派" **0 处**——只存在于 x141 位图。修复后 QA 增加 2 项位图断言（图片集与 DOCX 包内嵌副本均无墨水残留）。
 
 ### B. 原样保留、仅报告（疑似技术内容错误，未擅改）
 
@@ -63,11 +68,12 @@ python3 tools/dci/qa_dci.py      # 19 项校验（含对源 PDF 的完整性审�
 | 66 | `The 48-channel DWDM100GHz interval …`；`The odd-numbered wavelength range of 48 is C-band 1529.163nm~1566.723nm.` | `DWDM100GHz` 丢空格；后句语序混乱（与前句 odd 重复，疑漏 even 对照） |
 | 72 | `8G SFP+ 1310nm 10km 8G SFP+ 850nm 100m`（16G/32G 行同）；`PTM-E, PTM-W PTM-E, PTM-W`；`T8E2.M10S1` | 两规格挤同一单元格无分隔；适用卡重复抄写；卡型号间缺分隔符 |
 
-## 五、校验结果（`qa_dci.py`，19 项 0 FAIL）
+## 五、校验结果（`qa_dci.py`，21 项 0 FAIL）
 
 - **完整性**：源 PDF 第 4–72 页逐行归一化后与 model.json 全字符串比对，**0 条未覆盖**。
 - **PDF**：2422 条模型字符串全 present；40 条书签与模型标题逐项一致；A4 纵向 79 页；每页页眉/页脚齐全；无 `ISEELINK/DCI5800` 残留；无 CJK 残留。
 - **DOCX**：2422 条字符串全 present；40 个 outlineLvl 标题；表 = 79 模型表 + 2 并排图表 + 1 符号表；图 = 83 + 4 符号图；TOC 域 begin/separate…end 结构完整；`updateFields` 置位；单节且挂模板页眉/页脚；封面日期 `Issue Date: 2026-12`。
+- **位图**：x141 标牌区在 `tools/dci/img` 与 DOCX 包内嵌副本中均 0 墨水残留（行中位偏差 ≤14 灰阶）。
 
 ## 六、⚠️ 使用提示
 
@@ -83,6 +89,7 @@ python3 tools/dci/qa_dci.py      # 19 项校验（含对源 PDF 的完整性审�
 | `OM5800_DCI-BOX_DWDM_Product-Specification_EN.pdf` | 版式件：79 页、40 书签、Catalog 点线目录、模板页眉页脚 |
 | `OM5800_DCI-BOX_DWDM_Product-Specification_EN.docx` | 可编辑件：模板样式/编号/页眉页脚原样沿用，TOC 域 + updateFields |
 | `tools/dci/extract.py` | 源 PDF → 内容模型（含补空格、粘连修复、自建表格网格、品牌替换、缺陷登记） |
+| `tools/dci/fix_images.py` | 位图级修复（x141 抹标牌 / x699 图内中文改英文），extract 之后幂等可重跑 |
 | `tools/dci/build_pdf.py` / `build_docx.py` | 双格式装配器（同一 model.json 驱动） |
 | `tools/dci/qa_dci.py` | 19 项校验 + 源文完整性审计 |
 | `tools/dci/model.json` / `defects.json` / `toc.json` / `img/` | 中间产物（模型、缺陷登记、目录页码、83 张源图 + 模板符号图/LOGO；不入库，可由 extract.py 重生） |

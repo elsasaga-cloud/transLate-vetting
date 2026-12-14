@@ -190,8 +190,9 @@ def fit_image(path):
     probe = im.resize((96, 96))
     cols = probe.getcolors(96 * 96)
     line_art = cols is not None and len(cols) <= 24
-    out = os.path.join(cache, os.path.basename(path)[:-4] +
-                       ('.png' if line_art else '.jpg'))
+    out = os.path.join(cache, '%s_%d%s' % (
+        os.path.basename(path)[:-4], int(os.path.getmtime(path)),
+        '.png' if line_art else '.jpg'))
     if not os.path.exists(out):
         if line_art:
             im.save(out, optimize=True)

@@ -19,7 +19,12 @@ import re
 import sys
 import unicodedata
 
+import io
+import zipfile
+
+import numpy as np
 import pymupdf
+from PIL import Image
 from docx import Document
 from docx.oxml.ns import qn
 
@@ -190,6 +195,33 @@ def main():
           len(d.sections[0]._sectPr.findall(qn('w:footerReference'))) == 1)
     check('DOCX: issue date updated',
           'Issue Date: 2026-12' in raw_docx)
+
+    # --------------------------------------- 4. raster brand audit (images)
+    def plate_clean(im, thr=14):
+        """0 = the Iseelink/光派通信 name-plate area carries no ink ghost."""
+        a = np.asarray(im.convert('RGB')).astype(int)
+        h, w, _ = a.shape
+        sx, sy = w / 1941.0, h / 649.0
+        x0, y0 = int(90 * sx) + 4, int(316 * sy) + 4
+        x1, y1 = int(515 * sx) - 4, int(448 * sy) - 4
+        chk = a[y0:y1, x0:x1].sum(axis=2) / 3.0
+        med = np.median(chk, axis=1, keepdims=True)
+        return int((np.abs(chk - med) > thr).sum())
+
+    check('images: x141 name plate blank in tools/dci/img',
+          plate_clean(Image.open(os.path.join(HERE, 'img', 'x141.png'))) == 0)
+    z = zipfile.ZipFile(DOCX)
+    worst, seen = None, 0
+    for n in z.namelist():
+        if n.startswith('word/media/') and n.lower().endswith(
+                ('.png', '.jpg', '.jpeg')):
+            im = Image.open(io.BytesIO(z.read(n)))
+            if im.size[0] > 800 and abs(im.size[0] / im.size[1]
+                                        - 1941 / 649.0) < 0.02:
+                seen += 1
+                worst = max(worst or 0, plate_clean(im))
+    check('images: x141 name plate blank inside DOCX package',
+          seen == 1 and worst == 0, 'copies=%d worst=%s' % (seen, worst))
 
     print('\n%d checks, %d failed' % (COUNT[0], len(FAILS)))
     return 1 if FAILS else 0
