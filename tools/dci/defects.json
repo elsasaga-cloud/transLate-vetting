@@ -1,0 +1,42 @@
+[
+ {
+  "page": 63,
+  "kind": "numbering",
+  "source": "'1.3.9 OSC Card' repeats the number of the previous heading",
+  "corrected": "1.3.10 OSC Card"
+ },
+ {
+  "page": 4,
+  "kind": "caption",
+  "source": "OM5800-1U Rear",
+  "corrected": "OM5800-2U Rear"
+ },
+ {
+  "page": null,
+  "kind": "spelling/spacing",
+  "source": "Netconf",
+  "corrected": "NetConf",
+  "count": 2
+ },
+ {
+  "page": null,
+  "kind": "spelling/spacing",
+  "source": "OTU2with",
+  "corrected": "OTU2 with",
+  "count": 1
+ },
+ {
+  "page": null,
+  "kind": "spelling/spacing",
+  "source": "Occupied Sots",
+  "corrected": "Occupied Slots",
+  "count": 1
+ },
+ {
+  "page": null,
+  "kind": "spelling/spacing",
+  "source": "Unware mode",
+  "corrected": "Unaware mode",
+  "count": 2
+ }
+]

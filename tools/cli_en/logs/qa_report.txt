@@ -1,0 +1,39 @@
+== PDF RTL9301_ICOS-CLI-Command-Reference-3.3.2-RevA-EN.pdf ==
+  PASS  all 334 source Format/Mode/Default lines present (0 missing)
+  PASS  all 70 source Example lines present (0 missing)
+  PASS  no Han character in the PDF text (0 found)
+  PASS  header rule, footer rule and left header on every page but the cover
+  PASS  a right-hand running title on every page but the cover
+  PASS  cover lines at the template positions [(41.9, 'Software User Manual'), (62.7, 'RTL9301'), (194.3, 'CLI Command Reference')]
+  PASS  cover grey rule at y 94.1-96.1, x 63-550
+  PASS  section titles: Helvetica-Bold 20 at y=77.3 on their own page
+  PASS  left text edge at x=63 (got 63.0)
+  PASS  right text edge at or left of x=549 (got 549.3)
+  PASS  navy H2 rule 0.2 pt above the heading glyphs (gaps [0.2, 0.2, 0.2, 0.2, 0.2, 0.2])
+  PASS  nine captioned tables (got 9)
+  PASS  table captions numbered in order: ['Table 1', 'Table 2', 'Table 3', 'Table 4', 'Table 5', 'Table 6', 'Table 7', 'Table 8', 'Table 9']
+  PASS  PDF outline has 141 entries (got 141)
+  PASS  PDF outline identical to the content model (141 entries)
+  PASS  PDF outline levels never skip
+== DOCX RTL9301_ICOS-CLI-Command-Reference-3.3.2-RevA-EN.docx ==
+  PASS  all 45 XML parts parse ([])
+  PASS  all 334 source Format/Mode/Default lines present in the DOCX (0 missing)
+  PASS  all 70 source Example lines present in the DOCX
+  PASS  no Han character in the DOCX body text
+  PASS  DOCX bookmarks >= 141 (got 142)
+  PASS  PAGEREF fields for TOC and index entries (got 265)
+  PASS  every PAGEREF resolves to a bookmark (0 dangling: [])
+  PASS  every bookmark is reachable from the TOC or the index (0 orphaned: [])
+  PASS  one Word section per part (got 14 sectPr)
+  PASS  a header part per section (got 14)
+  PASS  settings.xml carries <w:updateFields w:val="true"/>
+  PASS  docProps: author OLYCOM, subject carries 3.3.2
+  PASS  DOCX tables: 9 captioned + 114 label-row blocks (got 114)
+  PASS  DOCX headings: 141 model headings + the TOC title (got 142)
+  PASS  DOCX heading faces/sizes (half-point grid): [('Arial', 13.5), ('Arial', 16.5), ('Arial', 17.5), ('Arial', 20.0)]
+  PASS  Consolas code runs are 9 pt only ([9.0])
+  PASS  DOCX heading text and outline levels identical to the PDF outline (141 vs 141, first mismatch [])
+  PASS  US Letter page size
+  PASS  63 pt side margins (got 0.875 in)
+
+35 checks, 0 failure(s)
